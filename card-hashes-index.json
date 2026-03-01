@@ -1,6 +1,6 @@
 {
   "gridSize": 64,
-  "totalCards": 3391,
+  "totalCards": 3568,
   "series": [
     {
       "code": "ASC",
@@ -125,7 +125,7 @@
     {
       "code": "SVP",
       "name": "Promos Écarlate et Violet",
-      "cardCount": 222,
+      "cardCount": 224,
       "file": "card-hashes/card-hashes-SVP.json"
     },
     {
@@ -235,6 +235,18 @@
       "name": "Promos Épée et Bouclier",
       "cardCount": 306,
       "file": "card-hashes/card-hashes-SWSH.json"
+    },
+    {
+      "code": "FAV_Pikachu",
+      "name": "Pikachu",
+      "cardCount": 110,
+      "file": "card-hashes/card-hashes-FAV_Pikachu.json"
+    },
+    {
+      "code": "FAV_Dracaufeu",
+      "name": "Dracaufeu",
+      "cardCount": 65,
+      "file": "card-hashes/card-hashes-FAV_Dracaufeu.json"
     }
   ]
 }

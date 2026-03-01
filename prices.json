@@ -51,13 +51,13 @@
     "series": "ASC",
     "number": "048",
     "cardName": "Regice ex",
-    "avgPrice": 1.5
+    "avgPrice": 0.42
   },
   "ASC057": {
     "series": "ASC",
     "number": "057",
     "cardName": "Pikachu ex",
-    "avgPrice": 3.95
+    "avgPrice": 2.99
   },
   "ASC058": {
     "series": "ASC",
@@ -93,13 +93,13 @@
     "series": "ASC",
     "number": "076",
     "cardName": "Mélofée ex de Lilie",
-    "avgPrice": 0.98
+    "avgPrice": 0.82
   },
   "ASC079": {
     "series": "ASC",
     "number": "079",
     "cardName": "Mewtwo ex de la Team Rocket",
-    "avgPrice": 1.83
+    "avgPrice": 1.0
   },
   "ASC084": {
     "series": "ASC",
@@ -117,13 +117,13 @@
     "series": "ASC",
     "number": "107",
     "cardName": "Regirock ex",
-    "avgPrice": 0.98
+    "avgPrice": 0.45
   },
   "ASC111": {
     "series": "ASC",
     "number": "111",
     "cardName": "Carchacrok ex de Cynthia",
-    "avgPrice": 1.0
+    "avgPrice": 0.98
   },
   "ASC113": {
     "series": "ASC",
@@ -291,7 +291,7 @@
     "series": "ASC",
     "number": "227",
     "cardName": "Stalgamin",
-    "avgPrice": 8.62
+    "avgPrice": 7.25
   },
   "ASC228": {
     "series": "ASC",
@@ -303,7 +303,7 @@
     "series": "ASC",
     "number": "229",
     "cardName": "Iguolta",
-    "avgPrice": 4.84
+    "avgPrice": 3.59
   },
   "ASC230": {
     "series": "ASC",
@@ -339,7 +339,7 @@
     "series": "ASC",
     "number": "235",
     "cardName": "Togekiss",
-    "avgPrice": 8.0
+    "avgPrice": 5.0
   },
   "ASC236": {
     "series": "ASC",
@@ -363,7 +363,7 @@
     "series": "ASC",
     "number": "239",
     "cardName": "Triopikeur de la Team Rocket",
-    "avgPrice": 10.97
+    "avgPrice": 9.37
   },
   "ASC240": {
     "series": "ASC",
@@ -387,7 +387,7 @@
     "series": "ASC",
     "number": "243",
     "cardName": "Grahyèna",
-    "avgPrice": 14.12
+    "avgPrice": 9.97
   },
   "ASC244": {
     "series": "ASC",
@@ -429,7 +429,7 @@
     "series": "ASC",
     "number": "250",
     "cardName": "Motisma Hélice",
-    "avgPrice": 6.86
+    "avgPrice": 4.72
   },
   "ASC251": {
     "series": "ASC",
@@ -447,7 +447,7 @@
     "series": "ASC",
     "number": "253",
     "cardName": "Mega Nanméouïe ex",
-    "avgPrice": 3.0
+    "avgPrice": 2.0
   },
   "ASC254": {
     "series": "ASC",
@@ -495,13 +495,13 @@
     "series": "ASC",
     "number": "261",
     "cardName": "Tour de Brouillage",
-    "avgPrice": 1.97
+    "avgPrice": 1.99
   },
   "ASC262": {
     "series": "ASC",
     "number": "262",
     "cardName": "PP Plus de N",
-    "avgPrice": 2.94
+    "avgPrice": 1.2
   },
   "ASC263": {
     "series": "ASC",
@@ -519,7 +519,7 @@
     "series": "ASC",
     "number": "265",
     "cardName": "Mega Momartik ex",
-    "avgPrice": 10.18
+    "avgPrice": 9.87
   },
   "ASC266": {
     "series": "ASC",
@@ -537,7 +537,7 @@
     "series": "ASC",
     "number": "268",
     "cardName": "Mega Brutalibré ex",
-    "avgPrice": 7.93
+    "avgPrice": 6.83
   },
   "ASC269": {
     "series": "ASC",
@@ -549,7 +549,7 @@
     "series": "ASC",
     "number": "270",
     "cardName": "Mega Baggaïd ex",
-    "avgPrice": 5.88
+    "avgPrice": 5.17
   },
   "ASC271": {
     "series": "ASC",
@@ -567,13 +567,13 @@
     "series": "ASC",
     "number": "273",
     "cardName": "Mega Roitiflam ex",
-    "avgPrice": 81.25
+    "avgPrice": 46.88
   },
   "ASC274": {
     "series": "ASC",
     "number": "274",
     "cardName": "Mega Aligatueur ex",
-    "avgPrice": 104.75
+    "avgPrice": 85.0
   },
   "ASC275": {
     "series": "ASC",
@@ -603,7 +603,7 @@
     "series": "ASC",
     "number": "279",
     "cardName": "Ampibidou ex de Mashynn",
-    "avgPrice": 54.25
+    "avgPrice": 49.75
   },
   "ASC280": {
     "series": "ASC",
@@ -1359,7 +1359,7 @@
     "series": "BRS",
     "number": "017",
     "cardName": "Dracaufeu V",
-    "avgPrice": 4.95
+    "avgPrice": 4.8
   },
   "BRS018": {
     "series": "BRS",
@@ -1653,7 +1653,7 @@
     "series": "CRZ",
     "number": "020",
     "cardName": "Dracaufeu Radieux",
-    "avgPrice": 10.0
+    "avgPrice": 9.22
   },
   "CRZ023": {
     "series": "CRZ",
@@ -1689,85 +1689,85 @@
     "series": "CRZ",
     "number": "GG02",
     "cardName": "Mélokrik",
-    "avgPrice": 4.87
+    "avgPrice": 4.5
   },
   "CRZGG03": {
     "series": "CRZ",
     "number": "GG03",
     "cardName": "Maganon",
-    "avgPrice": 9.21
+    "avgPrice": 9.72
   },
   "CRZGG04": {
     "series": "CRZ",
     "number": "GG04",
     "cardName": "Plumeline",
-    "avgPrice": 2.96
+    "avgPrice": 2.97
   },
   "CRZGG05": {
     "series": "CRZ",
     "number": "GG05",
     "cardName": "Lokhlass",
-    "avgPrice": 14.3
+    "avgPrice": 14.04
   },
   "CRZGG06": {
     "series": "CRZ",
     "number": "GG06",
     "cardName": "Manaphy",
-    "avgPrice": 4.35
+    "avgPrice": 4.82
   },
   "CRZGG09": {
     "series": "CRZ",
     "number": "GG09",
     "cardName": "Salarsen",
-    "avgPrice": 2.69
+    "avgPrice": 2.81
   },
   "CRZGG10": {
     "series": "CRZ",
     "number": "GG10",
     "cardName": "Mew",
-    "avgPrice": 36.49
+    "avgPrice": 38.97
   },
   "CRZGG16": {
     "series": "CRZ",
     "number": "GG16",
     "cardName": "Absol",
-    "avgPrice": 9.2
+    "avgPrice": 8.7
   },
   "CRZGG21": {
     "series": "CRZ",
     "number": "GG21",
     "cardName": "Muplodocus de Hisui",
-    "avgPrice": 3.25
+    "avgPrice": 3.2
   },
   "CRZGG26": {
     "series": "CRZ",
     "number": "GG26",
     "cardName": "Riolu",
-    "avgPrice": 5.0
+    "avgPrice": 4.88
   },
   "CRZGG27": {
     "series": "CRZ",
     "number": "GG27",
     "cardName": "Tylton",
-    "avgPrice": 4.24
+    "avgPrice": 4.06
   },
   "CRZGG28": {
     "series": "CRZ",
     "number": "GG28",
     "cardName": "Skelénox",
-    "avgPrice": 3.27
+    "avgPrice": 3.28
   },
   "CRZGG31": {
     "series": "CRZ",
     "number": "GG31",
     "cardName": "Tortipouss",
-    "avgPrice": 5.72
+    "avgPrice": 5.62
   },
   "CRZGG36": {
     "series": "CRZ",
     "number": "GG36",
     "cardName": "Entei V",
-    "avgPrice": 42.5
+    "avgPrice": 47.25
   },
   "CRZGG37": {
     "series": "CRZ",
@@ -1779,25 +1779,25 @@
     "series": "CRZ",
     "number": "GG38",
     "cardName": "Suicune V",
-    "avgPrice": 70.0
+    "avgPrice": 69.25
   },
   "CRZGG43": {
     "series": "CRZ",
     "number": "GG43",
     "cardName": "Zeraora VSTAR",
-    "avgPrice": 39.38
+    "avgPrice": 37.62
   },
   "CRZGG45": {
     "series": "CRZ",
     "number": "GG45",
     "cardName": "Deoxys VMAX",
-    "avgPrice": 38.37
+    "avgPrice": 39.75
   },
   "CRZGG50": {
     "series": "CRZ",
     "number": "GG50",
     "cardName": "Darkrai VSTAR",
-    "avgPrice": 71.47
+    "avgPrice": 67.11
   },
   "CRZGG51": {
     "series": "CRZ",
@@ -1809,19 +1809,19 @@
     "series": "CRZ",
     "number": "GG55",
     "cardName": "Regigigas VSTAR",
-    "avgPrice": 30.25
+    "avgPrice": 28.73
   },
   "CRZGG61": {
     "series": "CRZ",
     "number": "GG61",
     "cardName": "Vitalité de Flo",
-    "avgPrice": 13.72
+    "avgPrice": 14.12
   },
   "CRZGG62": {
     "series": "CRZ",
     "number": "GG62",
     "cardName": "Lino",
-    "avgPrice": 5.68
+    "avgPrice": 5.44
   },
   "CRZGG63": {
     "series": "CRZ",
@@ -1839,7 +1839,7 @@
     "series": "CRZ",
     "number": "GG70",
     "cardName": "Arceus VSTAR",
-    "avgPrice": 131.25
+    "avgPrice": 132.0
   },
   "DRI003": {
     "series": "DRI",
@@ -2187,7 +2187,7 @@
     "series": "DRI",
     "number": "226",
     "cardName": "Lambda de la Team Rocket",
-    "avgPrice": 7.86
+    "avgPrice": 7.51
   },
   "DRI227": {
     "series": "DRI",
@@ -2361,7 +2361,7 @@
     "series": "FST",
     "number": "114",
     "cardName": "Mew VMAX",
-    "avgPrice": 6.99
+    "avgPrice": 6.97
   },
   "FST158": {
     "series": "FST",
@@ -2745,7 +2745,7 @@
     "series": "LOR",
     "number": "147",
     "cardName": "Zoroark de Hisui VSTAR",
-    "avgPrice": 1.25
+    "avgPrice": 1.5
   },
   "LOR172": {
     "series": "LOR",
@@ -2889,7 +2889,7 @@
     "series": "MEG",
     "number": "003",
     "cardName": "Mega Florizarre ex",
-    "avgPrice": 0.6
+    "avgPrice": 0.55
   },
   "MEG022": {
     "series": "MEG",
@@ -2937,7 +2937,7 @@
     "series": "MEG",
     "number": "100",
     "cardName": "Mega Latias ex",
-    "avgPrice": 0.18
+    "avgPrice": 0.14
   },
   "MEG104": {
     "series": "MEG",
@@ -2967,7 +2967,7 @@
     "series": "MEG",
     "number": "136",
     "cardName": "Caratroc",
-    "avgPrice": 3.1
+    "avgPrice": 2.58
   },
   "MEG137": {
     "series": "MEG",
@@ -3027,7 +3027,7 @@
     "series": "MEG",
     "number": "146",
     "cardName": "Marshadow",
-    "avgPrice": 11.16
+    "avgPrice": 10.75
   },
   "MEG147": {
     "series": "MEG",
@@ -3063,13 +3063,13 @@
     "series": "MEG",
     "number": "152",
     "cardName": "Cadoizo",
-    "avgPrice": 2.88
+    "avgPrice": 2.55
   },
   "MEG153": {
     "series": "MEG",
     "number": "153",
     "cardName": "Argouste",
-    "avgPrice": 2.75
+    "avgPrice": 2.77
   },
   "MEG154": {
     "series": "MEG",
@@ -3099,7 +3099,7 @@
     "series": "MEG",
     "number": "158",
     "cardName": "Mega Élecsprint ex",
-    "avgPrice": 4.62
+    "avgPrice": 5.0
   },
   "MEG159": {
     "series": "MEG",
@@ -3129,7 +3129,7 @@
     "series": "MEG",
     "number": "163",
     "cardName": "Mega Latias ex",
-    "avgPrice": 7.1
+    "avgPrice": 6.8
   },
   "MEG164": {
     "series": "MEG",
@@ -3147,7 +3147,7 @@
     "series": "MEG",
     "number": "166",
     "cardName": "Ballon",
-    "avgPrice": 2.6
+    "avgPrice": 2.55
   },
   "MEG167": {
     "series": "MEG",
@@ -3177,7 +3177,7 @@
     "series": "MEG",
     "number": "171",
     "cardName": "Méga Signal",
-    "avgPrice": 1.9
+    "avgPrice": 1.95
   },
   "MEG172": {
     "series": "MEG",
@@ -3195,7 +3195,7 @@
     "series": "MEG",
     "number": "174",
     "cardName": "Puissance Premium Pro",
-    "avgPrice": 2.82
+    "avgPrice": 2.28
   },
   "MEG175": {
     "series": "MEG",
@@ -3261,7 +3261,7 @@
     "series": "MEG",
     "number": "185",
     "cardName": "Négociation de Major Bob",
-    "avgPrice": 21.49
+    "avgPrice": 17.47
   },
   "MEP020": {
     "series": "MEP",
@@ -3381,7 +3381,7 @@
     "series": "MEW",
     "number": "173",
     "cardName": "Pikachu",
-    "avgPrice": 58.87
+    "avgPrice": 61.0
   },
   "MEW174": {
     "series": "MEW",
@@ -3753,7 +3753,7 @@
     "series": "PAF",
     "number": "002",
     "cardName": "Foretress ex",
-    "avgPrice": 0.5
+    "avgPrice": 0.46
   },
   "PAF053": {
     "series": "PAF",
@@ -3765,13 +3765,13 @@
     "series": "PAF",
     "number": "054",
     "cardName": "Dracaufeu ex",
-    "avgPrice": 2.79
+    "avgPrice": 2.61
   },
   "PAF059": {
     "series": "PAF",
     "number": "059",
     "cardName": "Terraiste de Paldea ex",
-    "avgPrice": 0.43
+    "avgPrice": 0.32
   },
   "PAF066": {
     "series": "PAF",
@@ -3789,7 +3789,7 @@
     "series": "PAF",
     "number": "075",
     "cardName": "Tapatoès ex",
-    "avgPrice": 0.45
+    "avgPrice": 0.33
   },
   "PAF095": {
     "series": "PAF",
@@ -3801,7 +3801,7 @@
     "series": "PAF",
     "number": "158",
     "cardName": "Spiritomb",
-    "avgPrice": 5.3
+    "avgPrice": 5.7
   },
   "PAF165": {
     "series": "PAF",
@@ -3813,7 +3813,7 @@
     "series": "PAF",
     "number": "179",
     "cardName": "Germéclat",
-    "avgPrice": 3.1
+    "avgPrice": 3.12
   },
   "PAF212": {
     "series": "PAF",
@@ -3855,13 +3855,13 @@
     "series": "PAF",
     "number": "225",
     "cardName": "Superdofin",
-    "avgPrice": 0.96
+    "avgPrice": 0.91
   },
   "PAF226": {
     "series": "PAF",
     "number": "226",
     "cardName": "Pohm",
-    "avgPrice": 1.13
+    "avgPrice": 1.02
   },
   "PAF227": {
     "series": "PAF",
@@ -3885,19 +3885,19 @@
     "series": "PAF",
     "number": "233",
     "cardName": "Gardevoir ex",
-    "avgPrice": 121.22
+    "avgPrice": 116.25
   },
   "PAF236": {
     "series": "PAF",
     "number": "236",
     "cardName": "Clove",
-    "avgPrice": 13.72
+    "avgPrice": 13.35
   },
   "PAL015": {
     "series": "PAL",
     "number": "015",
     "cardName": "Miascarade ex",
-    "avgPrice": 0.55
+    "avgPrice": 0.75
   },
   "PAL027": {
     "series": "PAL",
@@ -3915,13 +3915,13 @@
     "series": "PAL",
     "number": "040",
     "cardName": "Yuyu ex",
-    "avgPrice": 0.8
+    "avgPrice": 0.82
   },
   "PAL052": {
     "series": "PAL",
     "number": "052",
     "cardName": "Palmaval ex",
-    "avgPrice": 0.81
+    "avgPrice": 0.86
   },
   "PAL061": {
     "series": "PAL",
@@ -3933,31 +3933,31 @@
     "series": "PAL",
     "number": "063",
     "cardName": "Pikachu ex",
-    "avgPrice": 1.44
+    "avgPrice": 1.46
   },
   "PAL079": {
     "series": "PAL",
     "number": "079",
     "cardName": "Ampibidou ex",
-    "avgPrice": 0.8
+    "avgPrice": 0.63
   },
   "PAL086": {
     "series": "PAL",
     "number": "086",
     "cardName": "Roigada ex",
-    "avgPrice": 0.91
+    "avgPrice": 0.81
   },
   "PAL093": {
     "series": "PAL",
     "number": "093",
     "cardName": "Dedenne ex",
-    "avgPrice": 0.9
+    "avgPrice": 0.93
   },
   "PAL117": {
     "series": "PAL",
     "number": "117",
     "cardName": "Lougaroc ex",
-    "avgPrice": 0.52
+    "avgPrice": 0.56
   },
   "PAL127": {
     "series": "PAL",
@@ -3969,7 +3969,7 @@
     "series": "PAL",
     "number": "150",
     "cardName": "Pachyradjah ex",
-    "avgPrice": 0.3
+    "avgPrice": 0.23
   },
   "PAL169": {
     "series": "PAL",
@@ -3999,7 +3999,7 @@
     "series": "PAL",
     "number": "199",
     "cardName": "Braisillon",
-    "avgPrice": 14.06
+    "avgPrice": 13.45
   },
   "PAL201": {
     "series": "PAL",
@@ -4023,7 +4023,7 @@
     "series": "PAL",
     "number": "207",
     "cardName": "Canarbello",
-    "avgPrice": 5.62
+    "avgPrice": 5.15
   },
   "PAL210": {
     "series": "PAL",
@@ -4047,7 +4047,7 @@
     "series": "PAL",
     "number": "216",
     "cardName": "Forgerette",
-    "avgPrice": 6.92
+    "avgPrice": 7.0
   },
   "PAL217": {
     "series": "PAL",
@@ -4083,7 +4083,7 @@
     "series": "PAL",
     "number": "227",
     "cardName": "Flamenroule",
-    "avgPrice": 5.72
+    "avgPrice": 5.79
   },
   "PAL228": {
     "series": "PAL",
@@ -4137,7 +4137,7 @@
     "series": "PAL",
     "number": "239",
     "cardName": "Dedenne ex",
-    "avgPrice": 4.75
+    "avgPrice": 4.66
   },
   "PAL240": {
     "series": "PAL",
@@ -4155,7 +4155,7 @@
     "series": "PAL",
     "number": "242",
     "cardName": "Courrousinge ex",
-    "avgPrice": 3.83
+    "avgPrice": 3.75
   },
   "PAL243": {
     "series": "PAL",
@@ -4197,7 +4197,7 @@
     "series": "PAL",
     "number": "252",
     "cardName": "Brome",
-    "avgPrice": 1.4
+    "avgPrice": 1.5
   },
   "PAL254": {
     "series": "PAL",
@@ -4209,7 +4209,7 @@
     "series": "PAL",
     "number": "262",
     "cardName": "Forgelina ex",
-    "avgPrice": 17.37
+    "avgPrice": 16.99
   },
   "PAL264": {
     "series": "PAL",
@@ -4269,13 +4269,13 @@
     "series": "PAR",
     "number": "068",
     "cardName": "Tokorico ex",
-    "avgPrice": 0.53
+    "avgPrice": 0.55
   },
   "PAR076": {
     "series": "PAR",
     "number": "076",
     "cardName": "Tutankafer ex",
-    "avgPrice": 0.57
+    "avgPrice": 0.53
   },
   "PAR124": {
     "series": "PAR",
@@ -4293,7 +4293,7 @@
     "series": "PAR",
     "number": "139",
     "cardName": "Gromago ex",
-    "avgPrice": 2.37
+    "avgPrice": 1.39
   },
   "PAR140": {
     "series": "PAR",
@@ -4311,13 +4311,13 @@
     "series": "PAR",
     "number": "183",
     "cardName": "Crabaraque",
-    "avgPrice": 4.89
+    "avgPrice": 3.9
   },
   "PAR185": {
     "series": "PAR",
     "number": "185",
     "cardName": "Terracruel",
-    "avgPrice": 5.97
+    "avgPrice": 5.9
   },
   "PAR187": {
     "series": "PAR",
@@ -4329,19 +4329,19 @@
     "series": "PAR",
     "number": "192",
     "cardName": "Délestin",
-    "avgPrice": 5.16
+    "avgPrice": 5.13
   },
   "PAR195": {
     "series": "PAR",
     "number": "195",
     "cardName": "Zébibron",
-    "avgPrice": 5.1
+    "avgPrice": 4.9
   },
   "PAR198": {
     "series": "PAR",
     "number": "198",
     "cardName": "Mordudor",
-    "avgPrice": 7.08
+    "avgPrice": 6.45
   },
   "PAR200": {
     "series": "PAR",
@@ -4353,7 +4353,7 @@
     "series": "PAR",
     "number": "202",
     "cardName": "Gigansel",
-    "avgPrice": 4.1
+    "avgPrice": 4.36
   },
   "PAR203": {
     "series": "PAR",
@@ -4365,37 +4365,37 @@
     "series": "PAR",
     "number": "206",
     "cardName": "Morpeko",
-    "avgPrice": 15.14
+    "avgPrice": 14.62
   },
   "PAR207": {
     "series": "PAR",
     "number": "207",
     "cardName": "Fongus-Furie",
-    "avgPrice": 6.88
+    "avgPrice": 7.24
   },
   "PAR209": {
     "series": "PAR",
     "number": "209",
     "cardName": "Noacier",
-    "avgPrice": 7.8
+    "avgPrice": 7.77
   },
   "PAR210": {
     "series": "PAR",
     "number": "210",
     "cardName": "Exagide",
-    "avgPrice": 7.12
+    "avgPrice": 7.0
   },
   "PAR211": {
     "series": "PAR",
     "number": "211",
     "cardName": "Capumain",
-    "avgPrice": 8.44
+    "avgPrice": 8.18
   },
   "PAR212": {
     "series": "PAR",
     "number": "212",
     "cardName": "Ramboum",
-    "avgPrice": 11.94
+    "avgPrice": 11.69
   },
   "PAR214": {
     "series": "PAR",
@@ -4407,7 +4407,7 @@
     "series": "PAR",
     "number": "218",
     "cardName": "Carmadura ex",
-    "avgPrice": 3.0
+    "avgPrice": 2.94
   },
   "PAR226": {
     "series": "PAR",
@@ -4437,7 +4437,7 @@
     "series": "PAR",
     "number": "242",
     "cardName": "Pierrick",
-    "avgPrice": 2.0
+    "avgPrice": 1.93
   },
   "PAR243": {
     "series": "PAR",
@@ -4455,13 +4455,13 @@
     "series": "PAR",
     "number": "245",
     "cardName": "Carchacrok ex",
-    "avgPrice": 40.72
+    "avgPrice": 37.72
   },
   "PAR248": {
     "series": "PAR",
     "number": "248",
     "cardName": "Paume-de-Fer ex",
-    "avgPrice": 15.87
+    "avgPrice": 15.75
   },
   "PAR255": {
     "series": "PAR",
@@ -4473,7 +4473,7 @@
     "series": "PAR",
     "number": "259",
     "cardName": "Tully",
-    "avgPrice": 11.0
+    "avgPrice": 10.0
   },
   "PAR262": {
     "series": "PAR",
@@ -4485,13 +4485,13 @@
     "series": "PFL",
     "number": "004",
     "cardName": "Mega Scarhino ex",
-    "avgPrice": 0.15
+    "avgPrice": 0.18
   },
   "PFL013": {
     "series": "PFL",
     "number": "013",
     "cardName": "Mega Dracaufeu X ex",
-    "avgPrice": 3.0
+    "avgPrice": 2.7
   },
   "PFL018": {
     "series": "PFL",
@@ -4689,7 +4689,7 @@
     "series": "PFL",
     "number": "119",
     "cardName": "Crache-Feu",
-    "avgPrice": 1.97
+    "avgPrice": 1.92
   },
   "PFL120": {
     "series": "PFL",
@@ -4707,7 +4707,7 @@
     "series": "PFL",
     "number": "122",
     "cardName": "Amulette Sacrée",
-    "avgPrice": 1.47
+    "avgPrice": 1.32
   },
   "PFL123": {
     "series": "PFL",
@@ -4737,13 +4737,13 @@
     "series": "PFL",
     "number": "127",
     "cardName": "Mega Sharpedo ex",
-    "avgPrice": 39.23
+    "avgPrice": 38.5
   },
   "PFL128": {
     "series": "PFL",
     "number": "128",
     "cardName": "Mega Lockpin ex",
-    "avgPrice": 24.72
+    "avgPrice": 24.74
   },
   "PFL129": {
     "series": "PFL",
@@ -4941,7 +4941,7 @@
     "series": "PRE",
     "number": "006",
     "cardName": "Phyllali ex",
-    "avgPrice": 2.89
+    "avgPrice": 2.82
   },
   "PRE011": {
     "series": "PRE",
@@ -4989,7 +4989,7 @@
     "series": "PRE",
     "number": "041",
     "cardName": "Nymphali ex",
-    "avgPrice": 2.0
+    "avgPrice": 1.97
   },
   "PRE056": {
     "series": "PRE",
@@ -5001,7 +5001,7 @@
     "series": "PRE",
     "number": "060",
     "cardName": "Noctali ex",
-    "avgPrice": 4.62
+    "avgPrice": 4.05
   },
   "PRE073": {
     "series": "PRE",
@@ -5013,19 +5013,19 @@
     "series": "PRE",
     "number": "075",
     "cardName": "Évoli ex",
-    "avgPrice": 3.0
+    "avgPrice": 2.95
   },
   "PRE082": {
     "series": "PRE",
     "number": "082",
     "cardName": "Lugia ex",
-    "avgPrice": 1.98
+    "avgPrice": 1.95
   },
   "PRE091": {
     "series": "PRE",
     "number": "091",
     "cardName": "Bruyverne ex",
-    "avgPrice": 0.62
+    "avgPrice": 0.52
   },
   "PRE092": {
     "series": "PRE",
@@ -5037,37 +5037,37 @@
     "series": "PRE",
     "number": "116",
     "cardName": "Max Canne",
-    "avgPrice": 0.28
+    "avgPrice": 0.3
   },
   "PRE128": {
     "series": "PRE",
     "number": "128",
     "cardName": "Rappel Cyclone",
-    "avgPrice": 0.1
+    "avgPrice": 0.08
   },
   "PRE129": {
     "series": "PRE",
     "number": "129",
     "cardName": "Cristal Scintillant",
-    "avgPrice": 0.12
+    "avgPrice": 0.1
   },
   "PRE132": {
     "series": "PRE",
     "number": "132",
     "cardName": "Nérine",
-    "avgPrice": 0.37
+    "avgPrice": 0.3
   },
   "PRE133": {
     "series": "PRE",
     "number": "133",
     "cardName": "Erio",
-    "avgPrice": 0.73
+    "avgPrice": 0.76
   },
   "PRE134": {
     "series": "PRE",
     "number": "134",
     "cardName": "Erio",
-    "avgPrice": 0.54
+    "avgPrice": 0.5
   },
   "PRE135": {
     "series": "PRE",
@@ -5079,7 +5079,7 @@
     "series": "PRE",
     "number": "136",
     "cardName": "Nèflie",
-    "avgPrice": 0.92
+    "avgPrice": 0.9
   },
   "PRE137": {
     "series": "PRE",
@@ -5103,13 +5103,13 @@
     "series": "PRE",
     "number": "140",
     "cardName": "Meloco",
-    "avgPrice": 0.6
+    "avgPrice": 0.72
   },
   "PRE141": {
     "series": "PRE",
     "number": "141",
     "cardName": "Ortiga",
-    "avgPrice": 0.5
+    "avgPrice": 0.49
   },
   "PRE142": {
     "series": "PRE",
@@ -5127,7 +5127,7 @@
     "series": "PRE",
     "number": "149",
     "cardName": "Aquali ex",
-    "avgPrice": 163.5
+    "avgPrice": 158.5
   },
   "PRE160": {
     "series": "PRE",
@@ -5145,13 +5145,7 @@
     "series": "PRE",
     "number": "177",
     "cardName": "Ogerpon Masque Turquoise ex",
-    "avgPrice": 9.25
-  },
-  "PRXY124": {
-    "series": "FAV_Pikachu",
-    "number": "PRXY-124",
-    "cardName": "Pikachu EX",
-    "avgPrice": 141.25
+    "avgPrice": 9.87
   },
   "RCL192": {
     "series": "RCL",
@@ -5475,7 +5469,7 @@
     "series": "SFA",
     "number": "012",
     "cardName": "Hyporoi ex",
-    "avgPrice": 0.64
+    "avgPrice": 0.49
   },
   "SFA015": {
     "series": "SFA",
@@ -5487,7 +5481,7 @@
     "series": "SFA",
     "number": "036",
     "cardName": "Félicanis ex",
-    "avgPrice": 0.48
+    "avgPrice": 0.5
   },
   "SFA037": {
     "series": "SFA",
@@ -5517,19 +5511,19 @@
     "series": "SFA",
     "number": "067",
     "cardName": "Hypotrempe",
-    "avgPrice": 22.62
+    "avgPrice": 23.38
   },
   "SFA068": {
     "series": "SFA",
     "number": "068",
     "cardName": "Skelénox",
-    "avgPrice": 16.93
+    "avgPrice": 17.75
   },
   "SFA069": {
     "series": "SFA",
     "number": "069",
     "cardName": "Téraclope",
-    "avgPrice": 13.12
+    "avgPrice": 13.37
   },
   "SFA071": {
     "series": "SFA",
@@ -5541,7 +5535,7 @@
     "series": "SFA",
     "number": "073",
     "cardName": "Favianos",
-    "avgPrice": 11.63
+    "avgPrice": 10.76
   },
   "SFA075": {
     "series": "SFA",
@@ -5553,7 +5547,7 @@
     "series": "SFA",
     "number": "076",
     "cardName": "Charibari",
-    "avgPrice": 9.25
+    "avgPrice": 8.7
   },
   "SFA079": {
     "series": "SFA",
@@ -5571,19 +5565,19 @@
     "series": "SFA",
     "number": "082",
     "cardName": "Félicanis ex",
-    "avgPrice": 3.3
+    "avgPrice": 3.2
   },
   "SFA083": {
     "series": "SFA",
     "number": "083",
     "cardName": "Fortusimia ex",
-    "avgPrice": 2.84
+    "avgPrice": 2.55
   },
   "SFA085": {
     "series": "SFA",
     "number": "085",
     "cardName": "Pêchaminus ex",
-    "avgPrice": 3.12
+    "avgPrice": 3.0
   },
   "SFA089": {
     "series": "SFA",
@@ -5625,13 +5619,7 @@
     "series": "SIT",
     "number": "024",
     "cardName": "Reshiram V",
-    "avgPrice": 1.1
-  },
-  "SIT049": {
-    "series": "FAV_Pikachu",
-    "number": "SIT-49",
-    "cardName": "Pikachu",
-    "avgPrice": 0.02
+    "avgPrice": 1.02
   },
   "SIT108": {
     "series": "SIT",
@@ -5643,13 +5631,13 @@
     "series": "SIT",
     "number": "120",
     "cardName": "Jirachi Radieux",
-    "avgPrice": 0.71
+    "avgPrice": 0.97
   },
   "SIT140": {
     "series": "SIT",
     "number": "140",
     "cardName": "Ho-Oh V",
-    "avgPrice": 4.38
+    "avgPrice": 4.12
   },
   "SIT176": {
     "series": "SIT",
@@ -5685,7 +5673,7 @@
     "series": "SIT",
     "number": "TG04",
     "cardName": "Lippoutou",
-    "avgPrice": 2.95
+    "avgPrice": 3.0
   },
   "SITTG05": {
     "series": "SIT",
@@ -5997,19 +5985,19 @@
     "series": "SVI",
     "number": "065",
     "cardName": "Magnézone ex",
-    "avgPrice": 0.89
+    "avgPrice": 0.84
   },
   "SVI081": {
     "series": "SVI",
     "number": "081",
     "cardName": "Miraidon ex",
-    "avgPrice": 0.46
+    "avgPrice": 0.47
   },
   "SVI088": {
     "series": "SVI",
     "number": "088",
     "cardName": "Branette ex",
-    "avgPrice": 0.53
+    "avgPrice": 0.49
   },
   "SVI143": {
     "series": "SVI",
@@ -6021,73 +6009,73 @@
     "series": "SVI",
     "number": "158",
     "cardName": "Fragroin ex",
-    "avgPrice": 0.42
+    "avgPrice": 0.4
   },
   "SVI201": {
     "series": "SVI",
     "number": "201",
     "cardName": "Terracool",
-    "avgPrice": 6.99
+    "avgPrice": 6.95
   },
   "SVI202": {
     "series": "SVI",
     "number": "202",
     "cardName": "Scovilain",
-    "avgPrice": 4.5
+    "avgPrice": 4.6
   },
   "SVI204": {
     "series": "SVI",
     "number": "204",
     "cardName": "Ramoloss",
-    "avgPrice": 22.5
+    "avgPrice": 21.24
   },
   "SVI205": {
     "series": "SVI",
     "number": "205",
     "cardName": "Flingouste",
-    "avgPrice": 5.33
+    "avgPrice": 5.08
   },
   "SVI206": {
     "series": "SVI",
     "number": "206",
     "cardName": "Taupikeau",
-    "avgPrice": 6.62
+    "avgPrice": 6.84
   },
   "SVI208": {
     "series": "SVI",
     "number": "208",
     "cardName": "Pachirisu",
-    "avgPrice": 12.37
+    "avgPrice": 12.24
   },
   "SVI210": {
     "series": "SVI",
     "number": "210",
     "cardName": "Soporifik",
-    "avgPrice": 26.82
+    "avgPrice": 27.32
   },
   "SVI211": {
     "series": "SVI",
     "number": "211",
     "cardName": "Tarsal",
-    "avgPrice": 29.38
+    "avgPrice": 29.15
   },
   "SVI212": {
     "series": "SVI",
     "number": "212",
     "cardName": "Kirlia",
-    "avgPrice": 25.07
+    "avgPrice": 24.62
   },
   "SVI213": {
     "series": "SVI",
     "number": "213",
     "cardName": "Pâtachiot",
-    "avgPrice": 6.3
+    "avgPrice": 6.42
   },
   "SVI214": {
     "series": "SVI",
     "number": "214",
     "cardName": "Toutombe",
-    "avgPrice": 10.93
+    "avgPrice": 10.59
   },
   "SVI215": {
     "series": "SVI",
@@ -6099,25 +6087,25 @@
     "series": "SVI",
     "number": "216",
     "cardName": "Mascaïman",
-    "avgPrice": 6.59
+    "avgPrice": 6.56
   },
   "SVI217": {
     "series": "SVI",
     "number": "217",
     "cardName": "Craparoi",
-    "avgPrice": 4.87
+    "avgPrice": 5.24
   },
   "SVI221": {
     "series": "SVI",
     "number": "221",
     "cardName": "Étourmi",
-    "avgPrice": 12.96
+    "avgPrice": 9.92
   },
   "SVI222": {
     "series": "SVI",
     "number": "222",
     "cardName": "Rongourmand",
-    "avgPrice": 5.25
+    "avgPrice": 5.61
   },
   "SVI223": {
     "series": "SVI",
@@ -6129,13 +6117,13 @@
     "series": "SVI",
     "number": "224",
     "cardName": "Arcanin ex",
-    "avgPrice": 8.75
+    "avgPrice": 8.42
   },
   "SVI225": {
     "series": "SVI",
     "number": "225",
     "cardName": "Léviator ex",
-    "avgPrice": 6.68
+    "avgPrice": 5.93
   },
   "SVI226": {
     "series": "SVI",
@@ -6147,7 +6135,7 @@
     "series": "SVI",
     "number": "228",
     "cardName": "Gardevoir ex",
-    "avgPrice": 4.05
+    "avgPrice": 4.99
   },
   "SVI230": {
     "series": "SVI",
@@ -6177,7 +6165,7 @@
     "series": "SVI",
     "number": "243",
     "cardName": "Filentrappe ex",
-    "avgPrice": 8.12
+    "avgPrice": 7.75
   },
   "SVI244": {
     "series": "SVI",
@@ -6207,7 +6195,7 @@
     "series": "SVI",
     "number": "250",
     "cardName": "Jacq",
-    "avgPrice": 4.75
+    "avgPrice": 5.0
   },
   "SVI253": {
     "series": "SVI",
@@ -6219,7 +6207,7 @@
     "series": "SVI",
     "number": "256",
     "cardName": "Super Bonbon",
-    "avgPrice": 6.48
+    "avgPrice": 5.77
   },
   "SVI258": {
     "series": "SVI",
@@ -6231,31 +6219,31 @@
     "series": "SVP",
     "number": "001",
     "cardName": "Poussacha",
-    "avgPrice": 5.25
+    "avgPrice": 5.47
   },
   "SVP002": {
     "series": "SVP",
     "number": "002",
     "cardName": "Chochodile",
-    "avgPrice": 4.04
+    "avgPrice": 4.0
   },
   "SVP003": {
     "series": "SVP",
     "number": "003",
     "cardName": "Coiffeton",
-    "avgPrice": 3.5
+    "avgPrice": 3.19
   },
   "SVP004": {
     "series": "SVP",
     "number": "004",
     "cardName": "Mimiqui ex",
-    "avgPrice": 0.69
+    "avgPrice": 0.99
   },
   "SVP005": {
     "series": "SVP",
     "number": "005",
     "cardName": "Palmaval",
-    "avgPrice": 4.5
+    "avgPrice": 4.62
   },
   "SVP006": {
     "series": "SVP",
@@ -6267,25 +6255,25 @@
     "series": "SVP",
     "number": "007",
     "cardName": "Brutalibré",
-    "avgPrice": 4.97
+    "avgPrice": 4.95
   },
   "SVP008": {
     "series": "SVP",
     "number": "008",
     "cardName": "Vrombotor",
-    "avgPrice": 4.33
+    "avgPrice": 3.5
   },
   "SVP010": {
     "series": "SVP",
     "number": "010",
     "cardName": "Cléopsytra",
-    "avgPrice": 10.66
+    "avgPrice": 8.12
   },
   "SVP011": {
     "series": "SVP",
     "number": "011",
     "cardName": "Arcanin",
-    "avgPrice": 0.41
+    "avgPrice": 0.46
   },
   "SVP012": {
     "series": "SVP",
@@ -6297,7 +6285,7 @@
     "series": "SVP",
     "number": "013",
     "cardName": "Miraidon",
-    "avgPrice": 9.75
+    "avgPrice": 8.75
   },
   "SVP014": {
     "series": "SVP",
@@ -6309,31 +6297,31 @@
     "series": "SVP",
     "number": "015",
     "cardName": "Lainergie",
-    "avgPrice": 3.08
+    "avgPrice": 3.05
   },
   "SVP016": {
     "series": "SVP",
     "number": "016",
     "cardName": "Pharamp ex",
-    "avgPrice": 4.53
+    "avgPrice": 4.37
   },
   "SVP017": {
     "series": "SVP",
     "number": "017",
     "cardName": "Lucario ex",
-    "avgPrice": 5.0
+    "avgPrice": 4.98
   },
   "SVP018": {
     "series": "SVP",
     "number": "018",
     "cardName": "Motorizard ex",
-    "avgPrice": 0.88
+    "avgPrice": 0.81
   },
   "SVP019": {
     "series": "SVP",
     "number": "019",
     "cardName": "Glaivodo",
-    "avgPrice": 4.87
+    "avgPrice": 4.62
   },
   "SVP020": {
     "series": "SVP",
@@ -6345,19 +6333,19 @@
     "series": "SVP",
     "number": "021",
     "cardName": "Cornèbre",
-    "avgPrice": 5.1
+    "avgPrice": 4.97
   },
   "SVP022": {
     "series": "SVP",
     "number": "022",
     "cardName": "Bekipan",
-    "avgPrice": 3.45
+    "avgPrice": 4.5
   },
   "SVP025": {
     "series": "SVP",
     "number": "025",
     "cardName": "Forgerette",
-    "avgPrice": 0.07
+    "avgPrice": 0.09
   },
   "SVP026": {
     "series": "SVP",
@@ -6369,19 +6357,19 @@
     "series": "SVP",
     "number": "027",
     "cardName": "Pikachu",
-    "avgPrice": 19.62
+    "avgPrice": 19.22
   },
   "SVP028": {
     "series": "SVP",
     "number": "028",
     "cardName": "Miraidon ex",
-    "avgPrice": 0.99
+    "avgPrice": 0.95
   },
   "SVP029": {
     "series": "SVP",
     "number": "029",
     "cardName": "Koraidon ex",
-    "avgPrice": 0.42
+    "avgPrice": 0.43
   },
   "SVP030": {
     "series": "SVP",
@@ -6411,13 +6399,13 @@
     "series": "SVP",
     "number": "036",
     "cardName": "Superdofin",
-    "avgPrice": 18.33
+    "avgPrice": 11.99
   },
   "SVP037": {
     "series": "SVP",
     "number": "037",
     "cardName": "Mélo",
-    "avgPrice": 18.43
+    "avgPrice": 18.23
   },
   "SVP038": {
     "series": "SVP",
@@ -6429,7 +6417,7 @@
     "series": "SVP",
     "number": "039",
     "cardName": "Mysdibule",
-    "avgPrice": 7.33
+    "avgPrice": 6.5
   },
   "SVP042": {
     "series": "SVP",
@@ -6441,43 +6429,43 @@
     "series": "SVP",
     "number": "043",
     "cardName": "Évoli",
-    "avgPrice": 0.5
+    "avgPrice": 0.8
   },
   "SVP044": {
     "series": "SVP",
     "number": "044",
     "cardName": "Salamèche",
-    "avgPrice": 29.0
+    "avgPrice": 29.47
   },
   "SVP046": {
     "series": "SVP",
     "number": "046",
     "cardName": "Bulbizarre",
-    "avgPrice": 0.34
+    "avgPrice": 0.45
   },
   "SVP047": {
     "series": "SVP",
     "number": "047",
     "cardName": "Salamèche",
-    "avgPrice": 0.5
+    "avgPrice": 0.53
   },
   "SVP048": {
     "series": "SVP",
     "number": "048",
     "cardName": "Carapuce",
-    "avgPrice": 0.46
+    "avgPrice": 0.5
   },
   "SVP049": {
     "series": "SVP",
     "number": "049",
     "cardName": "Électhor ex",
-    "avgPrice": 0.27
+    "avgPrice": 0.3
   },
   "SVP050": {
     "series": "SVP",
     "number": "050",
     "cardName": "Alakazam ex",
-    "avgPrice": 0.1
+    "avgPrice": 0.11
   },
   "SVP051": {
     "series": "SVP",
@@ -6489,25 +6477,25 @@
     "series": "SVP",
     "number": "052",
     "cardName": "Mewtwo",
-    "avgPrice": 61.88
+    "avgPrice": 65.6
   },
   "SVP053": {
     "series": "SVP",
     "number": "053",
     "cardName": "Mew ex",
-    "avgPrice": 89.6
+    "avgPrice": 88.95
   },
   "SVP054": {
     "series": "SVP",
     "number": "054",
     "cardName": "Amphinobi ex",
-    "avgPrice": 1.57
+    "avgPrice": 1.5
   },
   "SVP055": {
     "series": "SVP",
     "number": "055",
     "cardName": "Kangourex ex",
-    "avgPrice": 5.22
+    "avgPrice": 5.45
   },
   "SVP056": {
     "series": "SVP",
@@ -6519,13 +6507,13 @@
     "series": "SVP",
     "number": "057",
     "cardName": "Yuyu",
-    "avgPrice": 6.0
+    "avgPrice": 7.0
   },
   "SVP058": {
     "series": "SVP",
     "number": "058",
     "cardName": "Hotte-de-Fer",
-    "avgPrice": 4.16
+    "avgPrice": 3.45
   },
   "SVP059": {
     "series": "SVP",
@@ -6537,7 +6525,7 @@
     "series": "SVP",
     "number": "060",
     "cardName": "Exagide",
-    "avgPrice": 3.75
+    "avgPrice": 3.5
   },
   "SVP063": {
     "series": "SVP",
@@ -6549,13 +6537,13 @@
     "series": "SVP",
     "number": "064",
     "cardName": "Cryodo",
-    "avgPrice": 0.07
+    "avgPrice": 0.06
   },
   "SVP065": {
     "series": "SVP",
     "number": "065",
     "cardName": "Hurle-Queue",
-    "avgPrice": 4.5
+    "avgPrice": 3.97
   },
   "SVP066": {
     "series": "SVP",
@@ -6567,13 +6555,13 @@
     "series": "SVP",
     "number": "067",
     "cardName": "Rugit-Lune ex",
-    "avgPrice": 1.25
+    "avgPrice": 1.09
   },
   "SVP068": {
     "series": "SVP",
     "number": "068",
     "cardName": "Garde-de-Fer ex",
-    "avgPrice": 2.0
+    "avgPrice": 1.0
   },
   "SVP069": {
     "series": "SVP",
@@ -6603,19 +6591,19 @@
     "series": "SVP",
     "number": "073",
     "cardName": "Roue-de-Fer ex",
-    "avgPrice": 0.45
+    "avgPrice": 0.43
   },
   "SVP074": {
     "series": "SVP",
     "number": "074",
     "cardName": "Dracaufeu ex",
-    "avgPrice": 7.44
+    "avgPrice": 8.0
   },
   "SVP075": {
     "series": "SVP",
     "number": "075",
     "cardName": "Mimiqui",
-    "avgPrice": 4.87
+    "avgPrice": 4.99
   },
   "SVP076": {
     "series": "SVP",
@@ -6639,13 +6627,13 @@
     "series": "SVP",
     "number": "097",
     "cardName": "Flotte-Mèche",
-    "avgPrice": 2.94
+    "avgPrice": 2.73
   },
   "SVP105": {
     "series": "SVP",
     "number": "105",
     "cardName": "Carmadura ex",
-    "avgPrice": 6.92
+    "avgPrice": 6.89
   },
   "SVP114": {
     "series": "SVP",
@@ -6669,7 +6657,7 @@
     "series": "SVP",
     "number": "123",
     "cardName": "Ogerpon Masque Turquoise",
-    "avgPrice": 1.82
+    "avgPrice": 1.92
   },
   "SVP125": {
     "series": "SVP",
@@ -6681,25 +6669,25 @@
     "series": "SVP",
     "number": "126",
     "cardName": "Superdofin ex",
-    "avgPrice": 0.5
+    "avgPrice": 0.53
   },
   "SVP127": {
     "series": "SVP",
     "number": "127",
     "cardName": "Serpente-Eau ex",
-    "avgPrice": 0.92
+    "avgPrice": 0.7
   },
   "SVP128": {
     "series": "SVP",
     "number": "128",
     "cardName": "Vert-de-Fer ex",
-    "avgPrice": 0.69
+    "avgPrice": 0.68
   },
   "SVP129": {
     "series": "SVP",
     "number": "129",
     "cardName": "Pêchaminus",
-    "avgPrice": 1.38
+    "avgPrice": 1.48
   },
   "SVP130": {
     "series": "SVP",
@@ -6711,7 +6699,7 @@
     "series": "SVP",
     "number": "131",
     "cardName": "Hyporoi ex",
-    "avgPrice": 26.74
+    "avgPrice": 25.0
   },
   "SVP139": {
     "series": "SVP",
@@ -6729,7 +6717,7 @@
     "series": "SVP",
     "number": "141",
     "cardName": "Noarfang",
-    "avgPrice": 2.05
+    "avgPrice": 2.25
   },
   "SVP143": {
     "series": "SVP",
@@ -6741,19 +6729,19 @@
     "series": "SVP",
     "number": "146",
     "cardName": "Chef-de-Fer ex",
-    "avgPrice": 0.99
+    "avgPrice": 0.96
   },
   "SVP154": {
     "series": "SVP",
     "number": "154",
     "cardName": "Wimessir",
-    "avgPrice": 19.0
+    "avgPrice": 19.75
   },
   "SVP159": {
     "series": "SVP",
     "number": "159",
     "cardName": "Magnéton",
-    "avgPrice": 13.97
+    "avgPrice": 12.22
   },
   "SVP162": {
     "series": "SVP",
@@ -6765,25 +6753,25 @@
     "series": "SVP",
     "number": "163",
     "cardName": "Pyrobut ex",
-    "avgPrice": 3.83
+    "avgPrice": 3.81
   },
   "SVP164": {
     "series": "SVP",
     "number": "164",
     "cardName": "Lokhlass ex",
-    "avgPrice": 4.96
+    "avgPrice": 4.91
   },
   "SVP165": {
     "series": "SVP",
     "number": "165",
     "cardName": "Terapagos ex",
-    "avgPrice": 3.0
+    "avgPrice": 2.99
   },
   "SVP166": {
     "series": "SVP",
     "number": "166",
     "cardName": "Ogerpon Masque Turquoise ex",
-    "avgPrice": 1.27
+    "avgPrice": 1.63
   },
   "SVP168": {
     "series": "SVP",
@@ -6843,13 +6831,13 @@
     "series": "SVP",
     "number": "197",
     "cardName": "Koraidon ex",
-    "avgPrice": 0.4
+    "avgPrice": 0.37
   },
   "SVP203": {
     "series": "SVP",
     "number": "203",
     "cardName": "Qulbutoké de la Team Rocket",
-    "avgPrice": 5.25
+    "avgPrice": 5.31
   },
   "SVP204": {
     "series": "SVP",
@@ -6891,7 +6879,7 @@
     "series": "SVP",
     "number": "220",
     "cardName": "Entraînement de Karatéka",
-    "avgPrice": 2.6
+    "avgPrice": 2.52
   },
   "SVP223": {
     "series": "SVP",
@@ -7119,7 +7107,7 @@
     "series": "TEF",
     "number": "120",
     "cardName": "Koraidon ex",
-    "avgPrice": 0.68
+    "avgPrice": 0.55
   },
   "TEF154": {
     "series": "TEF",
@@ -7131,13 +7119,13 @@
     "series": "TEF",
     "number": "166",
     "cardName": "Haydaim",
-    "avgPrice": 24.79
+    "avgPrice": 23.36
   },
   "TEF168": {
     "series": "TEF",
     "number": "168",
     "cardName": "Frissonille",
-    "avgPrice": 4.61
+    "avgPrice": 4.54
   },
   "TEF169": {
     "series": "TEF",
@@ -7149,13 +7137,13 @@
     "series": "TEF",
     "number": "171",
     "cardName": "Symbios",
-    "avgPrice": 8.35
+    "avgPrice": 8.0
   },
   "TEF172": {
     "series": "TEF",
     "number": "172",
     "cardName": "Bombydou",
-    "avgPrice": 4.92
+    "avgPrice": 4.99
   },
   "TEF173": {
     "series": "TEF",
@@ -7185,7 +7173,7 @@
     "series": "TEF",
     "number": "180",
     "cardName": "Excelangue",
-    "avgPrice": 10.0
+    "avgPrice": 9.87
   },
   "TEF191": {
     "series": "TEF",
@@ -7209,7 +7197,7 @@
     "series": "TEF",
     "number": "198",
     "cardName": "Décodage de Décryptomane",
-    "avgPrice": 3.25
+    "avgPrice": 3.5
   },
   "TEF199": {
     "series": "TEF",
@@ -7221,13 +7209,13 @@
     "series": "TEF",
     "number": "212",
     "cardName": "Salvio",
-    "avgPrice": 21.75
+    "avgPrice": 21.72
   },
   "TWM025": {
     "series": "TWM",
     "number": "025",
     "cardName": "Ogerpon Masque Turquoise ex",
-    "avgPrice": 1.65
+    "avgPrice": 1.59
   },
   "TWM061": {
     "series": "TWM",
@@ -7251,19 +7239,19 @@
     "series": "TWM",
     "number": "130",
     "cardName": "Lanssorien ex",
-    "avgPrice": 0.97
+    "avgPrice": 0.99
   },
   "TWM141": {
     "series": "TWM",
     "number": "141",
     "cardName": "Ursaking Lune Vermeille ex",
-    "avgPrice": 1.34
+    "avgPrice": 1.0
   },
   "TWM162": {
     "series": "TWM",
     "number": "162",
     "cardName": "Rappel Cyclone",
-    "avgPrice": 0.34
+    "avgPrice": 0.3
   },
   "TWM164": {
     "series": "TWM",
@@ -7275,13 +7263,13 @@
     "series": "TWM",
     "number": "165",
     "cardName": "Tampon Injuste",
-    "avgPrice": 0.81
+    "avgPrice": 2.3
   },
   "TWM168": {
     "series": "TWM",
     "number": "168",
     "cardName": "Scarabrute",
-    "avgPrice": 8.62
+    "avgPrice": 8.75
   },
   "TWM169": {
     "series": "TWM",
@@ -7299,13 +7287,13 @@
     "series": "TWM",
     "number": "172",
     "cardName": "Chartor",
-    "avgPrice": 3.98
+    "avgPrice": 3.87
   },
   "TWM177": {
     "series": "TWM",
     "number": "177",
     "cardName": "Iguolta",
-    "avgPrice": 4.49
+    "avgPrice": 4.47
   },
   "TWM178": {
     "series": "TWM",
@@ -7317,7 +7305,7 @@
     "series": "TWM",
     "number": "180",
     "cardName": "Amovénus",
-    "avgPrice": 6.25
+    "avgPrice": 5.58
   },
   "TWM182": {
     "series": "TWM",
@@ -7335,19 +7323,19 @@
     "series": "TWM",
     "number": "187",
     "cardName": "Leveinard",
-    "avgPrice": 18.47
+    "avgPrice": 18.37
   },
   "TWM188": {
     "series": "TWM",
     "number": "188",
     "cardName": "Évoli",
-    "avgPrice": 51.25
+    "avgPrice": 54.0
   },
   "TWM189": {
     "series": "TWM",
     "number": "189",
     "cardName": "Théffroyable ex",
-    "avgPrice": 1.54
+    "avgPrice": 1.49
   },
   "TWM190": {
     "series": "TWM",
@@ -7359,7 +7347,7 @@
     "series": "TWM",
     "number": "191",
     "cardName": "Volcaropod ex",
-    "avgPrice": 1.98
+    "avgPrice": 2.0
   },
   "TWM193": {
     "series": "TWM",
@@ -7383,19 +7371,19 @@
     "series": "TWM",
     "number": "199",
     "cardName": "Ogerpon Masque de la Pierre ex",
-    "avgPrice": 4.11
+    "avgPrice": 3.88
   },
   "TWM201": {
     "series": "TWM",
     "number": "201",
     "cardName": "Leuphorie ex",
-    "avgPrice": 3.63
+    "avgPrice": 3.7
   },
   "TWM202": {
     "series": "TWM",
     "number": "202",
     "cardName": "Ursaking Lune Vermeille ex",
-    "avgPrice": 2.94
+    "avgPrice": 2.8
   },
   "TWM209": {
     "series": "TWM",
@@ -7413,7 +7401,7 @@
     "series": "TWM",
     "number": "216",
     "cardName": "Ursaking Lune Vermeille ex",
-    "avgPrice": 34.12
+    "avgPrice": 32.88
   },
   "TWM223": {
     "series": "TWM",
@@ -8584,5 +8572,4691 @@
     "number": "240",
     "cardName": "Recherches Professorales - Professeure Olim",
     "avgPrice": 3.1
+  },
+  "PRE023": {
+    "series": "PRE",
+    "number": "023",
+    "cardName": "Aquali ex",
+    "avgPrice": 2.0
+  },
+  "PRE028": {
+    "series": "PRE",
+    "number": "028",
+    "cardName": "Pikachu ex",
+    "avgPrice": 1.31
+  },
+  "PRE031": {
+    "series": "PRE",
+    "number": "031",
+    "cardName": "Paume-de-Fer ex",
+    "avgPrice": 0.66
+  },
+  "PRE032": {
+    "series": "PRE",
+    "number": "032",
+    "cardName": "Épine-de-Fer ex",
+    "avgPrice": 0.92
+  },
+  "PRE034": {
+    "series": "PRE",
+    "number": "034",
+    "cardName": "Mentali ex",
+    "avgPrice": 1.94
+  },
+  "PRE051": {
+    "series": "PRE",
+    "number": "051",
+    "cardName": "Lucario ex",
+    "avgPrice": 0.72
+  },
+  "PRE058": {
+    "series": "PRE",
+    "number": "058",
+    "cardName": "Ogerpon Masque de la Pierre ex",
+    "avgPrice": 1.19
+  },
+  "PRE064": {
+    "series": "PRE",
+    "number": "064",
+    "cardName": "Tyranocif ex",
+    "avgPrice": 1.0
+  },
+  "PRE076": {
+    "series": "PRE",
+    "number": "076",
+    "cardName": "Ronflex ex",
+    "avgPrice": 0.79
+  },
+  "PRE117": {
+    "series": "PRE",
+    "number": "117",
+    "cardName": "Ceinture Maximale",
+    "avgPrice": 0.5
+  },
+  "PRE119": {
+    "series": "PRE",
+    "number": "119",
+    "cardName": "Attrape-Ultime",
+    "avgPrice": 0.2
+  },
+  "PRE131": {
+    "series": "PRE",
+    "number": "131",
+    "cardName": "Détecteur de Trésors",
+    "avgPrice": 0.13
+  },
+  "PRE144": {
+    "series": "PRE",
+    "number": "144",
+    "cardName": "Phyllali ex",
+    "avgPrice": 184.99
+  },
+  "PRE145": {
+    "series": "PRE",
+    "number": "145",
+    "cardName": "Ogerpon Masque Turquoise ex",
+    "avgPrice": 16.87
+  },
+  "PRE146": {
+    "series": "PRE",
+    "number": "146",
+    "cardName": "Pyroli ex",
+    "avgPrice": 156.0
+  },
+  "PRE147": {
+    "series": "PRE",
+    "number": "147",
+    "cardName": "Malvalame ex",
+    "avgPrice": 72.0
+  },
+  "PRE148": {
+    "series": "PRE",
+    "number": "148",
+    "cardName": "Ogerpon Masque du Fourneau ex",
+    "avgPrice": 20.0
+  },
+  "PRE150": {
+    "series": "PRE",
+    "number": "150",
+    "cardName": "Givrali ex",
+    "avgPrice": 158.0
+  },
+  "PRE151": {
+    "series": "PRE",
+    "number": "151",
+    "cardName": "Superdofin ex",
+    "avgPrice": 59.49
+  },
+  "PRE152": {
+    "series": "PRE",
+    "number": "152",
+    "cardName": "Ogerpon Masque du Puits ex",
+    "avgPrice": 21.24
+  },
+  "PRE153": {
+    "series": "PRE",
+    "number": "153",
+    "cardName": "Voltali ex",
+    "avgPrice": 130.95
+  },
+  "PRE154": {
+    "series": "PRE",
+    "number": "154",
+    "cardName": "Paume-de-Fer ex",
+    "avgPrice": 53.71
+  },
+  "PRE155": {
+    "series": "PRE",
+    "number": "155",
+    "cardName": "Mentali ex",
+    "avgPrice": 214.75
+  },
+  "PRE156": {
+    "series": "PRE",
+    "number": "156",
+    "cardName": "Nymphali ex",
+    "avgPrice": 251.25
+  },
+  "PRE157": {
+    "series": "PRE",
+    "number": "157",
+    "cardName": "Garde-de-Fer ex",
+    "avgPrice": 50.75
+  },
+  "PRE158": {
+    "series": "PRE",
+    "number": "158",
+    "cardName": "Chef-de-Fer ex",
+    "avgPrice": 41.23
+  },
+  "PRE159": {
+    "series": "PRE",
+    "number": "159",
+    "cardName": "Pelage-Sablé ex",
+    "avgPrice": 29.84
+  },
+  "PRE161": {
+    "series": "PRE",
+    "number": "161",
+    "cardName": "Noctali ex",
+    "avgPrice": 887.25
+  },
+  "PRE162": {
+    "series": "PRE",
+    "number": "162",
+    "cardName": "Rugit-Lune ex",
+    "avgPrice": 128.75
+  },
+  "PRE163": {
+    "series": "PRE",
+    "number": "163",
+    "cardName": "Pêchaminus ex",
+    "avgPrice": 26.33
+  },
+  "PRE164": {
+    "series": "PRE",
+    "number": "164",
+    "cardName": "Gromago ex",
+    "avgPrice": 43.5
+  },
+  "PRE165": {
+    "series": "PRE",
+    "number": "165",
+    "cardName": "Lanssorien ex",
+    "avgPrice": 63.47
+  },
+  "PRE166": {
+    "series": "PRE",
+    "number": "166",
+    "cardName": "Ire-Foudre ex",
+    "avgPrice": 79.0
+  },
+  "PRE167": {
+    "series": "PRE",
+    "number": "167",
+    "cardName": "Évoli ex",
+    "avgPrice": 129.97
+  },
+  "PRE168": {
+    "series": "PRE",
+    "number": "168",
+    "cardName": "Ursaking Lune Vermeille ex",
+    "avgPrice": 48.75
+  },
+  "PRE169": {
+    "series": "PRE",
+    "number": "169",
+    "cardName": "Terapagos ex",
+    "avgPrice": 38.0
+  },
+  "PRE170": {
+    "series": "PRE",
+    "number": "170",
+    "cardName": "Nérine",
+    "avgPrice": 24.1
+  },
+  "PRE171": {
+    "series": "PRE",
+    "number": "171",
+    "cardName": "Rubépin",
+    "avgPrice": 30.74
+  },
+  "PRE172": {
+    "series": "PRE",
+    "number": "172",
+    "cardName": "Irido",
+    "avgPrice": 27.73
+  },
+  "PRE173": {
+    "series": "PRE",
+    "number": "173",
+    "cardName": "Art Secret de Jeannine",
+    "avgPrice": 33.62
+  },
+  "PRE175": {
+    "series": "PRE",
+    "number": "175",
+    "cardName": "Taro",
+    "avgPrice": 27.75
+  },
+  "PRE176": {
+    "series": "PRE",
+    "number": "176",
+    "cardName": "Vert-de-Fer ex",
+    "avgPrice": 7.01
+  },
+  "PRE178": {
+    "series": "PRE",
+    "number": "178",
+    "cardName": "Serpente-Eau ex",
+    "avgPrice": 9.0
+  },
+  "PRE179": {
+    "series": "PRE",
+    "number": "179",
+    "cardName": "Pikachu ex",
+    "avgPrice": 48.12
+  },
+  "PRE180": {
+    "series": "PRE",
+    "number": "180",
+    "cardName": "Terapagos ex",
+    "avgPrice": 10.75
+  },
+  "SFA038": {
+    "series": "SFA",
+    "number": "038",
+    "cardName": "Favianos ex",
+    "avgPrice": 2.25
+  },
+  "SFA039": {
+    "series": "SFA",
+    "number": "039",
+    "cardName": "Pêchaminus ex",
+    "avgPrice": 0.87
+  },
+  "SFA060": {
+    "series": "SFA",
+    "number": "060",
+    "cardName": "Zone de Neutralisation",
+    "avgPrice": 0.5
+  },
+  "SFA066": {
+    "series": "SFA",
+    "number": "066",
+    "cardName": "Démolosse",
+    "avgPrice": 24.0
+  },
+  "SFA070": {
+    "series": "SFA",
+    "number": "070",
+    "cardName": "Noctunoir",
+    "avgPrice": 14.47
+  },
+  "SFA072": {
+    "series": "SFA",
+    "number": "072",
+    "cardName": "Fortusimia",
+    "avgPrice": 14.99
+  },
+  "SFA074": {
+    "series": "SFA",
+    "number": "074",
+    "cardName": "Félicanis",
+    "avgPrice": 10.0
+  },
+  "SVP149": {
+    "series": "SVP",
+    "number": "149",
+    "cardName": "Pêchaminus",
+    "avgPrice": 0.02
+  },
+  "SFA077": {
+    "series": "SFA",
+    "number": "077",
+    "cardName": "Incisache",
+    "avgPrice": 9.97
+  },
+  "SFA078": {
+    "series": "SFA",
+    "number": "078",
+    "cardName": "Persian",
+    "avgPrice": 50.88
+  },
+  "SFA081": {
+    "series": "SFA",
+    "number": "081",
+    "cardName": "Vrombotor ex",
+    "avgPrice": 2.66
+  },
+  "SFA084": {
+    "series": "SFA",
+    "number": "084",
+    "cardName": "Favianos ex",
+    "avgPrice": 6.3
+  },
+  "LORTG16": {
+    "series": "LOR",
+    "number": "TG16",
+    "cardName": "Pikachu V",
+    "avgPrice": 86.0
+  },
+  "ASC289": {
+    "series": "ASC",
+    "number": "289",
+    "cardName": "Métalosse ex de Pierre",
+    "avgPrice": 94.0
+  },
+  "FST023": {
+    "series": "FST",
+    "number": "023",
+    "cardName": "Gorythmic VMAX",
+    "avgPrice": 2.5
+  },
+  "MEP029": {
+    "series": "MEP",
+    "number": "029",
+    "cardName": "Mega Dracaufeu X ex",
+    "avgPrice": 2.43
+  },
+  "DAA116": {
+    "series": "DAA",
+    "number": "116",
+    "cardName": "Éthernatos V",
+    "avgPrice": 2.15
+  },
+  "MEP030": {
+    "series": "MEP",
+    "number": "030",
+    "cardName": "Mega Dracaufeu Y ex",
+    "avgPrice": 3.0
+  },
+  "SWSH239": {
+    "series": "SWSH",
+    "number": "239",
+    "cardName": "Clamiral de Hisui V",
+    "avgPrice": 0.92
+  },
+  "TWM175": {
+    "series": "TWM",
+    "number": "175",
+    "cardName": "Phione",
+    "avgPrice": 7.0
+  },
+  "PAL198": {
+    "series": "PAL",
+    "number": "198",
+    "cardName": "Virovent",
+    "avgPrice": 6.92
+  },
+  "PAL220": {
+    "series": "PAL",
+    "number": "220",
+    "cardName": "Selutin",
+    "avgPrice": 5.97
+  },
+  "PAL214": {
+    "series": "PAL",
+    "number": "214",
+    "cardName": "Bacabouh",
+    "avgPrice": 6.0
+  },
+  "SVP193": {
+    "series": "SVP",
+    "number": "193",
+    "cardName": "Zacian ex de Nabil",
+    "avgPrice": 0.17
+  },
+  "PAL247": {
+    "series": "PAL",
+    "number": "247",
+    "cardName": "Tapatoès ex",
+    "avgPrice": 1.77
+  },
+  "TWM220": {
+    "series": "TWM",
+    "number": "220",
+    "cardName": "Lithia",
+    "avgPrice": 48.05
+  },
+  "SVP218": {
+    "series": "SVP",
+    "number": "218",
+    "cardName": "Persian ex de la Team Rocket",
+    "avgPrice": 0.39
+  },
+  "PAR220": {
+    "series": "PAR",
+    "number": "220",
+    "cardName": "Sucreine ex",
+    "avgPrice": 2.83
+  },
+  "PAR258": {
+    "series": "PAR",
+    "number": "258",
+    "cardName": "Cayenn",
+    "avgPrice": 10.99
+  },
+  "PAL244": {
+    "series": "PAL",
+    "number": "244",
+    "cardName": "Terraiste de Paldea ex",
+    "avgPrice": 2.0
+  },
+  "TEF081": {
+    "series": "TEF",
+    "number": "081",
+    "cardName": "Chef-de-Fer ex",
+    "avgPrice": 0.73
+  },
+  "SFA086": {
+    "series": "SFA",
+    "number": "086",
+    "cardName": "Cassiopée",
+    "avgPrice": 2.92
+  },
+  "SFA087": {
+    "series": "SFA",
+    "number": "087",
+    "cardName": "Ténacité de Nikolaï",
+    "avgPrice": 2.93
+  },
+  "SFA088": {
+    "series": "SFA",
+    "number": "088",
+    "cardName": "Art Secret de Jeannine",
+    "avgPrice": 3.0
+  },
+  "SFA090": {
+    "series": "SFA",
+    "number": "090",
+    "cardName": "Félicanis ex",
+    "avgPrice": 29.96
+  },
+  "SFA091": {
+    "series": "SFA",
+    "number": "091",
+    "cardName": "Fortusimia ex",
+    "avgPrice": 24.75
+  },
+  "SFA092": {
+    "series": "SFA",
+    "number": "092",
+    "cardName": "Favianos ex",
+    "avgPrice": 33.62
+  },
+  "SFA093": {
+    "series": "SFA",
+    "number": "093",
+    "cardName": "Pêchaminus ex",
+    "avgPrice": 29.25
+  },
+  "SFA094": {
+    "series": "SFA",
+    "number": "094",
+    "cardName": "Cassiopée",
+    "avgPrice": 33.49
+  },
+  "SFA095": {
+    "series": "SFA",
+    "number": "095",
+    "cardName": "Pêchaminus ex",
+    "avgPrice": 57.99
+  },
+  "SFA096": {
+    "series": "SFA",
+    "number": "096",
+    "cardName": "Urne Terrestre",
+    "avgPrice": 39.88
+  },
+  "SFA097": {
+    "series": "SFA",
+    "number": "097",
+    "cardName": "Sablier du Pouvoir",
+    "avgPrice": 40.12
+  },
+  "SFA098": {
+    "series": "SFA",
+    "number": "098",
+    "cardName": "Énergie Obscurité de base",
+    "avgPrice": 62.98
+  },
+  "TWM023": {
+    "series": "TWM",
+    "number": "023",
+    "cardName": "Théffroyable ex",
+    "avgPrice": 0.4
+  },
+  "TWM029": {
+    "series": "TWM",
+    "number": "029",
+    "cardName": "Volcaropod ex",
+    "avgPrice": 0.48
+  },
+  "TWM040": {
+    "series": "TWM",
+    "number": "040",
+    "cardName": "Ogerpon Masque du Fourneau ex",
+    "avgPrice": 0.42
+  },
+  "TWM064": {
+    "series": "TWM",
+    "number": "064",
+    "cardName": "Ogerpon Masque du Puits ex",
+    "avgPrice": 0.98
+  },
+  "TWM077": {
+    "series": "TWM",
+    "number": "077",
+    "cardName": "Épine-de-Fer ex",
+    "avgPrice": 0.62
+  },
+  "TWM094": {
+    "series": "TWM",
+    "number": "094",
+    "cardName": "Hurle-Queue ex",
+    "avgPrice": 0.23
+  },
+  "TWM112": {
+    "series": "TWM",
+    "number": "112",
+    "cardName": "Ogerpon Masque de la Pierre ex",
+    "avgPrice": 1.0
+  },
+  "TWM134": {
+    "series": "TWM",
+    "number": "134",
+    "cardName": "Leuphorie ex",
+    "avgPrice": 0.63
+  },
+  "TWM152": {
+    "series": "TWM",
+    "number": "152",
+    "cardName": "Hyper Arôme",
+    "avgPrice": 0.1
+  },
+  "TWM163": {
+    "series": "TWM",
+    "number": "163",
+    "cardName": "Boîte à Secrets",
+    "avgPrice": 8.73
+  },
+  "TWM167": {
+    "series": "TWM",
+    "number": "167",
+    "cardName": "Énergie Héritage",
+    "avgPrice": 0.99
+  },
+  "TWM171": {
+    "series": "TWM",
+    "number": "171",
+    "cardName": "Poltchageist",
+    "avgPrice": 4.22
+  },
+  "TWM173": {
+    "series": "TWM",
+    "number": "173",
+    "cardName": "Simiabraz",
+    "avgPrice": 14.72
+  },
+  "TWM174": {
+    "series": "TWM",
+    "number": "174",
+    "cardName": "Momartik",
+    "avgPrice": 6.85
+  },
+  "TWM176": {
+    "series": "TWM",
+    "number": "176",
+    "cardName": "Nigosier",
+    "avgPrice": 3.98
+  },
+  "TWM179": {
+    "series": "TWM",
+    "number": "179",
+    "cardName": "Éoko",
+    "avgPrice": 3.87
+  },
+  "TWM181": {
+    "series": "TWM",
+    "number": "181",
+    "cardName": "Caninos de Hisui",
+    "avgPrice": 11.12
+  },
+  "TWM183": {
+    "series": "TWM",
+    "number": "183",
+    "cardName": "Charpenti",
+    "avgPrice": 3.96
+  },
+  "TWM185": {
+    "series": "TWM",
+    "number": "185",
+    "cardName": "Verpom",
+    "avgPrice": 4.87
+  },
+  "TWM186": {
+    "series": "TWM",
+    "number": "186",
+    "cardName": "Nigirigon",
+    "avgPrice": 10.33
+  },
+  "TWM192": {
+    "series": "TWM",
+    "number": "192",
+    "cardName": "Ogerpon Masque du Fourneau ex",
+    "avgPrice": 2.87
+  },
+  "TWM194": {
+    "series": "TWM",
+    "number": "194",
+    "cardName": "Ogerpon Masque du Puits ex",
+    "avgPrice": 3.02
+  },
+  "TWM196": {
+    "series": "TWM",
+    "number": "196",
+    "cardName": "Épine-de-Fer ex",
+    "avgPrice": 3.44
+  },
+  "TWM197": {
+    "series": "TWM",
+    "number": "197",
+    "cardName": "Hurle-Queue ex",
+    "avgPrice": 2.68
+  },
+  "TWM200": {
+    "series": "TWM",
+    "number": "200",
+    "cardName": "Lanssorien ex",
+    "avgPrice": 6.97
+  },
+  "TWM203": {
+    "series": "TWM",
+    "number": "203",
+    "cardName": "Intendant",
+    "avgPrice": 0.95
+  },
+  "TWM204": {
+    "series": "TWM",
+    "number": "204",
+    "cardName": "Roseille",
+    "avgPrice": 4.6
+  },
+  "TWM205": {
+    "series": "TWM",
+    "number": "205",
+    "cardName": "Hassa",
+    "avgPrice": 1.91
+  },
+  "TWM206": {
+    "series": "TWM",
+    "number": "206",
+    "cardName": "Kassis",
+    "avgPrice": 3.49
+  },
+  "TWM207": {
+    "series": "TWM",
+    "number": "207",
+    "cardName": "Soutien de Néphie",
+    "avgPrice": 3.54
+  },
+  "TWM208": {
+    "series": "TWM",
+    "number": "208",
+    "cardName": "Lucio",
+    "avgPrice": 1.07
+  },
+  "TWM211": {
+    "series": "TWM",
+    "number": "211",
+    "cardName": "Ogerpon Masque Turquoise ex",
+    "avgPrice": 23.0
+  },
+  "TWM212": {
+    "series": "TWM",
+    "number": "212",
+    "cardName": "Ogerpon Masque du Fourneau ex",
+    "avgPrice": 19.87
+  },
+  "TWM213": {
+    "series": "TWM",
+    "number": "213",
+    "cardName": "Ogerpon Masque du Puits ex",
+    "avgPrice": 20.95
+  },
+  "TWM214": {
+    "series": "TWM",
+    "number": "214",
+    "cardName": "Amphinobi ex",
+    "avgPrice": 210.75
+  },
+  "TWM215": {
+    "series": "TWM",
+    "number": "215",
+    "cardName": "Ogerpon Masque de la Pierre ex",
+    "avgPrice": 19.99
+  },
+  "TWM217": {
+    "series": "TWM",
+    "number": "217",
+    "cardName": "Roseille",
+    "avgPrice": 38.1
+  },
+  "TWM218": {
+    "series": "TWM",
+    "number": "218",
+    "cardName": "Kassis",
+    "avgPrice": 28.12
+  },
+  "TWM219": {
+    "series": "TWM",
+    "number": "219",
+    "cardName": "Soutien de Néphie",
+    "avgPrice": 25.0
+  },
+  "TWM221": {
+    "series": "TWM",
+    "number": "221",
+    "cardName": "Ogerpon Masque Turquoise ex",
+    "avgPrice": 14.71
+  },
+  "TWM222": {
+    "series": "TWM",
+    "number": "222",
+    "cardName": "Ursaking Lune Vermeille ex",
+    "avgPrice": 15.72
+  },
+  "TWM224": {
+    "series": "TWM",
+    "number": "224",
+    "cardName": "Maillet Amélioré",
+    "avgPrice": 7.0
+  },
+  "TWM225": {
+    "series": "TWM",
+    "number": "225",
+    "cardName": "Planche de Sauvetage",
+    "avgPrice": 6.37
+  },
+  "TWM226": {
+    "series": "TWM",
+    "number": "226",
+    "cardName": "Énergie Lumineuse",
+    "avgPrice": 9.38
+  },
+  "TEF012": {
+    "series": "TEF",
+    "number": "012",
+    "cardName": "Torterra ex",
+    "avgPrice": 0.91
+  },
+  "TEF022": {
+    "series": "TEF",
+    "number": "022",
+    "cardName": "Scovilain ex",
+    "avgPrice": 0.82
+  },
+  "TEF025": {
+    "series": "TEF",
+    "number": "025",
+    "cardName": "Vert-de-Fer ex",
+    "avgPrice": 0.8
+  },
+  "TEF034": {
+    "series": "TEF",
+    "number": "034",
+    "cardName": "Félinferno ex",
+    "avgPrice": 0.61
+  },
+  "TEF060": {
+    "series": "TEF",
+    "number": "060",
+    "cardName": "Triopikeau ex",
+    "avgPrice": 0.43
+  },
+  "TEF099": {
+    "series": "TEF",
+    "number": "099",
+    "cardName": "Roc-de-Fer ex",
+    "avgPrice": 0.47
+  },
+  "TEF104": {
+    "series": "TEF",
+    "number": "104",
+    "cardName": "Ectoplasma ex",
+    "avgPrice": 2.0
+  },
+  "TEF108": {
+    "series": "TEF",
+    "number": "108",
+    "cardName": "Farigiraf ex",
+    "avgPrice": 0.94
+  },
+  "TEF111": {
+    "series": "TEF",
+    "number": "111",
+    "cardName": "Cizayox ex",
+    "avgPrice": 0.92
+  },
+  "TEF122": {
+    "series": "TEF",
+    "number": "122",
+    "cardName": "Miraidon ex",
+    "avgPrice": 0.9
+  },
+  "TEF123": {
+    "series": "TEF",
+    "number": "123",
+    "cardName": "Ire-Foudre ex",
+    "avgPrice": 1.12
+  },
+  "TEF141": {
+    "series": "TEF",
+    "number": "141",
+    "cardName": "Tambour Éveil",
+    "avgPrice": 0.67
+  },
+  "TEF152": {
+    "series": "TEF",
+    "number": "152",
+    "cardName": "Cape Héroïque",
+    "avgPrice": 6.08
+  },
+  "TEF153": {
+    "series": "TEF",
+    "number": "153",
+    "cardName": "Master Ball",
+    "avgPrice": 1.05
+  },
+  "TEF157": {
+    "series": "TEF",
+    "number": "157",
+    "cardName": "Attrape-Ultime",
+    "avgPrice": 1.0
+  },
+  "TEF158": {
+    "series": "TEF",
+    "number": "158",
+    "cardName": "Capsule de Redémarrage",
+    "avgPrice": 0.43
+  },
+  "TEF162": {
+    "series": "TEF",
+    "number": "162",
+    "cardName": "Néo-Énergie Sup",
+    "avgPrice": 9.17
+  },
+  "TEF163": {
+    "series": "TEF",
+    "number": "163",
+    "cardName": "Tengalice",
+    "avgPrice": 16.87
+  },
+  "TEF164": {
+    "series": "TEF",
+    "number": "164",
+    "cardName": "Boskara",
+    "avgPrice": 8.42
+  },
+  "TEF165": {
+    "series": "TEF",
+    "number": "165",
+    "cardName": "Vivaldaim",
+    "avgPrice": 14.5
+  },
+  "TEF167": {
+    "series": "TEF",
+    "number": "167",
+    "cardName": "Flamiaou‎‎",
+    "avgPrice": 9.95
+  },
+  "TEF170": {
+    "series": "TEF",
+    "number": "170",
+    "cardName": "Archéomire",
+    "avgPrice": 5.22
+  },
+  "TEF176": {
+    "series": "TEF",
+    "number": "176",
+    "cardName": "Arbok",
+    "avgPrice": 19.12
+  },
+  "TEF177": {
+    "series": "TEF",
+    "number": "177",
+    "cardName": "Fantominus",
+    "avgPrice": 43.37
+  },
+  "TEF178": {
+    "series": "TEF",
+    "number": "178",
+    "cardName": "Métalosse",
+    "avgPrice": 18.0
+  },
+  "TEF181": {
+    "series": "TEF",
+    "number": "181",
+    "cardName": "Pijako",
+    "avgPrice": 7.56
+  },
+  "TEF182": {
+    "series": "TEF",
+    "number": "182",
+    "cardName": "Chinchidou",
+    "avgPrice": 7.0
+  },
+  "TEF183": {
+    "series": "TEF",
+    "number": "183",
+    "cardName": "Pashmilla",
+    "avgPrice": 7.99
+  },
+  "TEF184": {
+    "series": "TEF",
+    "number": "184",
+    "cardName": "Draïeul",
+    "avgPrice": 6.45
+  },
+  "TEF185": {
+    "series": "TEF",
+    "number": "185",
+    "cardName": "Torterra ex",
+    "avgPrice": 3.95
+  },
+  "TEF186": {
+    "series": "TEF",
+    "number": "186",
+    "cardName": "Vert-de-Fer ex",
+    "avgPrice": 2.96
+  },
+  "TEF187": {
+    "series": "TEF",
+    "number": "187",
+    "cardName": "Félinferno ex",
+    "avgPrice": 3.62
+  },
+  "TEF188": {
+    "series": "TEF",
+    "number": "188",
+    "cardName": "Feu-Perçant ex",
+    "avgPrice": 4.0
+  },
+  "TEF189": {
+    "series": "TEF",
+    "number": "189",
+    "cardName": "Serpente-Eau ex",
+    "avgPrice": 2.3
+  },
+  "TEF190": {
+    "series": "TEF",
+    "number": "190",
+    "cardName": "Triopikeau ex",
+    "avgPrice": 3.58
+  },
+  "TEF192": {
+    "series": "TEF",
+    "number": "192",
+    "cardName": "Roc-de-Fer ex",
+    "avgPrice": 2.96
+  },
+  "TEF193": {
+    "series": "TEF",
+    "number": "193",
+    "cardName": "Ectoplasma ex",
+    "avgPrice": 21.74
+  },
+  "TEF194": {
+    "series": "TEF",
+    "number": "194",
+    "cardName": "Farigiraf ex",
+    "avgPrice": 2.92
+  },
+  "TEF196": {
+    "series": "TEF",
+    "number": "196",
+    "cardName": "Ire-Foudre ex",
+    "avgPrice": 4.0
+  },
+  "TEF200": {
+    "series": "TEF",
+    "number": "200",
+    "cardName": "Guide d'Exploration",
+    "avgPrice": 1.77
+  },
+  "TEF201": {
+    "series": "TEF",
+    "number": "201",
+    "cardName": "Conviction de Mortimer",
+    "avgPrice": 2.63
+  },
+  "TEF202": {
+    "series": "TEF",
+    "number": "202",
+    "cardName": "Salvio",
+    "avgPrice": 1.5
+  },
+  "TEF203": {
+    "series": "TEF",
+    "number": "203",
+    "cardName": "Vert-de-Fer ex",
+    "avgPrice": 57.48
+  },
+  "TEF204": {
+    "series": "TEF",
+    "number": "204",
+    "cardName": "Feu-Perçant ex",
+    "avgPrice": 79.0
+  },
+  "TEF205": {
+    "series": "TEF",
+    "number": "205",
+    "cardName": "Serpente-Eau ex",
+    "avgPrice": 118.5
+  },
+  "TEF206": {
+    "series": "TEF",
+    "number": "206",
+    "cardName": "Chef-de-Fer ex",
+    "avgPrice": 69.99
+  },
+  "TEF207": {
+    "series": "TEF",
+    "number": "207",
+    "cardName": "Roc-de-Fer ex",
+    "avgPrice": 35.0
+  },
+  "TEF208": {
+    "series": "TEF",
+    "number": "208",
+    "cardName": "Ire-Foudre ex",
+    "avgPrice": 88.6
+  },
+  "TEF209": {
+    "series": "TEF",
+    "number": "209",
+    "cardName": "Dévouement de Bianca",
+    "avgPrice": 33.5
+  },
+  "TEF210": {
+    "series": "TEF",
+    "number": "210",
+    "cardName": "Nèflie",
+    "avgPrice": 27.22
+  },
+  "TEF211": {
+    "series": "TEF",
+    "number": "211",
+    "cardName": "Conviction de Mortimer",
+    "avgPrice": 52.5
+  },
+  "TEF213": {
+    "series": "TEF",
+    "number": "213",
+    "cardName": "Vert-de-Fer ex",
+    "avgPrice": 18.75
+  },
+  "TEF214": {
+    "series": "TEF",
+    "number": "214",
+    "cardName": "Feu-Perçant ex",
+    "avgPrice": 21.5
+  },
+  "TEF215": {
+    "series": "TEF",
+    "number": "215",
+    "cardName": "Serpente-Eau ex",
+    "avgPrice": 20.0
+  },
+  "TEF216": {
+    "series": "TEF",
+    "number": "216",
+    "cardName": "Chef-de-Fer ex",
+    "avgPrice": 19.12
+  },
+  "TEF217": {
+    "series": "TEF",
+    "number": "217",
+    "cardName": "Roc-de-Fer ex",
+    "avgPrice": 20.72
+  },
+  "TEF218": {
+    "series": "TEF",
+    "number": "218",
+    "cardName": "Ire-Foudre ex",
+    "avgPrice": 20.73
+  },
+  "PAF005": {
+    "series": "PAF",
+    "number": "005",
+    "cardName": "Terracruel ex",
+    "avgPrice": 0.5
+  },
+  "PAF006": {
+    "series": "PAF",
+    "number": "006",
+    "cardName": "Cléopsytra ex",
+    "avgPrice": 0.37
+  },
+  "PAF029": {
+    "series": "PAF",
+    "number": "029",
+    "cardName": "Gardevoir ex",
+    "avgPrice": 0.49
+  },
+  "LOR194": {
+    "series": "LOR",
+    "number": "194",
+    "cardName": "Les Détroussœurs",
+    "avgPrice": 4.5
+  },
+  "PAR240": {
+    "series": "PAR",
+    "number": "240",
+    "cardName": "Plan du Professeur Turum",
+    "avgPrice": 3.58
+  },
+  "PAF235": {
+    "series": "PAF",
+    "number": "235",
+    "cardName": "Pepper",
+    "avgPrice": 8.93
+  },
+  "PAF229": {
+    "series": "PAF",
+    "number": "229",
+    "cardName": "Menzi",
+    "avgPrice": 0.53
+  },
+  "SVP216": {
+    "series": "SVP",
+    "number": "216",
+    "cardName": "Mewtwo ex de la Team Rocket",
+    "avgPrice": 1.3
+  },
+  "SWSH103": {
+    "series": "SWSH",
+    "number": "103",
+    "cardName": "Tortank VMAX",
+    "avgPrice": 24.25
+  },
+  "PAF092": {
+    "series": "PAF",
+    "number": "092",
+    "cardName": "Mystherbe",
+    "avgPrice": 6.96
+  },
+  "PAF093": {
+    "series": "PAF",
+    "number": "093",
+    "cardName": "Ortide",
+    "avgPrice": 6.99
+  },
+  "PAF094": {
+    "series": "PAF",
+    "number": "094",
+    "cardName": "Rafflesia",
+    "avgPrice": 5.37
+  },
+  "PAF096": {
+    "series": "PAF",
+    "number": "096",
+    "cardName": "Granivol",
+    "avgPrice": 4.35
+  },
+  "PAF097": {
+    "series": "PAF",
+    "number": "097",
+    "cardName": "Floravol",
+    "avgPrice": 3.0
+  },
+  "PAF098": {
+    "series": "PAF",
+    "number": "098",
+    "cardName": "Cotovol",
+    "avgPrice": 4.25
+  },
+  "PAF099": {
+    "series": "PAF",
+    "number": "099",
+    "cardName": "Pomdepik",
+    "avgPrice": 4.07
+  },
+  "PAF100": {
+    "series": "PAF",
+    "number": "100",
+    "cardName": "Blizzi",
+    "avgPrice": 3.85
+  },
+  "PAF101": {
+    "series": "PAF",
+    "number": "101",
+    "cardName": "Blizzaroi",
+    "avgPrice": 3.73
+  },
+  "PAF102": {
+    "series": "PAF",
+    "number": "102",
+    "cardName": "Olivini",
+    "avgPrice": 3.95
+  },
+  "PAF103": {
+    "series": "PAF",
+    "number": "103",
+    "cardName": "Olivado",
+    "avgPrice": 3.37
+  },
+  "PAF104": {
+    "series": "PAF",
+    "number": "104",
+    "cardName": "Arboliva",
+    "avgPrice": 3.43
+  },
+  "PAF105": {
+    "series": "PAF",
+    "number": "105",
+    "cardName": "Terracool",
+    "avgPrice": 3.79
+  },
+  "PAF106": {
+    "series": "PAF",
+    "number": "106",
+    "cardName": "Pimito",
+    "avgPrice": 3.04
+  },
+  "PAF107": {
+    "series": "PAF",
+    "number": "107",
+    "cardName": "Scovilain",
+    "avgPrice": 3.06
+  },
+  "PAF108": {
+    "series": "PAF",
+    "number": "108",
+    "cardName": "Léboulérou",
+    "avgPrice": 3.97
+  },
+  "PAF109": {
+    "series": "PAF",
+    "number": "109",
+    "cardName": "Salamèche",
+    "avgPrice": 17.86
+  },
+  "PAF110": {
+    "series": "PAF",
+    "number": "110",
+    "cardName": "Reptincel",
+    "avgPrice": 15.37
+  },
+  "PAF111": {
+    "series": "PAF",
+    "number": "111",
+    "cardName": "Tauros de Paldea",
+    "avgPrice": 3.91
+  },
+  "PAF112": {
+    "series": "PAF",
+    "number": "112",
+    "cardName": "Entei",
+    "avgPrice": 11.73
+  },
+  "PAF113": {
+    "series": "PAF",
+    "number": "113",
+    "cardName": "Plumeline",
+    "avgPrice": 2.96
+  },
+  "PAF114": {
+    "series": "PAF",
+    "number": "114",
+    "cardName": "Charbambin",
+    "avgPrice": 3.99
+  },
+  "PAF115": {
+    "series": "PAF",
+    "number": "115",
+    "cardName": "Carmadura",
+    "avgPrice": 4.97
+  },
+  "PAF116": {
+    "series": "PAF",
+    "number": "116",
+    "cardName": "Ramoloss",
+    "avgPrice": 6.95
+  },
+  "PAF117": {
+    "series": "PAF",
+    "number": "117",
+    "cardName": "Flagadoss",
+    "avgPrice": 4.98
+  },
+  "PAF118": {
+    "series": "PAF",
+    "number": "118",
+    "cardName": "Stari",
+    "avgPrice": 5.75
+  },
+  "PAF119": {
+    "series": "PAF",
+    "number": "119",
+    "cardName": "Staross",
+    "avgPrice": 4.44
+  },
+  "PAF120": {
+    "series": "PAF",
+    "number": "120",
+    "cardName": "Tauros de Paldea",
+    "avgPrice": 4.1
+  },
+  "PAF121": {
+    "series": "PAF",
+    "number": "121",
+    "cardName": "Taupikeau",
+    "avgPrice": 3.91
+  },
+  "PAF122": {
+    "series": "PAF",
+    "number": "122",
+    "cardName": "Triopikeau",
+    "avgPrice": 2.98
+  },
+  "PAF123": {
+    "series": "PAF",
+    "number": "123",
+    "cardName": "Dofin",
+    "avgPrice": 3.65
+  },
+  "PAF124": {
+    "series": "PAF",
+    "number": "124",
+    "cardName": "Superdofin",
+    "avgPrice": 3.62
+  },
+  "PAF125": {
+    "series": "PAF",
+    "number": "125",
+    "cardName": "Délestin",
+    "avgPrice": 3.11
+  },
+  "PAF126": {
+    "series": "PAF",
+    "number": "126",
+    "cardName": "Oyacata",
+    "avgPrice": 3.39
+  },
+  "PAF127": {
+    "series": "PAF",
+    "number": "127",
+    "cardName": "Nigirigon",
+    "avgPrice": 2.98
+  },
+  "PAF128": {
+    "series": "PAF",
+    "number": "128",
+    "cardName": "Frigodo",
+    "avgPrice": 2.83
+  },
+  "PAF129": {
+    "series": "PAF",
+    "number": "129",
+    "cardName": "Cryodo",
+    "avgPrice": 3.47
+  },
+  "PAF130": {
+    "series": "PAF",
+    "number": "130",
+    "cardName": "Glaivodo",
+    "avgPrice": 3.24
+  },
+  "PAF131": {
+    "series": "PAF",
+    "number": "131",
+    "cardName": "Pikachu",
+    "avgPrice": 49.75
+  },
+  "PAF132": {
+    "series": "PAF",
+    "number": "132",
+    "cardName": "Raichu",
+    "avgPrice": 11.5
+  },
+  "PAF133": {
+    "series": "PAF",
+    "number": "133",
+    "cardName": "Voltorbe",
+    "avgPrice": 3.52
+  },
+  "PAF134": {
+    "series": "PAF",
+    "number": "134",
+    "cardName": "Électrode",
+    "avgPrice": 4.3
+  },
+  "PAF135": {
+    "series": "PAF",
+    "number": "135",
+    "cardName": "Lixy",
+    "avgPrice": 6.54
+  },
+  "PAF136": {
+    "series": "PAF",
+    "number": "136",
+    "cardName": "Luxio",
+    "avgPrice": 7.0
+  },
+  "PAF137": {
+    "series": "PAF",
+    "number": "137",
+    "cardName": "Luxray",
+    "avgPrice": 6.0
+  },
+  "PAF138": {
+    "series": "PAF",
+    "number": "138",
+    "cardName": "Pachirisu",
+    "avgPrice": 5.85
+  },
+  "PAF139": {
+    "series": "PAF",
+    "number": "139",
+    "cardName": "Fulguris",
+    "avgPrice": 4.38
+  },
+  "PAF140": {
+    "series": "PAF",
+    "number": "140",
+    "cardName": "Toxizap",
+    "avgPrice": 3.94
+  },
+  "PAF141": {
+    "series": "PAF",
+    "number": "141",
+    "cardName": "Salarsen",
+    "avgPrice": 3.82
+  },
+  "PAF142": {
+    "series": "PAF",
+    "number": "142",
+    "cardName": "Pohm",
+    "avgPrice": 3.42
+  },
+  "PAF143": {
+    "series": "PAF",
+    "number": "143",
+    "cardName": "Pohmotte",
+    "avgPrice": 5.77
+  },
+  "PAF144": {
+    "series": "PAF",
+    "number": "144",
+    "cardName": "Pohmarmotte",
+    "avgPrice": 4.35
+  },
+  "PAF145": {
+    "series": "PAF",
+    "number": "145",
+    "cardName": "Zapétrel",
+    "avgPrice": 3.77
+  },
+  "PAF146": {
+    "series": "PAF",
+    "number": "146",
+    "cardName": "Fulgulairo",
+    "avgPrice": 3.41
+  },
+  "PAF147": {
+    "series": "PAF",
+    "number": "147",
+    "cardName": "Grodoudou",
+    "avgPrice": 3.44
+  },
+  "PAF148": {
+    "series": "PAF",
+    "number": "148",
+    "cardName": "Abra",
+    "avgPrice": 6.45
+  },
+  "PAF149": {
+    "series": "PAF",
+    "number": "149",
+    "cardName": "Kadabra",
+    "avgPrice": 8.29
+  },
+  "PAF150": {
+    "series": "PAF",
+    "number": "150",
+    "cardName": "Mélo",
+    "avgPrice": 2.0
+  },
+  "PAF151": {
+    "series": "PAF",
+    "number": "151",
+    "cardName": "Natu",
+    "avgPrice": 3.36
+  },
+  "PAF152": {
+    "series": "PAF",
+    "number": "152",
+    "cardName": "Xatu",
+    "avgPrice": 3.25
+  },
+  "PAF153": {
+    "series": "PAF",
+    "number": "153",
+    "cardName": "Tarsal",
+    "avgPrice": 8.04
+  },
+  "PAF154": {
+    "series": "PAF",
+    "number": "154",
+    "cardName": "Kirlia",
+    "avgPrice": 7.26
+  },
+  "PAF155": {
+    "series": "PAF",
+    "number": "155",
+    "cardName": "Baudrive",
+    "avgPrice": 4.85
+  },
+  "PAF156": {
+    "series": "PAF",
+    "number": "156",
+    "cardName": "Grodrive",
+    "avgPrice": 3.1
+  },
+  "PAF157": {
+    "series": "PAF",
+    "number": "157",
+    "cardName": "Mime Jr.",
+    "avgPrice": 4.12
+  },
+  "PAF159": {
+    "series": "PAF",
+    "number": "159",
+    "cardName": "Trousselin",
+    "avgPrice": 3.24
+  },
+  "PAF160": {
+    "series": "PAF",
+    "number": "160",
+    "cardName": "Mimiqui",
+    "avgPrice": 13.45
+  },
+  "PAF161": {
+    "series": "PAF",
+    "number": "161",
+    "cardName": "Briochien",
+    "avgPrice": 3.87
+  },
+  "PAF162": {
+    "series": "PAF",
+    "number": "162",
+    "cardName": "Malvalame",
+    "avgPrice": 4.72
+  },
+  "PAF163": {
+    "series": "PAF",
+    "number": "163",
+    "cardName": "Bérasca",
+    "avgPrice": 3.59
+  },
+  "PAF164": {
+    "series": "PAF",
+    "number": "164",
+    "cardName": "Flotillon",
+    "avgPrice": 3.44
+  },
+  "PAF166": {
+    "series": "PAF",
+    "number": "166",
+    "cardName": "Forgella",
+    "avgPrice": 4.86
+  },
+  "PAF167": {
+    "series": "PAF",
+    "number": "167",
+    "cardName": "Forgelina",
+    "avgPrice": 4.82
+  },
+  "PAF168": {
+    "series": "PAF",
+    "number": "168",
+    "cardName": "Tomberro",
+    "avgPrice": 3.38
+  },
+  "PAF169": {
+    "series": "PAF",
+    "number": "169",
+    "cardName": "Férosinge",
+    "avgPrice": 5.12
+  },
+  "PAF170": {
+    "series": "PAF",
+    "number": "170",
+    "cardName": "Colossinge",
+    "avgPrice": 6.71
+  },
+  "PAF171": {
+    "series": "PAF",
+    "number": "171",
+    "cardName": "Courrousinge",
+    "avgPrice": 2.83
+  },
+  "PAF172": {
+    "series": "PAF",
+    "number": "172",
+    "cardName": "Tauros de Paldea",
+    "avgPrice": 3.9
+  },
+  "PAF173": {
+    "series": "PAF",
+    "number": "173",
+    "cardName": "Riolu",
+    "avgPrice": 8.96
+  },
+  "PAF174": {
+    "series": "PAF",
+    "number": "174",
+    "cardName": "Lucario",
+    "avgPrice": 11.0
+  },
+  "PAF175": {
+    "series": "PAF",
+    "number": "175",
+    "cardName": "Brutalibré",
+    "avgPrice": 3.99
+  },
+  "PAF176": {
+    "series": "PAF",
+    "number": "176",
+    "cardName": "Selutin",
+    "avgPrice": 1.83
+  },
+  "PAF177": {
+    "series": "PAF",
+    "number": "177",
+    "cardName": "Amassel",
+    "avgPrice": 2.83
+  },
+  "PAF178": {
+    "series": "PAF",
+    "number": "178",
+    "cardName": "Gigansel",
+    "avgPrice": 3.46
+  },
+  "PAF180": {
+    "series": "PAF",
+    "number": "180",
+    "cardName": "Axoloto de Paldea",
+    "avgPrice": 3.24
+  },
+  "PAF181": {
+    "series": "PAF",
+    "number": "181",
+    "cardName": "Cornèbre",
+    "avgPrice": 4.19
+  },
+  "PAF182": {
+    "series": "PAF",
+    "number": "182",
+    "cardName": "Farfuret",
+    "avgPrice": 4.86
+  },
+  "PAF183": {
+    "series": "PAF",
+    "number": "183",
+    "cardName": "Dimoret",
+    "avgPrice": 5.08
+  },
+  "PAF184": {
+    "series": "PAF",
+    "number": "184",
+    "cardName": "Ténéfix",
+    "avgPrice": 5.25
+  },
+  "PAF185": {
+    "series": "PAF",
+    "number": "185",
+    "cardName": "Scalpion",
+    "avgPrice": 3.95
+  },
+  "PAF186": {
+    "series": "PAF",
+    "number": "186",
+    "cardName": "Scalproie",
+    "avgPrice": 4.49
+  },
+  "PAF187": {
+    "series": "PAF",
+    "number": "187",
+    "cardName": "Scalpereur",
+    "avgPrice": 3.74
+  },
+  "PAF188": {
+    "series": "PAF",
+    "number": "188",
+    "cardName": "Dogrino",
+    "avgPrice": 3.61
+  },
+  "PAF189": {
+    "series": "PAF",
+    "number": "189",
+    "cardName": "Gribouraigne",
+    "avgPrice": 2.98
+  },
+  "PAF190": {
+    "series": "PAF",
+    "number": "190",
+    "cardName": "Tag-Tag",
+    "avgPrice": 3.42
+  },
+  "PAF191": {
+    "series": "PAF",
+    "number": "191",
+    "cardName": "Cizayox",
+    "avgPrice": 9.7
+  },
+  "PAF192": {
+    "series": "PAF",
+    "number": "192",
+    "cardName": "Vrombi",
+    "avgPrice": 2.35
+  },
+  "PAF193": {
+    "series": "PAF",
+    "number": "193",
+    "cardName": "Vrombotor",
+    "avgPrice": 3.7
+  },
+  "PAF194": {
+    "series": "PAF",
+    "number": "194",
+    "cardName": "Sonistrelle",
+    "avgPrice": 3.83
+  },
+  "PAF195": {
+    "series": "PAF",
+    "number": "195",
+    "cardName": "Motorizard",
+    "avgPrice": 3.47
+  },
+  "PAF196": {
+    "series": "PAF",
+    "number": "196",
+    "cardName": "Roucool",
+    "avgPrice": 5.51
+  },
+  "PAF197": {
+    "series": "PAF",
+    "number": "197",
+    "cardName": "Roucoups",
+    "avgPrice": 5.24
+  },
+  "PAF198": {
+    "series": "PAF",
+    "number": "198",
+    "cardName": "Rondoudou",
+    "avgPrice": 7.47
+  },
+  "PAF199": {
+    "series": "PAF",
+    "number": "199",
+    "cardName": "Doduo",
+    "avgPrice": 3.42
+  },
+  "PAF200": {
+    "series": "PAF",
+    "number": "200",
+    "cardName": "Dodrio",
+    "avgPrice": 3.5
+  },
+  "PAF201": {
+    "series": "PAF",
+    "number": "201",
+    "cardName": "Métamorph",
+    "avgPrice": 11.72
+  },
+  "PAF202": {
+    "series": "PAF",
+    "number": "202",
+    "cardName": "Ronflex",
+    "avgPrice": 14.67
+  },
+  "PAF203": {
+    "series": "PAF",
+    "number": "203",
+    "cardName": "Goélise",
+    "avgPrice": 4.0
+  },
+  "PAF204": {
+    "series": "PAF",
+    "number": "204",
+    "cardName": "Bekipan",
+    "avgPrice": 3.69
+  },
+  "PAF205": {
+    "series": "PAF",
+    "number": "205",
+    "cardName": "Rongourmand",
+    "avgPrice": 3.83
+  },
+  "PAF206": {
+    "series": "PAF",
+    "number": "206",
+    "cardName": "Rongrigou",
+    "avgPrice": 3.0
+  },
+  "PAF207": {
+    "series": "PAF",
+    "number": "207",
+    "cardName": "Gourmelet",
+    "avgPrice": 3.82
+  },
+  "PAF208": {
+    "series": "PAF",
+    "number": "208",
+    "cardName": "Fragroin",
+    "avgPrice": 3.5
+  },
+  "PAF209": {
+    "series": "PAF",
+    "number": "209",
+    "cardName": "Compagnol",
+    "avgPrice": 5.62
+  },
+  "PAF210": {
+    "series": "PAF",
+    "number": "210",
+    "cardName": "Famignol",
+    "avgPrice": 4.57
+  },
+  "PAF211": {
+    "series": "PAF",
+    "number": "211",
+    "cardName": "Flamenroule",
+    "avgPrice": 3.33
+  },
+  "PAF215": {
+    "series": "PAF",
+    "number": "215",
+    "cardName": "Alakazam ex",
+    "avgPrice": 2.96
+  },
+  "PAF217": {
+    "series": "PAF",
+    "number": "217",
+    "cardName": "Gardevoir ex",
+    "avgPrice": 3.95
+  },
+  "PAF219": {
+    "series": "PAF",
+    "number": "219",
+    "cardName": "Terraiste de Paldea ex",
+    "avgPrice": 1.2
+  },
+  "PAF220": {
+    "series": "PAF",
+    "number": "220",
+    "cardName": "Bruyverne ex",
+    "avgPrice": 1.94
+  },
+  "PAF221": {
+    "series": "PAF",
+    "number": "221",
+    "cardName": "Roucarnage ex",
+    "avgPrice": 1.96
+  },
+  "PAF222": {
+    "series": "PAF",
+    "number": "222",
+    "cardName": "Grodoudou ex",
+    "avgPrice": 1.6
+  },
+  "PAF223": {
+    "series": "PAF",
+    "number": "223",
+    "cardName": "Tapatoès ex",
+    "avgPrice": 1.46
+  },
+  "PAF230": {
+    "series": "PAF",
+    "number": "230",
+    "cardName": "Élève de Paldea",
+    "avgPrice": 0.5
+  },
+  "PAF231": {
+    "series": "PAF",
+    "number": "231",
+    "cardName": "Élève de Paldea",
+    "avgPrice": 0.29
+  },
+  "PAF234": {
+    "series": "PAF",
+    "number": "234",
+    "cardName": "Dracaufeu ex",
+    "avgPrice": 191.24
+  },
+  "PAF237": {
+    "series": "PAF",
+    "number": "237",
+    "cardName": "Mashynn",
+    "avgPrice": 18.97
+  },
+  "PAF238": {
+    "series": "PAF",
+    "number": "238",
+    "cardName": "Menzi",
+    "avgPrice": 7.75
+  },
+  "PAF239": {
+    "series": "PAF",
+    "number": "239",
+    "cardName": "Pania",
+    "avgPrice": 20.0
+  },
+  "PAF240": {
+    "series": "PAF",
+    "number": "240",
+    "cardName": "Chongjian ex",
+    "avgPrice": 9.5
+  },
+  "PAF241": {
+    "series": "PAF",
+    "number": "241",
+    "cardName": "Yuyu ex",
+    "avgPrice": 11.84
+  },
+  "PAF242": {
+    "series": "PAF",
+    "number": "242",
+    "cardName": "Baojian ex",
+    "avgPrice": 10.68
+  },
+  "PAF243": {
+    "series": "PAF",
+    "number": "243",
+    "cardName": "Miraidon ex",
+    "avgPrice": 10.12
+  },
+  "PAF244": {
+    "series": "PAF",
+    "number": "244",
+    "cardName": "Dinglu ex",
+    "avgPrice": 9.1
+  },
+  "PAF245": {
+    "series": "PAF",
+    "number": "245",
+    "cardName": "Koraidon ex",
+    "avgPrice": 11.38
+  },
+  "SVI002": {
+    "series": "SVI",
+    "number": "002",
+    "cardName": "Scarhino",
+    "avgPrice": 0.02
+  },
+  "PAR003": {
+    "series": "PAR",
+    "number": "003",
+    "cardName": "Momartik ex",
+    "avgPrice": 0.82
+  },
+  "PAR027": {
+    "series": "PAR",
+    "number": "027",
+    "cardName": "Carmadura ex",
+    "avgPrice": 0.97
+  },
+  "PAR038": {
+    "series": "PAR",
+    "number": "038",
+    "cardName": "Carchacrok ex",
+    "avgPrice": 1.0
+  },
+  "PAR050": {
+    "series": "PAR",
+    "number": "050",
+    "cardName": "Sarmuraï ex",
+    "avgPrice": 0.69
+  },
+  "PAR070": {
+    "series": "PAR",
+    "number": "070",
+    "cardName": "Paume-de-Fer ex",
+    "avgPrice": 0.99
+  },
+  "PAR089": {
+    "series": "PAR",
+    "number": "089",
+    "cardName": "Garde-de-Fer ex",
+    "avgPrice": 0.43
+  },
+  "PAR098": {
+    "series": "PAR",
+    "number": "098",
+    "cardName": "Hoopa ex",
+    "avgPrice": 0.85
+  },
+  "PAR100": {
+    "series": "PAR",
+    "number": "100",
+    "cardName": "Salarsen ex",
+    "avgPrice": 0.5
+  },
+  "PAR108": {
+    "series": "PAR",
+    "number": "108",
+    "cardName": "Pelage-Sablé ex",
+    "avgPrice": 0.5
+  },
+  "PAR135": {
+    "series": "PAR",
+    "number": "135",
+    "cardName": "Exagide ex",
+    "avgPrice": 0.43
+  },
+  "PAR155": {
+    "series": "PAR",
+    "number": "155",
+    "cardName": "Famignol ex",
+    "avgPrice": 0.4
+  },
+  "PAR184": {
+    "series": "PAR",
+    "number": "184",
+    "cardName": "Coléodôme",
+    "avgPrice": 4.42
+  },
+  "PAR186": {
+    "series": "PAR",
+    "number": "186",
+    "cardName": "Magby",
+    "avgPrice": 13.0
+  },
+  "PAR188": {
+    "series": "PAR",
+    "number": "188",
+    "cardName": "Stalgamin",
+    "avgPrice": 7.85
+  },
+  "PAR189": {
+    "series": "PAR",
+    "number": "189",
+    "cardName": "Babimanta",
+    "avgPrice": 14.36
+  },
+  "PAR190": {
+    "series": "PAR",
+    "number": "190",
+    "cardName": "Sorboul",
+    "avgPrice": 9.35
+  },
+  "PAR191": {
+    "series": "PAR",
+    "number": "191",
+    "cardName": "Sovkipou",
+    "avgPrice": 7.44
+  },
+  "FAV_PIKACHU001": {
+    "series": "FAV_Pikachu",
+    "number": "001",
+    "cardName": "Pikachu",
+    "avgPrice": 0.02
+  },
+  "FAV_PIKACHU034": {
+    "series": "FAV_Pikachu",
+    "number": "034",
+    "cardName": "Ash's Pikachu",
+    "avgPrice": 10.0
+  },
+  "FAV_PIKACHU036": {
+    "series": "FAV_Pikachu",
+    "number": "036",
+    "cardName": "Ash's Pikachu",
+    "avgPrice": 7.97
+  },
+  "FAV_PIKACHU035": {
+    "series": "FAV_Pikachu",
+    "number": "035",
+    "cardName": "Ash's Pikachu",
+    "avgPrice": 7.92
+  },
+  "FAV_PIKACHU002": {
+    "series": "FAV_Pikachu",
+    "number": "002",
+    "cardName": "Pikachu",
+    "avgPrice": 0.02
+  },
+  "FAV_PIKACHU032": {
+    "series": "FAV_Pikachu",
+    "number": "032",
+    "cardName": "Ash's Pikachu",
+    "avgPrice": 7.97
+  },
+  "FAV_PIKACHU003": {
+    "series": "FAV_Pikachu",
+    "number": "003",
+    "cardName": "Pikachu",
+    "avgPrice": 0.02
+  },
+  "FAV_PIKACHU004": {
+    "series": "FAV_Pikachu",
+    "number": "004",
+    "cardName": "Pikachu",
+    "avgPrice": 0.02
+  },
+  "FAV_PIKACHU005": {
+    "series": "FAV_Pikachu",
+    "number": "005",
+    "cardName": "Pikachu",
+    "avgPrice": 0.02
+  },
+  "FAV_PIKACHU006": {
+    "series": "FAV_Pikachu",
+    "number": "006",
+    "cardName": "Pikachu",
+    "avgPrice": 0.02
+  },
+  "FAV_PIKACHU007": {
+    "series": "FAV_Pikachu",
+    "number": "007",
+    "cardName": "Pikachu",
+    "avgPrice": 0.02
+  },
+  "FAV_PIKACHU008": {
+    "series": "FAV_Pikachu",
+    "number": "008",
+    "cardName": "Pikachu",
+    "avgPrice": 0.02
+  },
+  "FAV_PIKACHU009": {
+    "series": "FAV_Pikachu",
+    "number": "009",
+    "cardName": "Pikachu",
+    "avgPrice": 0.15
+  },
+  "FAV_PIKACHU010": {
+    "series": "FAV_Pikachu",
+    "number": "010",
+    "cardName": "Pikachu",
+    "avgPrice": 3.35
+  },
+  "FAV_PIKACHU011": {
+    "series": "FAV_Pikachu",
+    "number": "011",
+    "cardName": "Pikachu",
+    "avgPrice": 0.02
+  },
+  "FAV_PIKACHU012": {
+    "series": "FAV_Pikachu",
+    "number": "012",
+    "cardName": "Pikachu",
+    "avgPrice": 0.25
+  },
+  "FAV_PIKACHU013": {
+    "series": "FAV_Pikachu",
+    "number": "013",
+    "cardName": "Pikachu",
+    "avgPrice": 1.69
+  },
+  "FAV_PIKACHU014": {
+    "series": "FAV_Pikachu",
+    "number": "014",
+    "cardName": "Pikachu",
+    "avgPrice": 183.33
+  },
+  "FAV_PIKACHU015": {
+    "series": "FAV_Pikachu",
+    "number": "015",
+    "cardName": "Pikachu",
+    "avgPrice": 0.49
+  },
+  "FAV_PIKACHU016": {
+    "series": "FAV_Pikachu",
+    "number": "016",
+    "cardName": "Pikachu",
+    "avgPrice": 2.5
+  },
+  "FAV_PIKACHU017": {
+    "series": "FAV_Pikachu",
+    "number": "017",
+    "cardName": "Pikachu",
+    "avgPrice": 4.75
+  },
+  "FAV_PIKACHU018": {
+    "series": "FAV_Pikachu",
+    "number": "018",
+    "cardName": "Pikachu",
+    "avgPrice": 4.49
+  },
+  "FAV_PIKACHU019": {
+    "series": "FAV_Pikachu",
+    "number": "019",
+    "cardName": "Pikachu &amp; Zekrom GX",
+    "avgPrice": 59.95
+  },
+  "FAV_PIKACHU020": {
+    "series": "FAV_Pikachu",
+    "number": "020",
+    "cardName": "Pikachu &amp; Zekrom GX",
+    "avgPrice": 164.22
+  },
+  "FAV_PIKACHU021": {
+    "series": "FAV_Pikachu",
+    "number": "021",
+    "cardName": "Pikachu &amp; Zekrom GX",
+    "avgPrice": 306.67
+  },
+  "FAV_PIKACHU022": {
+    "series": "FAV_Pikachu",
+    "number": "022",
+    "cardName": "Pikachu",
+    "avgPrice": 0.26
+  },
+  "FAV_PIKACHU023": {
+    "series": "FAV_Pikachu",
+    "number": "023",
+    "cardName": "Pikachu",
+    "avgPrice": 0.07
+  },
+  "FAV_PIKACHU024": {
+    "series": "FAV_Pikachu",
+    "number": "024",
+    "cardName": "Pikachu",
+    "avgPrice": 0.1
+  },
+  "FAV_PIKACHU026": {
+    "series": "FAV_Pikachu",
+    "number": "026",
+    "cardName": "Pikachu",
+    "avgPrice": 13.25
+  },
+  "FAV_PIKACHU027": {
+    "series": "FAV_Pikachu",
+    "number": "027",
+    "cardName": "Pikachu",
+    "avgPrice": 4.95
+  },
+  "FAV_PIKACHU028": {
+    "series": "FAV_Pikachu",
+    "number": "028",
+    "cardName": "Pikachu",
+    "avgPrice": 18.0
+  },
+  "FAV_PIKACHU030": {
+    "series": "FAV_Pikachu",
+    "number": "030",
+    "cardName": "Ash's Pikachu",
+    "avgPrice": 20.0
+  },
+  "FAV_PIKACHU031": {
+    "series": "FAV_Pikachu",
+    "number": "031",
+    "cardName": "Ash's Pikachu",
+    "avgPrice": 20.25
+  },
+  "FAV_PIKACHU033": {
+    "series": "FAV_Pikachu",
+    "number": "033",
+    "cardName": "Ash's Pikachu",
+    "avgPrice": 8.72
+  },
+  "FAV_PIKACHU037": {
+    "series": "FAV_Pikachu",
+    "number": "037",
+    "cardName": "Pikachu",
+    "avgPrice": 33.33
+  },
+  "FAV_PIKACHU038": {
+    "series": "FAV_Pikachu",
+    "number": "038",
+    "cardName": "Pikachu",
+    "avgPrice": 129.97
+  },
+  "FAV_PIKACHU042": {
+    "series": "FAV_Pikachu",
+    "number": "042",
+    "cardName": "Detective Pikachu",
+    "avgPrice": 15.66
+  },
+  "FAV_PIKACHU043": {
+    "series": "FAV_Pikachu",
+    "number": "043",
+    "cardName": "Detective Pikachu",
+    "avgPrice": 10.0
+  },
+  "FAV_PIKACHU045": {
+    "series": "FAV_Pikachu",
+    "number": "045",
+    "cardName": "Pikachu",
+    "avgPrice": 227.5
+  },
+  "FAV_PIKACHU046": {
+    "series": "FAV_Pikachu",
+    "number": "046",
+    "cardName": "Pikachu GX",
+    "avgPrice": 43.73
+  },
+  "FAV_PIKACHU047": {
+    "series": "FAV_Pikachu",
+    "number": "047",
+    "cardName": "Pikachu",
+    "avgPrice": 65.0
+  },
+  "FAV_PIKACHU049": {
+    "series": "FAV_Pikachu",
+    "number": "049",
+    "cardName": "Pikachu",
+    "avgPrice": 0.2
+  },
+  "FAV_PIKACHU050": {
+    "series": "FAV_Pikachu",
+    "number": "050",
+    "cardName": "Pikachu volant",
+    "avgPrice": 9.98
+  },
+  "FAV_PIKACHU051": {
+    "series": "FAV_Pikachu",
+    "number": "051",
+    "cardName": "Pikachu surfeur",
+    "avgPrice": 17.62
+  },
+  "FAV_PIKACHU052": {
+    "series": "FAV_Pikachu",
+    "number": "052",
+    "cardName": "Pikachu",
+    "avgPrice": 3.0
+  },
+  "FAV_PIKACHU053": {
+    "series": "FAV_Pikachu",
+    "number": "053",
+    "cardName": "Pikachu",
+    "avgPrice": 76.21
+  },
+  "FAV_PIKACHU054": {
+    "series": "FAV_Pikachu",
+    "number": "054",
+    "cardName": "Pikachu",
+    "avgPrice": 2.5
+  },
+  "FAV_PIKACHU055": {
+    "series": "FAV_Pikachu",
+    "number": "055",
+    "cardName": "Pikachu",
+    "avgPrice": 4.17
+  },
+  "FAV_PIKACHU056": {
+    "series": "FAV_Pikachu",
+    "number": "056",
+    "cardName": "Pikachu",
+    "avgPrice": 4.38
+  },
+  "FAV_PIKACHU057": {
+    "series": "FAV_Pikachu",
+    "number": "057",
+    "cardName": "Pikachu",
+    "avgPrice": 4.0
+  },
+  "FAV_PIKACHU058": {
+    "series": "FAV_Pikachu",
+    "number": "058",
+    "cardName": "Pikachu EX",
+    "avgPrice": 40.0
+  },
+  "FAV_PIKACHU061": {
+    "series": "FAV_Pikachu",
+    "number": "061",
+    "cardName": "Pikachu EX",
+    "avgPrice": 154.99
+  },
+  "FAV_PIKACHU062": {
+    "series": "FAV_Pikachu",
+    "number": "062",
+    "cardName": "Pikachu EX",
+    "avgPrice": 20.75
+  },
+  "FAV_PIKACHU065": {
+    "series": "FAV_Pikachu",
+    "number": "065",
+    "cardName": "Pikachu",
+    "avgPrice": 2.77
+  },
+  "FAV_PIKACHU066": {
+    "series": "FAV_Pikachu",
+    "number": "066",
+    "cardName": "Pikachu",
+    "avgPrice": 7.99
+  },
+  "FAV_PIKACHU067": {
+    "series": "FAV_Pikachu",
+    "number": "067",
+    "cardName": "Pikachu",
+    "avgPrice": 216.63
+  },
+  "FAV_PIKACHU070": {
+    "series": "FAV_Pikachu",
+    "number": "070",
+    "cardName": "Pikachu",
+    "avgPrice": 9.0
+  },
+  "FAV_PIKACHU071": {
+    "series": "FAV_Pikachu",
+    "number": "071",
+    "cardName": "Pikachu",
+    "avgPrice": 16.25
+  },
+  "FAV_PIKACHU074": {
+    "series": "FAV_Pikachu",
+    "number": "074",
+    "cardName": "Pikachu Lv.11",
+    "avgPrice": 6.83
+  },
+  "FAV_PIKACHU076": {
+    "series": "FAV_Pikachu",
+    "number": "076",
+    "cardName": "Pikachu volant Lv.12",
+    "avgPrice": 226.33
+  },
+  "FAV_PIKACHU078": {
+    "series": "FAV_Pikachu",
+    "number": "078",
+    "cardName": "Pikachu Lv.20",
+    "avgPrice": 4.31
+  },
+  "FAV_PIKACHU079": {
+    "series": "FAV_Pikachu",
+    "number": "079",
+    "cardName": "Pikachu Lv.12",
+    "avgPrice": 1.31
+  },
+  "FAV_PIKACHU080": {
+    "series": "FAV_Pikachu",
+    "number": "080",
+    "cardName": "Pikachu Lv.15",
+    "avgPrice": 5.25
+  },
+  "FAV_PIKACHU083": {
+    "series": "FAV_Pikachu",
+    "number": "083",
+    "cardName": "Pikachu",
+    "avgPrice": 19.66
+  },
+  "FAV_PIKACHU084": {
+    "series": "FAV_Pikachu",
+    "number": "084",
+    "cardName": "Pikachu δ Delta Species",
+    "avgPrice": 24.27
+  },
+  "FAV_PIKACHU088": {
+    "series": "FAV_Pikachu",
+    "number": "088",
+    "cardName": "Métamorph",
+    "avgPrice": 21.65
+  },
+  "FAV_PIKACHU089": {
+    "series": "FAV_Pikachu",
+    "number": "089",
+    "cardName": "Pikachu",
+    "avgPrice": 65.0
+  },
+  "FAV_PIKACHU090": {
+    "series": "FAV_Pikachu",
+    "number": "090",
+    "cardName": "Pikachu",
+    "avgPrice": 33.97
+  },
+  "FAV_PIKACHU092": {
+    "series": "FAV_Pikachu",
+    "number": "092",
+    "cardName": "Pikachu",
+    "avgPrice": 45.0
+  },
+  "FAV_PIKACHU093": {
+    "series": "FAV_Pikachu",
+    "number": "093",
+    "cardName": "Nintendo Black Star Promos",
+    "avgPrice": 4.85
+  },
+  "FAV_PIKACHU098": {
+    "series": "FAV_Pikachu",
+    "number": "098",
+    "cardName": "Pikachu",
+    "avgPrice": 8.25
+  },
+  "FAV_PIKACHU102": {
+    "series": "FAV_Pikachu",
+    "number": "102",
+    "cardName": "Pikachu",
+    "avgPrice": 6.88
+  },
+  "FAV_PIKACHU105": {
+    "series": "FAV_Pikachu",
+    "number": "105",
+    "cardName": "Pikachu",
+    "avgPrice": 201.67
+  },
+  "FAV_PIKACHU110": {
+    "series": "FAV_Pikachu",
+    "number": "110",
+    "cardName": "Pikachu surfeur",
+    "avgPrice": 58.75
+  },
+  "FAV_DRACAUFEU001": {
+    "series": "FAV_Dracaufeu",
+    "number": "001",
+    "cardName": "Dracaufeu",
+    "avgPrice": 1.24
+  },
+  "FAV_DRACAUFEU002": {
+    "series": "FAV_Dracaufeu",
+    "number": "002",
+    "cardName": "Dracaufeu",
+    "avgPrice": 1.98
+  },
+  "FAV_DRACAUFEU003": {
+    "series": "FAV_Dracaufeu",
+    "number": "003",
+    "cardName": "Dracaufeu et Roussil GX",
+    "avgPrice": 42.75
+  },
+  "FAV_DRACAUFEU004": {
+    "series": "FAV_Dracaufeu",
+    "number": "004",
+    "cardName": "Dracaufeu et Roussil GX",
+    "avgPrice": 121.0
+  },
+  "FAV_DRACAUFEU005": {
+    "series": "FAV_Dracaufeu",
+    "number": "005",
+    "cardName": "Dracaufeu et Roussil GX",
+    "avgPrice": 221.75
+  },
+  "FAV_DRACAUFEU006": {
+    "series": "FAV_Dracaufeu",
+    "number": "006",
+    "cardName": "Charizard GX",
+    "avgPrice": 9.12
+  },
+  "FAV_DRACAUFEU007": {
+    "series": "FAV_Dracaufeu",
+    "number": "007",
+    "cardName": "Charizard GX",
+    "avgPrice": 660.0
+  },
+  "FAV_DRACAUFEU008": {
+    "series": "FAV_Dracaufeu",
+    "number": "008",
+    "cardName": "Reshiram &amp; Charizard GX",
+    "avgPrice": 56.2
+  },
+  "FAV_DRACAUFEU010": {
+    "series": "FAV_Dracaufeu",
+    "number": "010",
+    "cardName": "Reshiram &amp; Charizard GX",
+    "avgPrice": 280.0
+  },
+  "FAV_DRACAUFEU011": {
+    "series": "FAV_Dracaufeu",
+    "number": "011",
+    "cardName": "Charizard",
+    "avgPrice": 9.37
+  },
+  "FAV_DRACAUFEU012": {
+    "series": "FAV_Dracaufeu",
+    "number": "012",
+    "cardName": "Charizard",
+    "avgPrice": 4.94
+  },
+  "FAV_DRACAUFEU013": {
+    "series": "FAV_Dracaufeu",
+    "number": "013",
+    "cardName": "Charizard GX",
+    "avgPrice": 17.6
+  },
+  "FAV_DRACAUFEU014": {
+    "series": "FAV_Dracaufeu",
+    "number": "014",
+    "cardName": "Charizard GX",
+    "avgPrice": 375.5
+  },
+  "FAV_DRACAUFEU015": {
+    "series": "FAV_Dracaufeu",
+    "number": "015",
+    "cardName": "Charizard GX",
+    "avgPrice": 19.07
+  },
+  "FAV_DRACAUFEU017": {
+    "series": "FAV_Dracaufeu",
+    "number": "017",
+    "cardName": "Charizard GX",
+    "avgPrice": 19.14
+  },
+  "FAV_DRACAUFEU019": {
+    "series": "FAV_Dracaufeu",
+    "number": "019",
+    "cardName": "Charizard GX",
+    "avgPrice": 11.72
+  },
+  "FAV_DRACAUFEU020": {
+    "series": "FAV_Dracaufeu",
+    "number": "020",
+    "cardName": "Charizard",
+    "avgPrice": 102.25
+  },
+  "FAV_DRACAUFEU021": {
+    "series": "FAV_Dracaufeu",
+    "number": "021",
+    "cardName": "Dracaufeu et Roussil GX",
+    "avgPrice": 299.0
+  },
+  "FAV_DRACAUFEU023": {
+    "series": "FAV_Dracaufeu",
+    "number": "023",
+    "cardName": "Dracaufeu",
+    "avgPrice": 98.25
+  },
+  "FAV_DRACAUFEU024": {
+    "series": "FAV_Dracaufeu",
+    "number": "024",
+    "cardName": "Dracaufeu EX",
+    "avgPrice": 38.47
+  },
+  "FAV_DRACAUFEU025": {
+    "series": "FAV_Dracaufeu",
+    "number": "025",
+    "cardName": "MDracaufeu EX",
+    "avgPrice": 48.25
+  },
+  "FAV_DRACAUFEU026": {
+    "series": "FAV_Dracaufeu",
+    "number": "026",
+    "cardName": "Lien Spirituel Dracaufeu",
+    "avgPrice": 0.23
+  },
+  "FAV_DRACAUFEU027": {
+    "series": "FAV_Dracaufeu",
+    "number": "027",
+    "cardName": "MDracaufeu EX",
+    "avgPrice": 207.5
+  },
+  "FAV_DRACAUFEU028": {
+    "series": "FAV_Dracaufeu",
+    "number": "028",
+    "cardName": "Charizard EX",
+    "avgPrice": 38.0
+  },
+  "FAV_DRACAUFEU029": {
+    "series": "FAV_Dracaufeu",
+    "number": "029",
+    "cardName": "MCharizard EX",
+    "avgPrice": 91.0
+  },
+  "FAV_DRACAUFEU030": {
+    "series": "FAV_Dracaufeu",
+    "number": "030",
+    "cardName": "Charizard",
+    "avgPrice": 16.25
+  },
+  "FAV_DRACAUFEU032": {
+    "series": "FAV_Dracaufeu",
+    "number": "032",
+    "cardName": "Dracaufeu EX",
+    "avgPrice": 36.0
+  },
+  "FAV_DRACAUFEU033": {
+    "series": "FAV_Dracaufeu",
+    "number": "033",
+    "cardName": "MDracaufeu EX",
+    "avgPrice": 97.25
+  },
+  "FAV_DRACAUFEU034": {
+    "series": "FAV_Dracaufeu",
+    "number": "034",
+    "cardName": "MDracaufeu EX",
+    "avgPrice": 240.25
+  },
+  "FAV_DRACAUFEU038": {
+    "series": "FAV_Dracaufeu",
+    "number": "038",
+    "cardName": "Dracaufeu EX",
+    "avgPrice": 39.0
+  },
+  "MEP024": {
+    "series": "MEP",
+    "number": "024",
+    "cardName": "Plumeline ex",
+    "avgPrice": 16.48
+  },
+  "FAV_DRACAUFEU040": {
+    "series": "FAV_Dracaufeu",
+    "number": "040",
+    "cardName": "Dracaufeu EX",
+    "avgPrice": 98.75
+  },
+  "MEP023": {
+    "series": "MEP",
+    "number": "023",
+    "cardName": "Mega Dracaufeu X ex",
+    "avgPrice": 31.36
+  },
+  "FAV_DRACAUFEU041": {
+    "series": "FAV_Dracaufeu",
+    "number": "041",
+    "cardName": "Charizard",
+    "avgPrice": 94.25
+  },
+  "SVP099": {
+    "series": "SVP",
+    "number": "099",
+    "cardName": "Gribouraigne",
+    "avgPrice": 0.09
+  },
+  "FAV_DRACAUFEU043": {
+    "series": "FAV_Dracaufeu",
+    "number": "043",
+    "cardName": "Charizard",
+    "avgPrice": 25.0
+  },
+  "FAV_DRACAUFEU046": {
+    "series": "FAV_Dracaufeu",
+    "number": "046",
+    "cardName": "Dracaufeu [G] LV.X",
+    "avgPrice": 223.33
+  },
+  "FAV_DRACAUFEU048": {
+    "series": "FAV_Dracaufeu",
+    "number": "048",
+    "cardName": "Dracaufeu Lv.55",
+    "avgPrice": 250.0
+  },
+  "PAR252": {
+    "series": "PAR",
+    "number": "252",
+    "cardName": "Gromago ex",
+    "avgPrice": 28.0
+  },
+  "CRZ116": {
+    "series": "CRZ",
+    "number": "116",
+    "cardName": "Mastouffe V",
+    "avgPrice": 0.97
+  },
+  "BST117": {
+    "series": "BST",
+    "number": "117",
+    "cardName": "Mastouffe V",
+    "avgPrice": 0.94
+  },
+  "BST157": {
+    "series": "BST",
+    "number": "157",
+    "cardName": "Mastouffe V",
+    "avgPrice": 7.33
+  },
+  "BRSTG16": {
+    "series": "BRS",
+    "number": "TG16",
+    "cardName": "Mimiqui V",
+    "avgPrice": 29.74
+  },
+  "PAR193": {
+    "series": "PAR",
+    "number": "193",
+    "cardName": "Posipi",
+    "avgPrice": 22.48
+  },
+  "PAR194": {
+    "series": "PAR",
+    "number": "194",
+    "cardName": "Négapi",
+    "avgPrice": 18.36
+  },
+  "PAR196": {
+    "series": "PAR",
+    "number": "196",
+    "cardName": "Statitik",
+    "avgPrice": 9.38
+  },
+  "PAR197": {
+    "series": "PAR",
+    "number": "197",
+    "cardName": "Cléopsytra",
+    "avgPrice": 8.93
+  },
+  "PAR199": {
+    "series": "PAR",
+    "number": "199",
+    "cardName": "Groudon",
+    "avgPrice": 105.5
+  },
+  "PAR201": {
+    "series": "PAR",
+    "number": "201",
+    "cardName": "Météno",
+    "avgPrice": 5.88
+  },
+  "PAR204": {
+    "series": "PAR",
+    "number": "204",
+    "cardName": "Miasmax",
+    "avgPrice": 9.53
+  },
+  "PAR205": {
+    "series": "PAR",
+    "number": "205",
+    "cardName": "Yveltal",
+    "avgPrice": 20.98
+  },
+  "PAR208": {
+    "series": "PAR",
+    "number": "208",
+    "cardName": "Steelix",
+    "avgPrice": 21.12
+  },
+  "PAR213": {
+    "series": "PAR",
+    "number": "213",
+    "cardName": "Tylton",
+    "avgPrice": 10.22
+  },
+  "PAR215": {
+    "series": "PAR",
+    "number": "215",
+    "cardName": "Motorizard",
+    "avgPrice": 4.36
+  },
+  "PAR216": {
+    "series": "PAR",
+    "number": "216",
+    "cardName": "Têtes-de-Fer",
+    "avgPrice": 6.46
+  },
+  "PAR217": {
+    "series": "PAR",
+    "number": "217",
+    "cardName": "Momartik ex",
+    "avgPrice": 3.32
+  },
+  "PAR219": {
+    "series": "PAR",
+    "number": "219",
+    "cardName": "Carchacrok ex",
+    "avgPrice": 4.88
+  },
+  "PAR221": {
+    "series": "PAR",
+    "number": "221",
+    "cardName": "Sarmuraï ex",
+    "avgPrice": 3.31
+  },
+  "PAR222": {
+    "series": "PAR",
+    "number": "222",
+    "cardName": "Tokorico ex",
+    "avgPrice": 3.44
+  },
+  "PAR223": {
+    "series": "PAR",
+    "number": "223",
+    "cardName": "Paume-de-Fer ex",
+    "avgPrice": 2.91
+  },
+  "PAR224": {
+    "series": "PAR",
+    "number": "224",
+    "cardName": "Tutankafer ex",
+    "avgPrice": 2.25
+  },
+  "PAR225": {
+    "series": "PAR",
+    "number": "225",
+    "cardName": "Garde-de-Fer ex",
+    "avgPrice": 3.67
+  },
+  "PAR227": {
+    "series": "PAR",
+    "number": "227",
+    "cardName": "Salarsen ex",
+    "avgPrice": 3.65
+  },
+  "PAR228": {
+    "series": "PAR",
+    "number": "228",
+    "cardName": "Pelage-Sablé ex",
+    "avgPrice": 2.96
+  },
+  "PAR230": {
+    "series": "PAR",
+    "number": "230",
+    "cardName": "Exagide ex",
+    "avgPrice": 3.0
+  },
+  "PAR231": {
+    "series": "PAR",
+    "number": "231",
+    "cardName": "Gromago ex",
+    "avgPrice": 5.99
+  },
+  "PAR232": {
+    "series": "PAR",
+    "number": "232",
+    "cardName": "Altaria ex",
+    "avgPrice": 3.4
+  },
+  "PAR234": {
+    "series": "PAR",
+    "number": "234",
+    "cardName": "Lestombaile ex",
+    "avgPrice": 3.0
+  },
+  "PAR235": {
+    "series": "PAR",
+    "number": "235",
+    "cardName": "Okuba",
+    "avgPrice": 1.22
+  },
+  "PAR236": {
+    "series": "PAR",
+    "number": "236",
+    "cardName": "Meloco",
+    "avgPrice": 2.12
+  },
+  "PAR237": {
+    "series": "PAR",
+    "number": "237",
+    "cardName": "Norman",
+    "avgPrice": 1.64
+  },
+  "PAR238": {
+    "series": "PAR",
+    "number": "238",
+    "cardName": "Sœur Parasol",
+    "avgPrice": 4.62
+  },
+  "PAR239": {
+    "series": "PAR",
+    "number": "239",
+    "cardName": "Vitalité de la Professeure Olim",
+    "avgPrice": 3.0
+  },
+  "PAR246": {
+    "series": "PAR",
+    "number": "246",
+    "cardName": "Sarmuraï ex",
+    "avgPrice": 26.12
+  },
+  "PAR247": {
+    "series": "PAR",
+    "number": "247",
+    "cardName": "Tokorico ex",
+    "avgPrice": 23.87
+  },
+  "PAR249": {
+    "series": "PAR",
+    "number": "249",
+    "cardName": "Garde-de-Fer ex",
+    "avgPrice": 38.72
+  },
+  "PAR250": {
+    "series": "PAR",
+    "number": "250",
+    "cardName": "Pelage-Sablé ex",
+    "avgPrice": 10.94
+  },
+  "PAR251": {
+    "series": "PAR",
+    "number": "251",
+    "cardName": "Rugit-Lune ex",
+    "avgPrice": 71.96
+  },
+  "PAR253": {
+    "series": "PAR",
+    "number": "253",
+    "cardName": "Altaria ex",
+    "avgPrice": 74.98
+  },
+  "PAR254": {
+    "series": "PAR",
+    "number": "254",
+    "cardName": "Meloco",
+    "avgPrice": 9.22
+  },
+  "PAR256": {
+    "series": "PAR",
+    "number": "256",
+    "cardName": "Vitalité de la Professeure Olim",
+    "avgPrice": 13.79
+  },
+  "PAR257": {
+    "series": "PAR",
+    "number": "257",
+    "cardName": "Plan du Professeur Turum",
+    "avgPrice": 12.0
+  },
+  "PAR260": {
+    "series": "PAR",
+    "number": "260",
+    "cardName": "Carchacrok ex",
+    "avgPrice": 14.88
+  },
+  "PAR261": {
+    "series": "PAR",
+    "number": "261",
+    "cardName": "Garde-de-Fer ex",
+    "avgPrice": 7.84
+  },
+  "PAR263": {
+    "series": "PAR",
+    "number": "263",
+    "cardName": "Terrain de Plage",
+    "avgPrice": 4.84
+  },
+  "PAR264": {
+    "series": "PAR",
+    "number": "264",
+    "cardName": "Attrape-Riposte",
+    "avgPrice": 5.92
+  },
+  "PAR265": {
+    "series": "PAR",
+    "number": "265",
+    "cardName": "Cape Luxueuse",
+    "avgPrice": 4.5
+  },
+  "PAR266": {
+    "series": "PAR",
+    "number": "266",
+    "cardName": "Énergie Inversion",
+    "avgPrice": 4.0
+  },
+  "PAL005": {
+    "series": "PAL",
+    "number": "005",
+    "cardName": "Foretress ex",
+    "avgPrice": 0.5
+  },
+  "PAL130": {
+    "series": "PAL",
+    "number": "130",
+    "cardName": "Terraiste de Paldea ex",
+    "avgPrice": 0.57
+  },
+  "PAL153": {
+    "series": "PAL",
+    "number": "153",
+    "cardName": "Bruyverne ex",
+    "avgPrice": 0.5
+  },
+  "PAL195": {
+    "series": "PAL",
+    "number": "195",
+    "cardName": "Tropius",
+    "avgPrice": 6.75
+  },
+  "PAL200": {
+    "series": "PAL",
+    "number": "200",
+    "cardName": "Némélios",
+    "avgPrice": 10.82
+  },
+  "PAL202": {
+    "series": "PAL",
+    "number": "202",
+    "cardName": "Crocogril",
+    "avgPrice": 6.47
+  },
+  "PAL204": {
+    "series": "PAL",
+    "number": "204",
+    "cardName": "Marill",
+    "avgPrice": 16.74
+  },
+  "PAL205": {
+    "series": "PAL",
+    "number": "205",
+    "cardName": "Bekaglaçon",
+    "avgPrice": 7.94
+  },
+  "PAL208": {
+    "series": "PAL",
+    "number": "208",
+    "cardName": "Frigodo",
+    "avgPrice": 5.12
+  },
+  "PAL209": {
+    "series": "PAL",
+    "number": "209",
+    "cardName": "Cryodo",
+    "avgPrice": 7.95
+  },
+  "PAL211": {
+    "series": "PAL",
+    "number": "211",
+    "cardName": "Raichu",
+    "avgPrice": 39.95
+  },
+  "PAL212": {
+    "series": "PAL",
+    "number": "212",
+    "cardName": "Magirêve",
+    "avgPrice": 23.22
+  },
+  "PAL222": {
+    "series": "PAL",
+    "number": "222",
+    "cardName": "Tyranocif",
+    "avgPrice": 34.25
+  },
+  "PAL223": {
+    "series": "PAL",
+    "number": "223",
+    "cardName": "Tag-Tag",
+    "avgPrice": 6.84
+  },
+  "PAL226": {
+    "series": "PAL",
+    "number": "226",
+    "cardName": "Famignol",
+    "avgPrice": 17.99
+  },
+  "PAL232": {
+    "series": "PAL",
+    "number": "232",
+    "cardName": "Chongjian ex",
+    "avgPrice": 2.23
+  },
+  "PAL235": {
+    "series": "PAL",
+    "number": "235",
+    "cardName": "Palmaval ex",
+    "avgPrice": 2.99
+  },
+  "PAL237": {
+    "series": "PAL",
+    "number": "237",
+    "cardName": "Ampibidou ex",
+    "avgPrice": 2.6
+  },
+  "PAL248": {
+    "series": "PAL",
+    "number": "248",
+    "cardName": "Ordres du Boss - Ghetis",
+    "avgPrice": 4.97
+  },
+  "PAL253": {
+    "series": "PAL",
+    "number": "253",
+    "cardName": "Grusha",
+    "avgPrice": 2.59
+  },
+  "PAL255": {
+    "series": "PAL",
+    "number": "255",
+    "cardName": "Saguaro",
+    "avgPrice": 1.46
+  },
+  "PAL256": {
+    "series": "PAL",
+    "number": "256",
+    "cardName": "Miascarade ex",
+    "avgPrice": 18.5
+  },
+  "PAL257": {
+    "series": "PAL",
+    "number": "257",
+    "cardName": "Chongjian ex",
+    "avgPrice": 11.44
+  },
+  "PAL258": {
+    "series": "PAL",
+    "number": "258",
+    "cardName": "Flâmigator ex",
+    "avgPrice": 19.97
+  },
+  "PAL259": {
+    "series": "PAL",
+    "number": "259",
+    "cardName": "Yuyu ex",
+    "avgPrice": 33.5
+  },
+  "PAL260": {
+    "series": "PAL",
+    "number": "260",
+    "cardName": "Palmaval ex",
+    "avgPrice": 12.62
+  },
+  "PAL261": {
+    "series": "PAL",
+    "number": "261",
+    "cardName": "Baojian ex",
+    "avgPrice": 17.0
+  },
+  "PAL263": {
+    "series": "PAL",
+    "number": "263",
+    "cardName": "Dinglu ex",
+    "avgPrice": 10.34
+  },
+  "PAL265": {
+    "series": "PAL",
+    "number": "265",
+    "cardName": "Ordres du Boss - Ghetis",
+    "avgPrice": 11.99
+  },
+  "PAL268": {
+    "series": "PAL",
+    "number": "268",
+    "cardName": "Grusha",
+    "avgPrice": 15.0
+  },
+  "PAL269": {
+    "series": "PAL",
+    "number": "269",
+    "cardName": "Mashynn",
+    "avgPrice": 22.74
+  },
+  "PAL270": {
+    "series": "PAL",
+    "number": "270",
+    "cardName": "Saguaro",
+    "avgPrice": 7.95
+  },
+  "PAL274": {
+    "series": "PAL",
+    "number": "274",
+    "cardName": "Baojian ex",
+    "avgPrice": 7.48
+  },
+  "PAL276": {
+    "series": "PAL",
+    "number": "276",
+    "cardName": "Méga Canne",
+    "avgPrice": 3.81
+  },
+  "PAL277": {
+    "series": "PAL",
+    "number": "277",
+    "cardName": "Récupération d'Énergie Supérieure",
+    "avgPrice": 4.0
+  },
+  "PAL278": {
+    "series": "PAL",
+    "number": "278",
+    "cardName": "Énergie Plante de base",
+    "avgPrice": 4.92
+  },
+  "PAL279": {
+    "series": "PAL",
+    "number": "279",
+    "cardName": "Énergie Eau de base",
+    "avgPrice": 4.95
+  },
+  "SVI019": {
+    "series": "SVI",
+    "number": "019",
+    "cardName": "Filentrappe ex",
+    "avgPrice": 0.43
+  },
+  "SVI032": {
+    "series": "SVI",
+    "number": "032",
+    "cardName": "Arcanin ex",
+    "avgPrice": 1.5
+  },
+  "SVI086": {
+    "series": "SVI",
+    "number": "086",
+    "cardName": "Gardevoir ex",
+    "avgPrice": 0.88
+  },
+  "SVI123": {
+    "series": "SVI",
+    "number": "123",
+    "cardName": "Fort-Ivoire ex",
+    "avgPrice": 0.3
+  },
+  "SVI125": {
+    "series": "SVI",
+    "number": "125",
+    "cardName": "Koraidon ex",
+    "avgPrice": 0.52
+  },
+  "SVI131": {
+    "series": "SVI",
+    "number": "131",
+    "cardName": "Coatox ex",
+    "avgPrice": 0.88
+  },
+  "SVI199": {
+    "series": "SVI",
+    "number": "199",
+    "cardName": "Tissenboule",
+    "avgPrice": 6.98
+  },
+  "SVI200": {
+    "series": "SVI",
+    "number": "200",
+    "cardName": "Olivado",
+    "avgPrice": 5.99
+  },
+  "SVI203": {
+    "series": "SVI",
+    "number": "203",
+    "cardName": "Carmadura",
+    "avgPrice": 8.0
+  },
+  "SVI207": {
+    "series": "SVI",
+    "number": "207",
+    "cardName": "Oyacata",
+    "avgPrice": 13.47
+  },
+  "SVI209": {
+    "series": "SVI",
+    "number": "209",
+    "cardName": "Pohmarmotte",
+    "avgPrice": 6.73
+  },
+  "SVI218": {
+    "series": "SVI",
+    "number": "218",
+    "cardName": "Dogrino",
+    "avgPrice": 4.96
+  },
+  "SVI219": {
+    "series": "SVI",
+    "number": "219",
+    "cardName": "Lestombaile",
+    "avgPrice": 5.0
+  },
+  "SVI220": {
+    "series": "SVI",
+    "number": "220",
+    "cardName": "Scalpereur",
+    "avgPrice": 7.0
+  },
+  "SVI227": {
+    "series": "SVI",
+    "number": "227",
+    "cardName": "Miraidon ex",
+    "avgPrice": 4.0
+  },
+  "SVI229": {
+    "series": "SVI",
+    "number": "229",
+    "cardName": "Branette ex",
+    "avgPrice": 2.77
+  },
+  "SVI231": {
+    "series": "SVI",
+    "number": "231",
+    "cardName": "Koraidon ex",
+    "avgPrice": 2.97
+  },
+  "SVI232": {
+    "series": "SVI",
+    "number": "232",
+    "cardName": "Coatox ex",
+    "avgPrice": 3.97
+  },
+  "SVI235": {
+    "series": "SVI",
+    "number": "235",
+    "cardName": "Pepper",
+    "avgPrice": 6.0
+  },
+  "SVI236": {
+    "series": "SVI",
+    "number": "236",
+    "cardName": "Jacq",
+    "avgPrice": 2.94
+  },
+  "SVI237": {
+    "series": "SVI",
+    "number": "237",
+    "cardName": "Éra",
+    "avgPrice": 3.38
+  },
+  "SVI239": {
+    "series": "SVI",
+    "number": "239",
+    "cardName": "Pania",
+    "avgPrice": 4.72
+  },
+  "SVI241": {
+    "series": "SVI",
+    "number": "241",
+    "cardName": "Recherches Professorales - Professeur Turum",
+    "avgPrice": 2.37
+  },
+  "SVI242": {
+    "series": "SVI",
+    "number": "242",
+    "cardName": "Sbire de la Team Star",
+    "avgPrice": 2.75
+  },
+  "SVI245": {
+    "series": "SVI",
+    "number": "245",
+    "cardName": "Gardevoir ex",
+    "avgPrice": 62.87
+  },
+  "SWSH261": {
+    "series": "SWSH",
+    "number": "261",
+    "cardName": "Dracaufeu VMAX",
+    "avgPrice": 51.57
+  },
+  "SWSH133": {
+    "series": "SWSH",
+    "number": "133",
+    "cardName": "Lance's Charizard V",
+    "avgPrice": 7.99
+  },
+  "SVI249": {
+    "series": "SVI",
+    "number": "249",
+    "cardName": "Pepper",
+    "avgPrice": 6.7
+  },
+  "SIT138": {
+    "series": "SIT",
+    "number": "138",
+    "cardName": "Lugia V",
+    "avgPrice": 12.68
+  },
+  "SWSH260": {
+    "series": "SWSH",
+    "number": "260",
+    "cardName": "Dracaufeu V",
+    "avgPrice": 69.47
+  },
+  "SVI251": {
+    "series": "SVI",
+    "number": "251",
+    "cardName": "Mimosa",
+    "avgPrice": 18.11
+  },
+  "SVI252": {
+    "series": "SVI",
+    "number": "252",
+    "cardName": "Pania",
+    "avgPrice": 8.62
+  },
+  "SVI254": {
+    "series": "SVI",
+    "number": "254",
+    "cardName": "Koraidon ex",
+    "avgPrice": 8.34
+  },
+  "SVI255": {
+    "series": "SVI",
+    "number": "255",
+    "cardName": "Faiblo Ball",
+    "avgPrice": 5.25
+  },
+  "SVI257": {
+    "series": "SVI",
+    "number": "257",
+    "cardName": "Énergie Électrique de base",
+    "avgPrice": 3.0
+  },
+  "DAA020": {
+    "series": "DAA",
+    "number": "020",
+    "cardName": "Dracaufeu VMAX",
+    "avgPrice": 66.75
+  },
+  "SVP032": {
+    "series": "SVP",
+    "number": "032",
+    "cardName": "Courrousinge ex",
+    "avgPrice": 0.8
+  },
+  "SVP033": {
+    "series": "SVP",
+    "number": "033",
+    "cardName": "Miascarade ex",
+    "avgPrice": 0.76
+  },
+  "SVP077": {
+    "series": "SVP",
+    "number": "077",
+    "cardName": "Matourgeon",
+    "avgPrice": 0.99
+  },
+  "SVP078": {
+    "series": "SVP",
+    "number": "078",
+    "cardName": "Miascarade ex",
+    "avgPrice": 1.97
+  },
+  "SVP079": {
+    "series": "SVP",
+    "number": "079",
+    "cardName": "Chochodile",
+    "avgPrice": 0.88
+  },
+  "SVP080": {
+    "series": "SVP",
+    "number": "080",
+    "cardName": "Crocogril",
+    "avgPrice": 0.9
+  },
+  "SVP081": {
+    "series": "SVP",
+    "number": "081",
+    "cardName": "Flâmigator ex",
+    "avgPrice": 1.68
+  },
+  "SVP082": {
+    "series": "SVP",
+    "number": "082",
+    "cardName": "Coiffeton",
+    "avgPrice": 0.85
+  },
+  "SVP084": {
+    "series": "SVP",
+    "number": "084",
+    "cardName": "Palmaval ex",
+    "avgPrice": 1.71
+  },
+  "SVP085": {
+    "series": "SVP",
+    "number": "085",
+    "cardName": "Pikachu with Grey Felt Hat",
+    "avgPrice": 376.25
+  },
+  "SVP086": {
+    "series": "SVP",
+    "number": "086",
+    "cardName": "Dogrino ex",
+    "avgPrice": 0.4
+  },
+  "SVP088": {
+    "series": "SVP",
+    "number": "088",
+    "cardName": "Pikachu",
+    "avgPrice": 24.99
+  },
+  "SVP089": {
+    "series": "SVP",
+    "number": "089",
+    "cardName": "Aligatueur",
+    "avgPrice": 31.25
+  },
+  "SVP090": {
+    "series": "SVP",
+    "number": "090",
+    "cardName": "Métang",
+    "avgPrice": 16.0
+  },
+  "SVP091": {
+    "series": "SVP",
+    "number": "091",
+    "cardName": "Koraidon",
+    "avgPrice": 14.99
+  },
+  "SVP092": {
+    "series": "SVP",
+    "number": "092",
+    "cardName": "Miraidon",
+    "avgPrice": 39.83
+  },
+  "SVP095": {
+    "series": "SVP",
+    "number": "095",
+    "cardName": "Mélo",
+    "avgPrice": 0.04
+  },
+  "SVP096": {
+    "series": "SVP",
+    "number": "096",
+    "cardName": "Motorizard",
+    "avgPrice": 0.02
+  },
+  "SVP098": {
+    "series": "SVP",
+    "number": "098",
+    "cardName": "Épine-de-Fer",
+    "avgPrice": 2.63
+  },
+  "SVP100": {
+    "series": "SVP",
+    "number": "100",
+    "cardName": "Tag-Tag ex",
+    "avgPrice": 0.5
+  },
+  "SVP101": {
+    "series": "SVP",
+    "number": "101",
+    "cardName": "Pikachu",
+    "avgPrice": 29.97
+  },
+  "SVP103": {
+    "series": "SVP",
+    "number": "103",
+    "cardName": "Démolosse ex",
+    "avgPrice": 5.08
+  },
+  "SVP104": {
+    "series": "SVP",
+    "number": "104",
+    "cardName": "Melmetal ex",
+    "avgPrice": 4.21
+  },
+  "SVP106": {
+    "series": "SVP",
+    "number": "106",
+    "cardName": "Pikachu ex",
+    "avgPrice": 13.0
+  },
+  "SVP107": {
+    "series": "SVP",
+    "number": "107",
+    "cardName": "Wattouat",
+    "avgPrice": 0.35
+  },
+  "SVP108": {
+    "series": "SVP",
+    "number": "108",
+    "cardName": "Lainergie",
+    "avgPrice": 0.87
+  },
+  "SVP109": {
+    "series": "SVP",
+    "number": "109",
+    "cardName": "Pharamp",
+    "avgPrice": 1.44
+  },
+  "SVP110": {
+    "series": "SVP",
+    "number": "110",
+    "cardName": "Darkrai ex",
+    "avgPrice": 8.69
+  },
+  "SVP111": {
+    "series": "SVP",
+    "number": "111",
+    "cardName": "Scalpion",
+    "avgPrice": 0.28
+  },
+  "SVP112": {
+    "series": "SVP",
+    "number": "112",
+    "cardName": "Scalproie",
+    "avgPrice": 0.48
+  },
+  "SVP113": {
+    "series": "SVP",
+    "number": "113",
+    "cardName": "Scalpereur",
+    "avgPrice": 1.1
+  },
+  "SVP116": {
+    "series": "SVP",
+    "number": "116",
+    "cardName": "Simiabraz",
+    "avgPrice": 37.0
+  },
+  "SVP117": {
+    "series": "SVP",
+    "number": "117",
+    "cardName": "Momartik",
+    "avgPrice": 18.67
+  },
+  "SVP118": {
+    "series": "SVP",
+    "number": "118",
+    "cardName": "Nigirigon",
+    "avgPrice": 13.5
+  },
+  "SVP121": {
+    "series": "SVP",
+    "number": "121",
+    "cardName": "Vrombotor",
+    "avgPrice": 0.05
+  },
+  "SVP124": {
+    "series": "SVP",
+    "number": "124",
+    "cardName": "Mashynn",
+    "avgPrice": 6.78
+  },
+  "SVP132": {
+    "series": "SVP",
+    "number": "132",
+    "cardName": "Amphinobi ex",
+    "avgPrice": 19.98
+  },
+  "SVP133": {
+    "series": "SVP",
+    "number": "133",
+    "cardName": "Coxyclaque",
+    "avgPrice": 20.67
+  },
+  "SVP134": {
+    "series": "SVP",
+    "number": "134",
+    "cardName": "Crabominable",
+    "avgPrice": 15.0
+  },
+  "SVP135": {
+    "series": "SVP",
+    "number": "135",
+    "cardName": "Grodrive",
+    "avgPrice": 8.62
+  },
+  "SVP136": {
+    "series": "SVP",
+    "number": "136",
+    "cardName": "Frison",
+    "avgPrice": 10.5
+  },
+  "SVP142": {
+    "series": "SVP",
+    "number": "142",
+    "cardName": "Victini ex",
+    "avgPrice": 5.94
+  },
+  "SVP145": {
+    "series": "SVP",
+    "number": "145",
+    "cardName": "Ire-Foudre ex",
+    "avgPrice": 1.0
+  },
+  "SVP147": {
+    "series": "SVP",
+    "number": "147",
+    "cardName": "Roc-de-Fer ex",
+    "avgPrice": 0.98
+  },
+  "SVP148": {
+    "series": "SVP",
+    "number": "148",
+    "cardName": "Miraidon",
+    "avgPrice": 4.33
+  },
+  "SVP151": {
+    "series": "SVP",
+    "number": "151",
+    "cardName": "Feu-Perçant",
+    "avgPrice": 29.49
+  },
+  "SVP152": {
+    "series": "SVP",
+    "number": "152",
+    "cardName": "Baojian",
+    "avgPrice": 39.75
+  },
+  "SVP153": {
+    "series": "SVP",
+    "number": "153",
+    "cardName": "Magnéton",
+    "avgPrice": 15.0
+  },
+  "SVP156": {
+    "series": "SVP",
+    "number": "156",
+    "cardName": "Maraiste",
+    "avgPrice": 0.02
+  },
+  "SVP157": {
+    "series": "SVP",
+    "number": "157",
+    "cardName": "Électhor",
+    "avgPrice": 0.05
+  },
+  "SVP160": {
+    "series": "SVP",
+    "number": "160",
+    "cardName": "Tapatoès ex",
+    "avgPrice": 1.12
+  },
+  "SVP161": {
+    "series": "SVP",
+    "number": "161",
+    "cardName": "Dracaufeu ex",
+    "avgPrice": 2.68
+  },
+  "SVP167": {
+    "series": "SVP",
+    "number": "167",
+    "cardName": "Pyroli",
+    "avgPrice": 0.11
+  },
+  "SVP169": {
+    "series": "SVP",
+    "number": "169",
+    "cardName": "Voltali",
+    "avgPrice": 0.11
+  },
+  "SVP170": {
+    "series": "SVP",
+    "number": "170",
+    "cardName": "Phyllali",
+    "avgPrice": 0.55
+  },
+  "SVP171": {
+    "series": "SVP",
+    "number": "171",
+    "cardName": "Givrali",
+    "avgPrice": 0.49
+  },
+  "SVP172": {
+    "series": "SVP",
+    "number": "172",
+    "cardName": "Nymphali",
+    "avgPrice": 0.97
+  },
+  "SVP175": {
+    "series": "SVP",
+    "number": "175",
+    "cardName": "Mentali ex",
+    "avgPrice": 9.0
+  },
+  "SVP176": {
+    "series": "SVP",
+    "number": "176",
+    "cardName": "Noctali ex",
+    "avgPrice": 16.12
+  },
+  "SVP177": {
+    "series": "SVP",
+    "number": "177",
+    "cardName": "Ursaking Lune Vermeille ex",
+    "avgPrice": 0.6
+  },
+  "SVP178": {
+    "series": "SVP",
+    "number": "178",
+    "cardName": "Kyogre ex",
+    "avgPrice": 0.72
+  },
+  "SVP181": {
+    "series": "SVP",
+    "number": "181",
+    "cardName": "Darumacho de N",
+    "avgPrice": 22.0
+  },
+  "SVP182": {
+    "series": "SVP",
+    "number": "182",
+    "cardName": "Fulgulairo de Mashynn",
+    "avgPrice": 24.5
+  },
+  "SVP183": {
+    "series": "SVP",
+    "number": "183",
+    "cardName": "Rubombelle de Lilie",
+    "avgPrice": 23.5
+  },
+  "SVP184": {
+    "series": "SVP",
+    "number": "184",
+    "cardName": "Ronflex de Nabil",
+    "avgPrice": 44.73
+  },
+  "SVP188": {
+    "series": "SVP",
+    "number": "188",
+    "cardName": "Baggaïd",
+    "avgPrice": 0.02
+  },
+  "SVP191": {
+    "series": "SVP",
+    "number": "191",
+    "cardName": "Poussacha",
+    "avgPrice": 1.55
+  },
+  "SVP192": {
+    "series": "SVP",
+    "number": "192",
+    "cardName": "Chochodile",
+    "avgPrice": 3.18
+  },
+  "SVP195": {
+    "series": "SVP",
+    "number": "195",
+    "cardName": "Mélofée ex de Lilie",
+    "avgPrice": 13.35
+  },
+  "SVP198": {
+    "series": "SVP",
+    "number": "198",
+    "cardName": "Zacian ex",
+    "avgPrice": 0.46
+  },
+  "SVP201": {
+    "series": "SVP",
+    "number": "201",
+    "cardName": "Zéblitz",
+    "avgPrice": 0.02
+  },
+  "SVP202": {
+    "series": "SVP",
+    "number": "202",
+    "cardName": "Kangourex",
+    "avgPrice": 0.04
+  },
+  "SVP206": {
+    "series": "SVP",
+    "number": "206",
+    "cardName": "Morpeko de Rosemary",
+    "avgPrice": 18.25
+  },
+  "SVP207": {
+    "series": "SVP",
+    "number": "207",
+    "cardName": "Terhal de Pierre",
+    "avgPrice": 20.75
+  },
+  "SVP217": {
+    "series": "SVP",
+    "number": "217",
+    "cardName": "Nidoking ex de la Team Rocket",
+    "avgPrice": 0.32
+  },
+  "SVP219": {
+    "series": "SVP",
+    "number": "219",
+    "cardName": "Entraînement de Karatéka",
+    "avgPrice": 2.57
+  },
+  "SVP221": {
+    "series": "SVP",
+    "number": "221",
+    "cardName": "Recherches Professorales - Professeur Seko",
+    "avgPrice": 3.65
+  },
+  "SVP222": {
+    "series": "SVP",
+    "number": "222",
+    "cardName": "Recherches Professorales - Professeur Euphorbe",
+    "avgPrice": 2.62
+  },
+  "SVP225": {
+    "series": "SVP",
+    "number": "225",
+    "cardName": "Pikachu",
+    "avgPrice": 6.33
+  },
+  "CRZ013": {
+    "series": "CRZ",
+    "number": "013",
+    "cardName": "Phyllali V",
+    "avgPrice": 1.95
+  },
+  "CRZ018": {
+    "series": "CRZ",
+    "number": "018",
+    "cardName": "Dracaufeu V",
+    "avgPrice": 5.0
+  },
+  "CRZ019": {
+    "series": "CRZ",
+    "number": "019",
+    "cardName": "Dracaufeu VSTAR",
+    "avgPrice": 9.97
+  },
+  "CRZ022": {
+    "series": "CRZ",
+    "number": "022",
+    "cardName": "Flamoutan V",
+    "avgPrice": 0.93
+  },
+  "CRZ037": {
+    "series": "CRZ",
+    "number": "037",
+    "cardName": "Kyogre V",
+    "avgPrice": 2.0
+  },
+  "CRZ038": {
+    "series": "CRZ",
+    "number": "038",
+    "cardName": "Givrali V",
+    "avgPrice": 1.97
+  },
+  "CRZ045": {
+    "series": "CRZ",
+    "number": "045",
+    "cardName": "Motisma V",
+    "avgPrice": 0.89
+  },
+  "CRZ046": {
+    "series": "CRZ",
+    "number": "046",
+    "cardName": "Motisma VSTAR",
+    "avgPrice": 1.66
+  },
+  "CRZ053": {
+    "series": "CRZ",
+    "number": "053",
+    "cardName": "Zeraora V",
+    "avgPrice": 1.35
+  },
+  "CRZ055": {
+    "series": "CRZ",
+    "number": "055",
+    "cardName": "Zeraora VSTAR",
+    "avgPrice": 3.76
+  },
+  "CRZ060": {
+    "series": "CRZ",
+    "number": "060",
+    "cardName": "Mew V",
+    "avgPrice": 3.9
+  },
+  "CRZ065": {
+    "series": "CRZ",
+    "number": "065",
+    "cardName": "Sorcilence V",
+    "avgPrice": 0.98
+  },
+  "CRZ066": {
+    "series": "CRZ",
+    "number": "066",
+    "cardName": "Sorcilence VMAX",
+    "avgPrice": 2.12
+  },
+  "CRZ095": {
+    "series": "CRZ",
+    "number": "095",
+    "cardName": "Zacian V",
+    "avgPrice": 1.02
+  },
+  "CRZ098": {
+    "series": "CRZ",
+    "number": "098",
+    "cardName": "Zamazenta V",
+    "avgPrice": 0.95
+  },
+  "CRZ099": {
+    "series": "CRZ",
+    "number": "099",
+    "cardName": "Zamazenta VSTAR",
+    "avgPrice": 2.96
+  },
+  "CRZ100": {
+    "series": "CRZ",
+    "number": "100",
+    "cardName": "Rayquaza V",
+    "avgPrice": 2.95
+  },
+  "CRZ101": {
+    "series": "CRZ",
+    "number": "101",
+    "cardName": "Rayquaza VMAX",
+    "avgPrice": 9.87
+  },
+  "CRZ102": {
+    "series": "CRZ",
+    "number": "102",
+    "cardName": "Rayquaza VMAX",
+    "avgPrice": 11.75
+  },
+  "CRZ103": {
+    "series": "CRZ",
+    "number": "103",
+    "cardName": "Duralugon V",
+    "avgPrice": 0.99
+  },
+  "CRZ104": {
+    "series": "CRZ",
+    "number": "104",
+    "cardName": "Duralugon VMAX",
+    "avgPrice": 2.0
+  },
+  "CRZ105": {
+    "series": "CRZ",
+    "number": "105",
+    "cardName": "Éthernatos Radieux",
+    "avgPrice": 0.54
+  },
+  "CRZ108": {
+    "series": "CRZ",
+    "number": "108",
+    "cardName": "Évoli V",
+    "avgPrice": 5.0
+  },
+  "CRZ113": {
+    "series": "CRZ",
+    "number": "113",
+    "cardName": "Regigigas V",
+    "avgPrice": 1.0
+  },
+  "CRZ114": {
+    "series": "CRZ",
+    "number": "114",
+    "cardName": "Regigigas VSTAR",
+    "avgPrice": 2.71
+  },
+  "CRZ120": {
+    "series": "CRZ",
+    "number": "120",
+    "cardName": "Rongrigou V",
+    "avgPrice": 0.96
+  },
+  "CRZ147": {
+    "series": "CRZ",
+    "number": "147",
+    "cardName": "Éclat d'Inezia",
+    "avgPrice": 23.46
+  },
+  "CRZ148": {
+    "series": "CRZ",
+    "number": "148",
+    "cardName": "Amis de Hisui",
+    "avgPrice": 8.15
+  },
+  "CRZ149": {
+    "series": "CRZ",
+    "number": "149",
+    "cardName": "Amis de Sinnoh",
+    "avgPrice": 10.75
+  },
+  "CRZ152": {
+    "series": "CRZ",
+    "number": "152",
+    "cardName": "Énergie Plante",
+    "avgPrice": 3.52
+  },
+  "CRZ153": {
+    "series": "CRZ",
+    "number": "153",
+    "cardName": "Énergie Feu",
+    "avgPrice": 5.97
+  },
+  "CRZ154": {
+    "series": "CRZ",
+    "number": "154",
+    "cardName": "Énergie Eau",
+    "avgPrice": 4.24
+  },
+  "CRZ155": {
+    "series": "CRZ",
+    "number": "155",
+    "cardName": "Énergie Électrique",
+    "avgPrice": 4.47
+  },
+  "CRZ156": {
+    "series": "CRZ",
+    "number": "156",
+    "cardName": "Énergie Psy",
+    "avgPrice": 4.82
+  },
+  "CRZ157": {
+    "series": "CRZ",
+    "number": "157",
+    "cardName": "Énergie Combat",
+    "avgPrice": 3.9
+  },
+  "CRZ158": {
+    "series": "CRZ",
+    "number": "158",
+    "cardName": "Énergie Obscurité",
+    "avgPrice": 5.28
+  },
+  "CRZ159": {
+    "series": "CRZ",
+    "number": "159",
+    "cardName": "Énergie Métal",
+    "avgPrice": 4.98
+  },
+  "CRZ160": {
+    "series": "CRZ",
+    "number": "160",
+    "cardName": "Pikachu",
+    "avgPrice": 53.75
+  },
+  "CRZGG07": {
+    "series": "CRZ",
+    "number": "GG07",
+    "cardName": "Keldeo",
+    "avgPrice": 9.5
+  },
+  "CRZGG08": {
+    "series": "CRZ",
+    "number": "GG08",
+    "cardName": "Élekable",
+    "avgPrice": 6.99
+  },
+  "CRZGG11": {
+    "series": "CRZ",
+    "number": "GG11",
+    "cardName": "Séléroc",
+    "avgPrice": 4.65
+  },
+  "CRZGG12": {
+    "series": "CRZ",
+    "number": "GG12",
+    "cardName": "Deoxys",
+    "avgPrice": 12.84
+  },
+  "CRZGG13": {
+    "series": "CRZ",
+    "number": "GG13",
+    "cardName": "Diancie",
+    "avgPrice": 4.8
+  },
+  "CRZGG14": {
+    "series": "CRZ",
+    "number": "GG14",
+    "cardName": "Guérilande",
+    "avgPrice": 2.0
+  },
+  "CRZGG15": {
+    "series": "CRZ",
+    "number": "GG15",
+    "cardName": "Solaroc",
+    "avgPrice": 3.99
+  },
+  "CRZGG17": {
+    "series": "CRZ",
+    "number": "GG17",
+    "cardName": "Roublenard",
+    "avgPrice": 3.31
+  },
+  "CRZGG18": {
+    "series": "CRZ",
+    "number": "GG18",
+    "cardName": "Magnézone",
+    "avgPrice": 4.3
+  },
+  "CRZGG20": {
+    "series": "CRZ",
+    "number": "GG20",
+    "cardName": "Latias",
+    "avgPrice": 16.73
+  },
+  "CRZGG22": {
+    "series": "CRZ",
+    "number": "GG22",
+    "cardName": "Métamorph",
+    "avgPrice": 4.95
+  },
+  "CRZGG23": {
+    "series": "CRZ",
+    "number": "GG23",
+    "cardName": "Insolourdo",
+    "avgPrice": 2.5
+  },
+  "CRZGG24": {
+    "series": "CRZ",
+    "number": "GG24",
+    "cardName": "Écrémeuh",
+    "avgPrice": 7.0
+  },
+  "CRZGG25": {
+    "series": "CRZ",
+    "number": "GG25",
+    "cardName": "Castorno",
+    "avgPrice": 2.75
+  },
+  "CRZGG29": {
+    "series": "CRZ",
+    "number": "GG29",
+    "cardName": "Keunotor",
+    "avgPrice": 3.72
+  },
+  "CRZGG30": {
+    "series": "CRZ",
+    "number": "GG30",
+    "cardName": "Pikachu",
+    "avgPrice": 22.36
+  },
+  "CRZGG32": {
+    "series": "CRZ",
+    "number": "GG32",
+    "cardName": "Paras",
+    "avgPrice": 5.0
+  },
+  "CRZGG33": {
+    "series": "CRZ",
+    "number": "GG33",
+    "cardName": "Medhyèna",
+    "avgPrice": 3.98
+  },
+  "CRZGG34": {
+    "series": "CRZ",
+    "number": "GG34",
+    "cardName": "Wattouat",
+    "avgPrice": 4.0
+  },
+  "CRZGG35": {
+    "series": "CRZ",
+    "number": "GG35",
+    "cardName": "Phyllali VSTAR",
+    "avgPrice": 77.22
+  },
+  "CRZGG39": {
+    "series": "CRZ",
+    "number": "GG39",
+    "cardName": "Luminéon V",
+    "avgPrice": 19.43
+  },
+  "CRZGG40": {
+    "series": "CRZ",
+    "number": "GG40",
+    "cardName": "Givrali VSTAR",
+    "avgPrice": 75.88
+  },
+  "CRZGG41": {
+    "series": "CRZ",
+    "number": "GG41",
+    "cardName": "Raikou V",
+    "avgPrice": 56.25
+  },
+  "CRZGG42": {
+    "series": "CRZ",
+    "number": "GG42",
+    "cardName": "Zeraora VMAX",
+    "avgPrice": 30.47
+  },
+  "CRZGG44": {
+    "series": "CRZ",
+    "number": "GG44",
+    "cardName": "Mewtwo VSTAR",
+    "avgPrice": 164.97
+  },
+  "CRZGG46": {
+    "series": "CRZ",
+    "number": "GG46",
+    "cardName": "Deoxys VSTAR",
+    "avgPrice": 76.22
+  },
+  "CRZGG47": {
+    "series": "CRZ",
+    "number": "GG47",
+    "cardName": "Sorcilence VMAX",
+    "avgPrice": 11.5
+  },
+  "CRZGG48": {
+    "series": "CRZ",
+    "number": "GG48",
+    "cardName": "Zacian V",
+    "avgPrice": 26.88
+  },
+  "CRZGG49": {
+    "series": "CRZ",
+    "number": "GG49",
+    "cardName": "Drascore V",
+    "avgPrice": 8.47
+  },
+  "CRZGG52": {
+    "series": "CRZ",
+    "number": "GG52",
+    "cardName": "Clamiral de Hisui VSTAR",
+    "avgPrice": 17.47
+  },
+  "CRZGG53": {
+    "series": "CRZ",
+    "number": "GG53",
+    "cardName": "Hoopa V",
+    "avgPrice": 16.62
+  },
+  "CRZGG54": {
+    "series": "CRZ",
+    "number": "GG54",
+    "cardName": "Zamazenta V",
+    "avgPrice": 30.48
+  },
+  "CRZGG56": {
+    "series": "CRZ",
+    "number": "GG56",
+    "cardName": "Zoroark de Hisui VSTAR",
+    "avgPrice": 59.48
+  },
+  "CRZGG57": {
+    "series": "CRZ",
+    "number": "GG57",
+    "cardName": "Adamantin",
+    "avgPrice": 8.0
+  },
+  "CRZGG58": {
+    "series": "CRZ",
+    "number": "GG58",
+    "cardName": "Attention de Tcheren",
+    "avgPrice": 7.99
+  },
+  "CRZGG59": {
+    "series": "CRZ",
+    "number": "GG59",
+    "cardName": "Expérience de Nikolaï",
+    "avgPrice": 6.72
+  },
+  "CRZGG60": {
+    "series": "CRZ",
+    "number": "GG60",
+    "cardName": "Ambition de Cynthia",
+    "avgPrice": 28.1
+  },
+  "CRZGG64": {
+    "series": "CRZ",
+    "number": "GG64",
+    "cardName": "Lona",
+    "avgPrice": 8.0
+  },
+  "CRZGG66": {
+    "series": "CRZ",
+    "number": "GG66",
+    "cardName": "Roxanne",
+    "avgPrice": 8.0
+  },
+  "CRZGG67": {
+    "series": "CRZ",
+    "number": "GG67",
+    "cardName": "Palkia Originel VSTAR",
+    "avgPrice": 83.25
+  },
+  "CRZGG68": {
+    "series": "CRZ",
+    "number": "GG68",
+    "cardName": "Dialga Originel VSTAR",
+    "avgPrice": 98.75
+  },
+  "CRZGG69": {
+    "series": "CRZ",
+    "number": "GG69",
+    "cardName": "Giratina VSTAR",
+    "avgPrice": 168.75
+  },
+  "SIT007": {
+    "series": "SIT",
+    "number": "007",
+    "cardName": "Majaspic V",
+    "avgPrice": 1.0
+  },
+  "SIT008": {
+    "series": "SIT",
+    "number": "008",
+    "cardName": "Majaspic VSTAR",
+    "avgPrice": 1.57
+  },
+  "SIT015": {
+    "series": "SIT",
+    "number": "015",
+    "cardName": "Blindépique V",
+    "avgPrice": 0.91
+  },
+  "SIT016": {
+    "series": "SIT",
+    "number": "016",
+    "cardName": "Sucreine Radieux",
+    "avgPrice": 0.23
+  },
+  "SIT033": {
+    "series": "SIT",
+    "number": "033",
+    "cardName": "Goupix de Alola V",
+    "avgPrice": 0.98
+  },
+  "SIT034": {
+    "series": "SIT",
+    "number": "034",
+    "cardName": "Goupix de Alola VSTAR",
+    "avgPrice": 2.66
+  },
+  "SIT035": {
+    "series": "SIT",
+    "number": "035",
+    "cardName": "Amonistar V",
+    "avgPrice": 0.97
+  },
+  "SIT057": {
+    "series": "SIT",
+    "number": "057",
+    "cardName": "Regieleki V",
+    "avgPrice": 0.52
+  },
+  "SIT058": {
+    "series": "SIT",
+    "number": "058",
+    "cardName": "Regieleki VMAX",
+    "avgPrice": 0.99
+  },
+  "SIT059": {
+    "series": "SIT",
+    "number": "059",
+    "cardName": "Alakazam Radieux",
+    "avgPrice": 0.71
+  },
+  "SIT065": {
+    "series": "SIT",
+    "number": "065",
+    "cardName": "Zarbi V",
+    "avgPrice": 1.0
+  },
+  "SIT066": {
+    "series": "SIT",
+    "number": "066",
+    "cardName": "Zarbi VSTAR",
+    "avgPrice": 2.0
+  },
+  "SIT070": {
+    "series": "SIT",
+    "number": "070",
+    "cardName": "Mysdibule V",
+    "avgPrice": 0.5
+  },
+  "SIT071": {
+    "series": "SIT",
+    "number": "071",
+    "cardName": "Mysdibule VSTAR",
+    "avgPrice": 1.12
+  },
+  "SIT090": {
+    "series": "SIT",
+    "number": "090",
+    "cardName": "Arcanin de Hisui V",
+    "avgPrice": 1.0
+  },
+  "SIT102": {
+    "series": "SIT",
+    "number": "102",
+    "cardName": "Ursaking V",
+    "avgPrice": 0.9
+  },
+  "SIT128": {
+    "series": "SIT",
+    "number": "128",
+    "cardName": "Magearna V",
+    "avgPrice": 0.98
+  },
+  "SIT135": {
+    "series": "SIT",
+    "number": "135",
+    "cardName": "Regidrago V",
+    "avgPrice": 0.71
+  },
+  "SIT136": {
+    "series": "SIT",
+    "number": "136",
+    "cardName": "Regidrago VSTAR",
+    "avgPrice": 1.0
+  },
+  "SIT139": {
+    "series": "SIT",
+    "number": "139",
+    "cardName": "Lugia VSTAR",
+    "avgPrice": 4.44
+  },
+  "SIT170": {
+    "series": "SIT",
+    "number": "170",
+    "cardName": "Majaspic V",
+    "avgPrice": 7.0
+  },
+  "SIT171": {
+    "series": "SIT",
+    "number": "171",
+    "cardName": "Blindépique V",
+    "avgPrice": 3.97
+  },
+  "SIT172": {
+    "series": "SIT",
+    "number": "172",
+    "cardName": "Reshiram V",
+    "avgPrice": 9.55
+  },
+  "SIT173": {
+    "series": "SIT",
+    "number": "173",
+    "cardName": "Goupix de Alola V",
+    "avgPrice": 10.0
+  },
+  "SIT174": {
+    "series": "SIT",
+    "number": "174",
+    "cardName": "Amonistar V",
+    "avgPrice": 4.74
+  },
+  "SIT175": {
+    "series": "SIT",
+    "number": "175",
+    "cardName": "Regieleki V",
+    "avgPrice": 4.98
+  },
+  "SIT177": {
+    "series": "SIT",
+    "number": "177",
+    "cardName": "Zarbi V",
+    "avgPrice": 35.0
+  },
+  "SIT178": {
+    "series": "SIT",
+    "number": "178",
+    "cardName": "Mysdibule V",
+    "avgPrice": 6.0
+  },
+  "SIT179": {
+    "series": "SIT",
+    "number": "179",
+    "cardName": "Arcanin de Hisui V",
+    "avgPrice": 6.97
+  },
+  "SIT180": {
+    "series": "SIT",
+    "number": "180",
+    "cardName": "Moufflair V",
+    "avgPrice": 3.94
+  },
+  "SIT182": {
+    "series": "SIT",
+    "number": "182",
+    "cardName": "Magearna V",
+    "avgPrice": 4.88
+  },
+  "SIT183": {
+    "series": "SIT",
+    "number": "183",
+    "cardName": "Regidrago V",
+    "avgPrice": 4.47
+  },
+  "SIT184": {
+    "series": "SIT",
+    "number": "184",
+    "cardName": "Regidrago V",
+    "avgPrice": 23.43
+  },
+  "SIT185": {
+    "series": "SIT",
+    "number": "185",
+    "cardName": "Lugia V",
+    "avgPrice": 21.99
+  },
+  "SIT186": {
+    "series": "SIT",
+    "number": "186",
+    "cardName": "Lugia V",
+    "avgPrice": 427.25
+  },
+  "SIT187": {
+    "series": "SIT",
+    "number": "187",
+    "cardName": "Ho-Oh V",
+    "avgPrice": 13.57
   }
 }
