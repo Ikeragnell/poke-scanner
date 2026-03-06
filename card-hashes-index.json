@@ -1,6 +1,6 @@
 {
   "gridSize": 64,
-  "totalCards": 3568,
+  "totalCards": 3567,
   "series": [
     {
       "code": "ASC",
@@ -28,13 +28,13 @@
     },
     {
       "code": "WHT",
-      "name": "Foudre Noire",
+      "name": "Flamme Blanche",
       "cardCount": 93,
       "file": "card-hashes/card-hashes-WHT.json"
     },
     {
       "code": "BLK",
-      "name": "Flamme Blanche",
+      "name": "Foudre Noire",
       "cardCount": 92,
       "file": "card-hashes/card-hashes-BLK.json"
     },
@@ -125,7 +125,7 @@
     {
       "code": "SVP",
       "name": "Promos Écarlate et Violet",
-      "cardCount": 224,
+      "cardCount": 225,
       "file": "card-hashes/card-hashes-SVP.json"
     },
     {
@@ -137,7 +137,7 @@
     {
       "code": "SIT",
       "name": "Tempête Argentée",
-      "cardCount": 103,
+      "cardCount": 101,
       "file": "card-hashes/card-hashes-SIT.json"
     },
     {
@@ -197,13 +197,13 @@
     {
       "code": "SHF",
       "name": "Destinées Radieuses",
-      "cardCount": 148,
+      "cardCount": 149,
       "file": "card-hashes/card-hashes-SHF.json"
     },
     {
       "code": "VIV",
       "name": "Voltage Éclatant",
-      "cardCount": 62,
+      "cardCount": 61,
       "file": "card-hashes/card-hashes-VIV.json"
     },
     {

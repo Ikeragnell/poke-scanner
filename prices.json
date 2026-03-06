@@ -243,7 +243,7 @@
     "series": "ASC",
     "number": "219",
     "cardName": "Charmillon",
-    "avgPrice": 7.0
+    "avgPrice": 4.94
   },
   "ASC220": {
     "series": "ASC",
@@ -321,7 +321,7 @@
     "series": "ASC",
     "number": "232",
     "cardName": "Marill",
-    "avgPrice": 13.45
+    "avgPrice": 10.0
   },
   "ASC233": {
     "series": "ASC",
@@ -345,7 +345,7 @@
     "series": "ASC",
     "number": "236",
     "cardName": "Cupcanaille",
-    "avgPrice": 5.37
+    "avgPrice": 3.89
   },
   "ASC237": {
     "series": "ASC",
@@ -375,7 +375,7 @@
     "series": "ASC",
     "number": "241",
     "cardName": "Charmina",
-    "avgPrice": 7.94
+    "avgPrice": 6.82
   },
   "ASC242": {
     "series": "ASC",
@@ -393,13 +393,13 @@
     "series": "ASC",
     "number": "244",
     "cardName": "Spiritomb de Cynthia",
-    "avgPrice": 12.0
+    "avgPrice": 9.85
   },
   "ASC245": {
     "series": "ASC",
     "number": "245",
     "cardName": "Ixon de Galar",
-    "avgPrice": 5.0
+    "avgPrice": 4.1
   },
   "ASC246": {
     "series": "ASC",
@@ -531,7 +531,7 @@
     "series": "ASC",
     "number": "267",
     "cardName": "Mega Diancie ex",
-    "avgPrice": 9.0
+    "avgPrice": 7.5
   },
   "ASC268": {
     "series": "ASC",
@@ -603,7 +603,7 @@
     "series": "ASC",
     "number": "279",
     "cardName": "Ampibidou ex de Mashynn",
-    "avgPrice": 49.75
+    "avgPrice": 48.0
   },
   "ASC280": {
     "series": "ASC",
@@ -615,7 +615,7 @@
     "series": "ASC",
     "number": "281",
     "cardName": "Mewtwo ex de la Team Rocket",
-    "avgPrice": 297.5
+    "avgPrice": 262.25
   },
   "ASC282": {
     "series": "ASC",
@@ -699,19 +699,19 @@
     "series": "ASR",
     "number": "030",
     "cardName": "Staross V",
-    "avgPrice": 0.99
+    "avgPrice": 1.0
   },
   "ASR053": {
     "series": "ASR",
     "number": "053",
     "cardName": "Typhlosion de Hisui V",
-    "avgPrice": 0.99
+    "avgPrice": 1.0
   },
   "ASR072": {
     "series": "ASR",
     "number": "072",
     "cardName": "Mackogneur V",
-    "avgPrice": 2.2
+    "avgPrice": 2.22
   },
   "ASR073": {
     "series": "ASR",
@@ -723,7 +723,7 @@
     "series": "ASR",
     "number": "083",
     "cardName": "Archéduc de Hisui V",
-    "avgPrice": 0.72
+    "avgPrice": 0.78
   },
   "ASR098": {
     "series": "ASR",
@@ -741,7 +741,7 @@
     "series": "ASR",
     "number": "114",
     "cardName": "Dialga Originel VSTAR",
-    "avgPrice": 2.35
+    "avgPrice": 2.1
   },
   "ASR165": {
     "series": "ASR",
@@ -765,7 +765,7 @@
     "series": "ASR",
     "number": "TG01",
     "cardName": "Blizzaroi",
-    "avgPrice": 2.58
+    "avgPrice": 2.97
   },
   "ASRTG02": {
     "series": "ASR",
@@ -777,7 +777,7 @@
     "series": "ASR",
     "number": "TG04",
     "cardName": "Beldeneige",
-    "avgPrice": 2.96
+    "avgPrice": 3.0
   },
   "ASRTG11": {
     "series": "ASR",
@@ -1173,7 +1173,7 @@
     "series": "BLK",
     "number": "142",
     "cardName": "Scalpion",
-    "avgPrice": 16.97
+    "avgPrice": 19.49
   },
   "BLK143": {
     "series": "BLK",
@@ -1347,7 +1347,7 @@
     "series": "BLK",
     "number": "171",
     "cardName": "Victini",
-    "avgPrice": 262.75
+    "avgPrice": 255.25
   },
   "BLK172": {
     "series": "BLK",
@@ -1365,7 +1365,7 @@
     "series": "BRS",
     "number": "018",
     "cardName": "Dracaufeu VSTAR",
-    "avgPrice": 6.83
+    "avgPrice": 6.88
   },
   "BRS029": {
     "series": "BRS",
@@ -1395,25 +1395,25 @@
     "series": "BRS",
     "number": "069",
     "cardName": "Mimiqui VMAX",
-    "avgPrice": 2.99
+    "avgPrice": 2.81
   },
   "BRS088": {
     "series": "BRS",
     "number": "088",
     "cardName": "Corboss V",
-    "avgPrice": 0.94
+    "avgPrice": 0.95
   },
   "BRS097": {
     "series": "BRS",
     "number": "097",
     "cardName": "Galeking VMAX",
-    "avgPrice": 2.0
+    "avgPrice": 2.11
   },
   "BRS105": {
     "series": "BRS",
     "number": "105",
     "cardName": "Zamazenta V",
-    "avgPrice": 1.05
+    "avgPrice": 1.0
   },
   "BRS106": {
     "series": "BRS",
@@ -1425,13 +1425,13 @@
     "series": "BRS",
     "number": "114",
     "cardName": "Hydragon V",
-    "avgPrice": 0.93
+    "avgPrice": 0.68
   },
   "BRS156": {
     "series": "BRS",
     "number": "156",
     "cardName": "Luminéon V",
-    "avgPrice": 24.89
+    "avgPrice": 21.75
   },
   "BRS159": {
     "series": "BRS",
@@ -1443,7 +1443,7 @@
     "series": "BRS",
     "number": "162",
     "cardName": "Corboss V",
-    "avgPrice": 18.69
+    "avgPrice": 17.74
   },
   "BRS164": {
     "series": "BRS",
@@ -1461,7 +1461,7 @@
     "series": "BRS",
     "number": "181",
     "cardName": "Artikodin de Galar V",
-    "avgPrice": 19.16
+    "avgPrice": 18.64
   },
   "BRS182": {
     "series": "BRS",
@@ -1479,13 +1479,13 @@
     "series": "BRS",
     "number": "TG02",
     "cardName": "Aquali",
-    "avgPrice": 12.62
+    "avgPrice": 10.61
   },
   "BRSTG04": {
     "series": "BRS",
     "number": "TG04",
     "cardName": "Voltali",
-    "avgPrice": 10.0
+    "avgPrice": 9.99
   },
   "BRSTG05": {
     "series": "BRS",
@@ -1515,13 +1515,13 @@
     "series": "BRS",
     "number": "TG10",
     "cardName": "Démolosse",
-    "avgPrice": 2.98
+    "avgPrice": 2.6
   },
   "BRSTG11": {
     "series": "BRS",
     "number": "TG11",
     "cardName": "Évoli",
-    "avgPrice": 10.0
+    "avgPrice": 8.98
   },
   "BRSTG12": {
     "series": "BRS",
@@ -1533,7 +1533,7 @@
     "series": "BRS",
     "number": "TG17",
     "cardName": "Mimiqui VMAX",
-    "avgPrice": 29.5
+    "avgPrice": 29.0
   },
   "BRSTG19": {
     "series": "BRS",
@@ -1551,7 +1551,7 @@
     "series": "BRS",
     "number": "TG25",
     "cardName": "Barista",
-    "avgPrice": 2.8
+    "avgPrice": 2.7
   },
   "BRSTG27": {
     "series": "BRS",
@@ -1563,7 +1563,7 @@
     "series": "BRS",
     "number": "TG29",
     "cardName": "Shifours Poing Final VMAX",
-    "avgPrice": 3.67
+    "avgPrice": 3.8
   },
   "BST097": {
     "series": "BST",
@@ -1581,7 +1581,7 @@
     "series": "BST",
     "number": "153",
     "cardName": "Shifours Mille Poings V",
-    "avgPrice": 25.0
+    "avgPrice": 25.38
   },
   "BST165": {
     "series": "BST",
@@ -1617,7 +1617,7 @@
     "series": "CRE",
     "number": "104",
     "cardName": "Léopardus V",
-    "avgPrice": 1.5
+    "avgPrice": 1.23
   },
   "CRE173": {
     "series": "CRE",
@@ -1683,7 +1683,7 @@
     "series": "CRZ",
     "number": "GG01",
     "cardName": "Voltorbe de Hisui",
-    "avgPrice": 2.84
+    "avgPrice": 2.79
   },
   "CRZGG02": {
     "series": "CRZ",
@@ -1773,7 +1773,7 @@
     "series": "CRZ",
     "number": "GG37",
     "cardName": "Flamoutan VSTAR",
-    "avgPrice": 17.25
+    "avgPrice": 17.88
   },
   "CRZGG38": {
     "series": "CRZ",
@@ -1953,7 +1953,7 @@
     "series": "DRI",
     "number": "184",
     "cardName": "Roserade de Cynthia",
-    "avgPrice": 13.88
+    "avgPrice": 14.75
   },
   "DRI185": {
     "series": "DRI",
@@ -1995,7 +1995,7 @@
     "series": "DRI",
     "number": "191",
     "cardName": "Démolosse de la Team Rocket",
-    "avgPrice": 19.0
+    "avgPrice": 19.75
   },
   "DRI192": {
     "series": "DRI",
@@ -2007,7 +2007,7 @@
     "series": "DRI",
     "number": "193",
     "cardName": "Psykokwak de Ondine",
-    "avgPrice": 44.23
+    "avgPrice": 45.37
   },
   "DRI194": {
     "series": "DRI",
@@ -2259,19 +2259,19 @@
     "series": "EVS",
     "number": "041",
     "cardName": "Givrali VMAX",
-    "avgPrice": 1.94
+    "avgPrice": 4.33
   },
   "EVS059": {
     "series": "EVS",
     "number": "059",
     "cardName": "Galvagon VMAX",
-    "avgPrice": 2.1
+    "avgPrice": 2.0
   },
   "EVS065": {
     "series": "EVS",
     "number": "065",
     "cardName": "Mentali VMAX",
-    "avgPrice": 9.06
+    "avgPrice": 9.79
   },
   "EVS070": {
     "series": "EVS",
@@ -2289,7 +2289,7 @@
     "series": "EVS",
     "number": "117",
     "cardName": "Bruyverne V",
-    "avgPrice": 0.6
+    "avgPrice": 0.53
   },
   "EVS173": {
     "series": "EVS",
@@ -2331,7 +2331,7 @@
     "series": "EVS",
     "number": "218",
     "cardName": "Rayquaza VMAX",
-    "avgPrice": 625.0
+    "avgPrice": 335.0
   },
   "EVS234": {
     "series": "EVS",
@@ -2349,7 +2349,7 @@
     "series": "FST",
     "number": "044",
     "cardName": "Pyrobut V",
-    "avgPrice": 1.0
+    "avgPrice": 0.93
   },
   "FST113": {
     "series": "FST",
@@ -2391,7 +2391,7 @@
     "series": "FST",
     "number": "255",
     "cardName": "Genesect V",
-    "avgPrice": 25.5
+    "avgPrice": 24.62
   },
   "FST258": {
     "series": "FST",
@@ -2421,7 +2421,7 @@
     "series": "FST",
     "number": "276",
     "cardName": "Écolier",
-    "avgPrice": 8.97
+    "avgPrice": 10.5
   },
   "JTG011": {
     "series": "JTG",
@@ -2523,7 +2523,7 @@
     "series": "JTG",
     "number": "164",
     "cardName": "Rubombelle de Lilie",
-    "avgPrice": 3.86
+    "avgPrice": 4.17
   },
   "JTG165": {
     "series": "JTG",
@@ -2541,7 +2541,7 @@
     "series": "JTG",
     "number": "167",
     "cardName": "Reshiram de N",
-    "avgPrice": 22.35
+    "avgPrice": 24.47
   },
   "JTG168": {
     "series": "JTG",
@@ -2571,7 +2571,7 @@
     "series": "JTG",
     "number": "172",
     "cardName": "Ampibidou ex de Mashynn",
-    "avgPrice": 1.97
+    "avgPrice": 1.95
   },
   "JTG173": {
     "series": "JTG",
@@ -2589,7 +2589,7 @@
     "series": "JTG",
     "number": "175",
     "cardName": "Zoroark ex de N",
-    "avgPrice": 4.05
+    "avgPrice": 4.3
   },
   "JTG176": {
     "series": "JTG",
@@ -2685,19 +2685,19 @@
     "series": "LOR",
     "number": "027",
     "cardName": "Goupelin V",
-    "avgPrice": 0.43
+    "avgPrice": 0.46
   },
   "LOR057": {
     "series": "LOR",
     "number": "057",
     "cardName": "Magnézone VSTAR",
-    "avgPrice": 0.55
+    "avgPrice": 0.57
   },
   "LOR069": {
     "series": "LOR",
     "number": "069",
     "cardName": "Gardevoir Radieux",
-    "avgPrice": 0.23
+    "avgPrice": 0.22
   },
   "LOR093": {
     "series": "LOR",
@@ -2721,7 +2721,7 @@
     "series": "LOR",
     "number": "130",
     "cardName": "Giratina V",
-    "avgPrice": 1.06
+    "avgPrice": 1.01
   },
   "LOR136": {
     "series": "LOR",
@@ -2733,13 +2733,13 @@
     "series": "LOR",
     "number": "137",
     "cardName": "Roucarnage V",
-    "avgPrice": 0.5
+    "avgPrice": 0.46
   },
   "LOR146": {
     "series": "LOR",
     "number": "146",
     "cardName": "Zoroark de Hisui V",
-    "avgPrice": 0.6
+    "avgPrice": 0.41
   },
   "LOR147": {
     "series": "LOR",
@@ -2763,31 +2763,31 @@
     "series": "LOR",
     "number": "196",
     "cardName": "Percupio",
-    "avgPrice": 4.1
+    "avgPrice": 3.98
   },
   "LOR199": {
     "series": "LOR",
     "number": "199",
     "cardName": "Ptéra VSTAR",
-    "avgPrice": 13.57
+    "avgPrice": 14.21
   },
   "LOR212": {
     "series": "LOR",
     "number": "212",
     "cardName": "Giratina VSTAR",
-    "avgPrice": 19.63
+    "avgPrice": 17.5
   },
   "LORTG02": {
     "series": "LOR",
     "number": "TG02",
     "cardName": "Roserade",
-    "avgPrice": 1.97
+    "avgPrice": 2.0
   },
   "LORTG03": {
     "series": "LOR",
     "number": "TG03",
     "cardName": "Dracaufeu",
-    "avgPrice": 16.48
+    "avgPrice": 17.38
   },
   "LORTG04": {
     "series": "LOR",
@@ -2799,13 +2799,13 @@
     "series": "LOR",
     "number": "TG05",
     "cardName": "Pikachu",
-    "avgPrice": 18.09
+    "avgPrice": 17.35
   },
   "LORTG06": {
     "series": "LOR",
     "number": "TG06",
     "cardName": "Ectoplasma",
-    "avgPrice": 20.0
+    "avgPrice": 19.72
   },
   "LORTG07": {
     "series": "LOR",
@@ -2817,7 +2817,7 @@
     "series": "LOR",
     "number": "TG08",
     "cardName": "Arcanin de Hisui",
-    "avgPrice": 3.83
+    "avgPrice": 3.48
   },
   "LORTG09": {
     "series": "LOR",
@@ -2835,13 +2835,13 @@
     "series": "LOR",
     "number": "TG13",
     "cardName": "Astronelle VMAX",
-    "avgPrice": 9.49
+    "avgPrice": 9.75
   },
   "LORTG14": {
     "series": "LOR",
     "number": "TG14",
     "cardName": "Scolocendre V",
-    "avgPrice": 6.25
+    "avgPrice": 5.88
   },
   "LORTG18": {
     "series": "LOR",
@@ -2865,7 +2865,7 @@
     "series": "LOR",
     "number": "TG24",
     "cardName": "Ordres du Boss - Lysandre",
-    "avgPrice": 4.87
+    "avgPrice": 4.57
   },
   "LORTG26": {
     "series": "LOR",
@@ -2877,7 +2877,7 @@
     "series": "LOR",
     "number": "TG27",
     "cardName": "Donna",
-    "avgPrice": 6.99
+    "avgPrice": 7.2
   },
   "LORTG29": {
     "series": "LOR",
@@ -2955,13 +2955,13 @@
     "series": "MEG",
     "number": "134",
     "cardName": "Herbizarre",
-    "avgPrice": 19.99
+    "avgPrice": 21.19
   },
   "MEG135": {
     "series": "MEG",
     "number": "135",
     "cardName": "Noadkoko",
-    "avgPrice": 7.0
+    "avgPrice": 6.0
   },
   "MEG136": {
     "series": "MEG",
@@ -3003,7 +3003,7 @@
     "series": "MEG",
     "number": "142",
     "cardName": "Lézargus",
-    "avgPrice": 4.6
+    "avgPrice": 3.96
   },
   "MEG143": {
     "series": "MEG",
@@ -3051,13 +3051,13 @@
     "series": "MEG",
     "number": "150",
     "cardName": "Steelix",
-    "avgPrice": 9.97
+    "avgPrice": 9.91
   },
   "MEG151": {
     "series": "MEG",
     "number": "151",
     "cardName": "Piafabec",
-    "avgPrice": 3.79
+    "avgPrice": 3.62
   },
   "MEG152": {
     "series": "MEG",
@@ -3117,13 +3117,13 @@
     "series": "MEG",
     "number": "161",
     "cardName": "Mega Absol ex",
-    "avgPrice": 9.75
+    "avgPrice": 8.7
   },
   "MEG162": {
     "series": "MEG",
     "number": "162",
     "cardName": "Mega Mysdibule ex",
-    "avgPrice": 4.61
+    "avgPrice": 4.82
   },
   "MEG163": {
     "series": "MEG",
@@ -3135,7 +3135,7 @@
     "series": "MEG",
     "number": "164",
     "cardName": "Mega Kangourex ex",
-    "avgPrice": 5.35
+    "avgPrice": 4.92
   },
   "MEG165": {
     "series": "MEG",
@@ -3207,19 +3207,19 @@
     "series": "MEG",
     "number": "176",
     "cardName": "Compassion de Timmy",
-    "avgPrice": 2.98
+    "avgPrice": 2.92
   },
   "MEG177": {
     "series": "MEG",
     "number": "177",
     "cardName": "Mega Florizarre ex",
-    "avgPrice": 128.72
+    "avgPrice": 122.5
   },
   "MEG178": {
     "series": "MEG",
     "number": "178",
     "cardName": "Mega Gardevoir ex",
-    "avgPrice": 184.25
+    "avgPrice": 172.25
   },
   "MEG179": {
     "series": "MEG",
@@ -3243,7 +3243,7 @@
     "series": "MEG",
     "number": "182",
     "cardName": "Mega Kangourex ex",
-    "avgPrice": 64.7
+    "avgPrice": 64.47
   },
   "MEG183": {
     "series": "MEG",
@@ -3615,7 +3615,7 @@
     "series": "OBF",
     "number": "199",
     "cardName": "Feunard",
-    "avgPrice": 19.7
+    "avgPrice": 20.12
   },
   "OBF200": {
     "series": "OBF",
@@ -3729,7 +3729,7 @@
     "series": "OBF",
     "number": "224",
     "cardName": "Vrombotor ex",
-    "avgPrice": 4.58
+    "avgPrice": 4.95
   },
   "OBF226": {
     "series": "OBF",
@@ -4557,13 +4557,13 @@
     "series": "PFL",
     "number": "097",
     "cardName": "Lamantine",
-    "avgPrice": 3.95
+    "avgPrice": 3.87
   },
   "PFL098": {
     "series": "PFL",
     "number": "098",
     "cardName": "Tiplouf",
-    "avgPrice": 9.9
+    "avgPrice": 9.88
   },
   "PFL099": {
     "series": "PFL",
@@ -4587,19 +4587,19 @@
     "series": "PFL",
     "number": "102",
     "cardName": "Axoloto de Paldea",
-    "avgPrice": 2.22
+    "avgPrice": 2.27
   },
   "PFL103": {
     "series": "PFL",
     "number": "103",
     "cardName": "Salarsen",
-    "avgPrice": 1.74
+    "avgPrice": 1.92
   },
   "PFL104": {
     "series": "PFL",
     "number": "104",
     "cardName": "Togedemaru",
-    "avgPrice": 1.8
+    "avgPrice": 1.75
   },
   "PFL105": {
     "series": "PFL",
@@ -4623,7 +4623,7 @@
     "series": "PFL",
     "number": "108",
     "cardName": "Mega Scarhino ex",
-    "avgPrice": 4.0
+    "avgPrice": 4.87
   },
   "PFL109": {
     "series": "PFL",
@@ -4665,7 +4665,7 @@
     "series": "PFL",
     "number": "115",
     "cardName": "Mega Lockpin ex",
-    "avgPrice": 4.62
+    "avgPrice": 4.12
   },
   "PFL116": {
     "series": "PFL",
@@ -4677,7 +4677,7 @@
     "series": "PFL",
     "number": "117",
     "cardName": "Chalumeau",
-    "avgPrice": 1.6
+    "avgPrice": 0.95
   },
   "PFL118": {
     "series": "PFL",
@@ -5151,7 +5151,7 @@
     "series": "RCL",
     "number": "192",
     "cardName": "Sonya",
-    "avgPrice": 22.23
+    "avgPrice": 21.0
   },
   "RCL195": {
     "series": "RCL",
@@ -5163,7 +5163,7 @@
     "series": "RCL",
     "number": "196",
     "cardName": "Salarsen VMAX",
-    "avgPrice": 26.63
+    "avgPrice": 24.96
   },
   "SCR001": {
     "series": "SCR",
@@ -5385,7 +5385,7 @@
     "series": "SCR",
     "number": "162",
     "cardName": "Ferdeter ex",
-    "avgPrice": 1.73
+    "avgPrice": 1.75
   },
   "SCR163": {
     "series": "SCR",
@@ -5655,13 +5655,13 @@
     "series": "SIT",
     "number": "193",
     "cardName": "Serena",
-    "avgPrice": 12.19
+    "avgPrice": 12.44
   },
   "SITTG01": {
     "series": "SIT",
     "number": "TG01",
     "cardName": "Roussil",
-    "avgPrice": 4.0
+    "avgPrice": 3.83
   },
   "SITTG03": {
     "series": "SIT",
@@ -5679,37 +5679,37 @@
     "series": "SIT",
     "number": "TG05",
     "cardName": "Gardevoir",
-    "avgPrice": 6.99
+    "avgPrice": 7.58
   },
   "SITTG07": {
     "series": "SIT",
     "number": "TG07",
     "cardName": "Rocabot",
-    "avgPrice": 2.49
+    "avgPrice": 2.67
   },
   "SITTG09": {
     "series": "SIT",
     "number": "TG09",
     "cardName": "Drakkarmin",
-    "avgPrice": 3.96
+    "avgPrice": 3.93
   },
   "SITTG11": {
     "series": "SIT",
     "number": "TG11",
     "cardName": "Altaria",
-    "avgPrice": 3.87
+    "avgPrice": 4.0
   },
   "SITTG25": {
     "series": "SIT",
     "number": "TG25",
     "cardName": "Juge",
-    "avgPrice": 3.82
+    "avgPrice": 4.0
   },
   "SITTG28": {
     "series": "SIT",
     "number": "TG28",
     "cardName": "Jean-Fleuret et Jean-Targe",
-    "avgPrice": 3.62
+    "avgPrice": 3.73
   },
   "SSP036": {
     "series": "SSP",
@@ -6843,7 +6843,7 @@
     "series": "SVP",
     "number": "204",
     "cardName": "Carchacrok ex de Cynthia",
-    "avgPrice": 2.37
+    "avgPrice": 2.26
   },
   "SVP205": {
     "series": "SVP",
@@ -6855,7 +6855,7 @@
     "series": "SVP",
     "number": "208",
     "cardName": "Victini",
-    "avgPrice": 2.6
+    "avgPrice": 2.75
   },
   "SVP209": {
     "series": "SVP",
@@ -6873,7 +6873,7 @@
     "series": "SVP",
     "number": "212",
     "cardName": "Symbios",
-    "avgPrice": 0.31
+    "avgPrice": 0.35
   },
   "SVP220": {
     "series": "SVP",
@@ -6897,13 +6897,13 @@
     "series": "SWSH",
     "number": "041",
     "cardName": "Pyroli",
-    "avgPrice": 2.0
+    "avgPrice": 1.96
   },
   "SWSH042": {
     "series": "SWSH",
     "number": "042",
     "cardName": "Évoli",
-    "avgPrice": 1.88
+    "avgPrice": 1.9
   },
   "SWSH069": {
     "series": "SWSH",
@@ -6915,7 +6915,7 @@
     "series": "SWSH",
     "number": "105",
     "cardName": "Gardevoir V",
-    "avgPrice": 1.88
+    "avgPrice": 1.92
   },
   "SWSH115": {
     "series": "SWSH",
@@ -6951,7 +6951,7 @@
     "series": "SWSH",
     "number": "192",
     "cardName": "Givrali",
-    "avgPrice": 0.65
+    "avgPrice": 0.6
   },
   "SWSH212": {
     "series": "SWSH",
@@ -6963,7 +6963,7 @@
     "series": "SWSH",
     "number": "217",
     "cardName": "Morpeko V-UNION",
-    "avgPrice": 1.71
+    "avgPrice": 1.36
   },
   "SWSH219": {
     "series": "SWSH",
@@ -7059,13 +7059,13 @@
     "series": "SWSH",
     "number": "237",
     "cardName": "Typhlosion de Hisui V",
-    "avgPrice": 0.97
+    "avgPrice": 0.92
   },
   "SWSH247": {
     "series": "SWSH",
     "number": "247",
     "cardName": "Regigigas",
-    "avgPrice": 0.02
+    "avgPrice": 0.03
   },
   "SWSH262": {
     "series": "SWSH",
@@ -7077,13 +7077,13 @@
     "series": "SWSH",
     "number": "282",
     "cardName": "Artikodin de Galar",
-    "avgPrice": 2.95
+    "avgPrice": 3.79
   },
   "SWSH283": {
     "series": "SWSH",
     "number": "283",
     "cardName": "Électhor de Galar",
-    "avgPrice": 2.43
+    "avgPrice": 2.44
   },
   "SWSH285": {
     "series": "SWSH",
@@ -7179,7 +7179,7 @@
     "series": "TEF",
     "number": "191",
     "cardName": "Chef-de-Fer ex",
-    "avgPrice": 2.46
+    "avgPrice": 2.19
   },
   "TEF195": {
     "series": "TEF",
@@ -7341,7 +7341,7 @@
     "series": "TWM",
     "number": "190",
     "cardName": "Ogerpon Masque Turquoise ex",
-    "avgPrice": 2.98
+    "avgPrice": 3.0
   },
   "TWM191": {
     "series": "TWM",
@@ -7497,7 +7497,7 @@
     "series": "WHT",
     "number": "092",
     "cardName": "Haydaim",
-    "avgPrice": 30.38
+    "avgPrice": 31.5
   },
   "WHT093": {
     "series": "WHT",
@@ -10571,12 +10571,6 @@
     "cardName": "Koraidon ex",
     "avgPrice": 11.38
   },
-  "SVI002": {
-    "series": "SVI",
-    "number": "002",
-    "cardName": "Scarhino",
-    "avgPrice": 0.02
-  },
   "PAR003": {
     "series": "PAR",
     "number": "003",
@@ -13258,5 +13252,7385 @@
     "number": "187",
     "cardName": "Ho-Oh V",
     "avgPrice": 13.57
+  },
+  "SIT188": {
+    "series": "SIT",
+    "number": "188",
+    "cardName": "Bayar",
+    "avgPrice": 15.5
+  },
+  "SIT191": {
+    "series": "SIT",
+    "number": "191",
+    "cardName": "Dresseurs d'Arène",
+    "avgPrice": 3.5
+  },
+  "SIT192": {
+    "series": "SIT",
+    "number": "192",
+    "cardName": "Peter",
+    "avgPrice": 7.7
+  },
+  "SIT189": {
+    "series": "SIT",
+    "number": "189",
+    "cardName": "Gladys",
+    "avgPrice": 8.0
+  },
+  "SIT190": {
+    "series": "SIT",
+    "number": "190",
+    "cardName": "Fille en Kimono",
+    "avgPrice": 6.83
+  },
+  "SIT194": {
+    "series": "SIT",
+    "number": "194",
+    "cardName": "Marc",
+    "avgPrice": 13.6
+  },
+  "SIT195": {
+    "series": "SIT",
+    "number": "195",
+    "cardName": "Ouvrière",
+    "avgPrice": 3.87
+  },
+  "SIT196": {
+    "series": "SIT",
+    "number": "196",
+    "cardName": "Majaspic VSTAR",
+    "avgPrice": 12.5
+  },
+  "SIT197": {
+    "series": "SIT",
+    "number": "197",
+    "cardName": "Goupix de Alola VSTAR",
+    "avgPrice": 24.12
+  },
+  "SIT198": {
+    "series": "SIT",
+    "number": "198",
+    "cardName": "Regieleki VMAX",
+    "avgPrice": 13.46
+  },
+  "SIT199": {
+    "series": "SIT",
+    "number": "199",
+    "cardName": "Zarbi VSTAR",
+    "avgPrice": 15.91
+  },
+  "SIT200": {
+    "series": "SIT",
+    "number": "200",
+    "cardName": "Mysdibule VSTAR",
+    "avgPrice": 11.0
+  },
+  "SIT201": {
+    "series": "SIT",
+    "number": "201",
+    "cardName": "Regidrago VSTAR",
+    "avgPrice": 10.47
+  },
+  "SIT202": {
+    "series": "SIT",
+    "number": "202",
+    "cardName": "Lugia VSTAR",
+    "avgPrice": 58.21
+  },
+  "SIT203": {
+    "series": "SIT",
+    "number": "203",
+    "cardName": "Bayar",
+    "avgPrice": 5.47
+  },
+  "SIT204": {
+    "series": "SIT",
+    "number": "204",
+    "cardName": "Gladys",
+    "avgPrice": 8.8
+  },
+  "SIT205": {
+    "series": "SIT",
+    "number": "205",
+    "cardName": "Fille en Kimono",
+    "avgPrice": 9.5
+  },
+  "SIT206": {
+    "series": "SIT",
+    "number": "206",
+    "cardName": "Peter",
+    "avgPrice": 6.67
+  },
+  "SIT207": {
+    "series": "SIT",
+    "number": "207",
+    "cardName": "Serena",
+    "avgPrice": 11.99
+  },
+  "SIT208": {
+    "series": "SIT",
+    "number": "208",
+    "cardName": "Marc",
+    "avgPrice": 10.45
+  },
+  "SIT209": {
+    "series": "SIT",
+    "number": "209",
+    "cardName": "Ouvrière",
+    "avgPrice": 6.97
+  },
+  "SIT210": {
+    "series": "SIT",
+    "number": "210",
+    "cardName": "Majaspic VSTAR",
+    "avgPrice": 7.97
+  },
+  "SIT211": {
+    "series": "SIT",
+    "number": "211",
+    "cardName": "Lugia VSTAR",
+    "avgPrice": 23.69
+  },
+  "SIT212": {
+    "series": "SIT",
+    "number": "212",
+    "cardName": "Échange d'Énergie",
+    "avgPrice": 3.75
+  },
+  "SIT213": {
+    "series": "SIT",
+    "number": "213",
+    "cardName": "Marais Bouchebée",
+    "avgPrice": 4.5
+  },
+  "SIT214": {
+    "series": "SIT",
+    "number": "214",
+    "cardName": "Poncho de Camouflage Feuillu",
+    "avgPrice": 4.12
+  },
+  "SIT215": {
+    "series": "SIT",
+    "number": "215",
+    "cardName": "Énergie Garde-V",
+    "avgPrice": 3.92
+  },
+  "SITTG02": {
+    "series": "SIT",
+    "number": "TG02",
+    "cardName": "Milobellus",
+    "avgPrice": 7.74
+  },
+  "SITTG06": {
+    "series": "SIT",
+    "number": "TG06",
+    "cardName": "Sepiatroce",
+    "avgPrice": 1.46
+  },
+  "SITTG08": {
+    "series": "SIT",
+    "number": "TG08",
+    "cardName": "Quartermac",
+    "avgPrice": 2.0
+  },
+  "SITTG10": {
+    "series": "SIT",
+    "number": "TG10",
+    "cardName": "Queulorior",
+    "avgPrice": 2.93
+  },
+  "SITTG12": {
+    "series": "SIT",
+    "number": "TG12",
+    "cardName": "Mélokrik V",
+    "avgPrice": 8.71
+  },
+  "SITTG13": {
+    "series": "SIT",
+    "number": "TG13",
+    "cardName": "Majaspic V",
+    "avgPrice": 22.62
+  },
+  "SITTG14": {
+    "series": "SIT",
+    "number": "TG14",
+    "cardName": "Braségali V",
+    "avgPrice": 33.46
+  },
+  "SITTG15": {
+    "series": "SIT",
+    "number": "TG15",
+    "cardName": "Braségali VMAX",
+    "avgPrice": 23.24
+  },
+  "SITTG16": {
+    "series": "SIT",
+    "number": "TG16",
+    "cardName": "Zeraora V",
+    "avgPrice": 18.35
+  },
+  "SITTG17": {
+    "series": "SIT",
+    "number": "TG17",
+    "cardName": "Mysdibule V",
+    "avgPrice": 16.87
+  },
+  "SITTG18": {
+    "series": "SIT",
+    "number": "TG18",
+    "cardName": "Corvaillus V",
+    "avgPrice": 13.71
+  },
+  "SITTG19": {
+    "series": "SIT",
+    "number": "TG19",
+    "cardName": "Corvaillus VMAX",
+    "avgPrice": 12.25
+  },
+  "SITTG20": {
+    "series": "SIT",
+    "number": "TG20",
+    "cardName": "Rayquaza VMAX",
+    "avgPrice": 184.75
+  },
+  "SITTG21": {
+    "series": "SIT",
+    "number": "TG21",
+    "cardName": "Duralugon VMAX",
+    "avgPrice": 17.97
+  },
+  "SITTG22": {
+    "series": "SIT",
+    "number": "TG22",
+    "cardName": "Leuphorie V",
+    "avgPrice": 15.37
+  },
+  "SITTG23": {
+    "series": "SIT",
+    "number": "TG23",
+    "cardName": "Amis de Galar",
+    "avgPrice": 9.37
+  },
+  "SITTG24": {
+    "series": "SIT",
+    "number": "TG24",
+    "cardName": "Chaz",
+    "avgPrice": 3.75
+  },
+  "SITTG26": {
+    "series": "SIT",
+    "number": "TG26",
+    "cardName": "Professeur Pimprenelle",
+    "avgPrice": 4.83
+  },
+  "SITTG27": {
+    "series": "SIT",
+    "number": "TG27",
+    "cardName": "Roy",
+    "avgPrice": 4.46
+  },
+  "SITTG29": {
+    "series": "SIT",
+    "number": "TG29",
+    "cardName": "Rayquaza VMAX",
+    "avgPrice": 14.35
+  },
+  "SITTG30": {
+    "series": "SIT",
+    "number": "TG30",
+    "cardName": "Duralugon VMAX",
+    "avgPrice": 3.84
+  },
+  "LOR048": {
+    "series": "LOR",
+    "number": "048",
+    "cardName": "Kyurem V",
+    "avgPrice": 0.59
+  },
+  "LOR049": {
+    "series": "LOR",
+    "number": "049",
+    "cardName": "Kyurem VMAX",
+    "avgPrice": 2.47
+  },
+  "LOR056": {
+    "series": "LOR",
+    "number": "056",
+    "cardName": "Magnézone V",
+    "avgPrice": 0.22
+  },
+  "LOR058": {
+    "series": "LOR",
+    "number": "058",
+    "cardName": "Motisma V",
+    "avgPrice": 0.38
+  },
+  "LOR082": {
+    "series": "LOR",
+    "number": "082",
+    "cardName": "Amovénus V",
+    "avgPrice": 0.47
+  },
+  "LOR092": {
+    "series": "LOR",
+    "number": "092",
+    "cardName": "Ptéra V",
+    "avgPrice": 0.75
+  },
+  "LOR119": {
+    "series": "LOR",
+    "number": "119",
+    "cardName": "Drascore VSTAR",
+    "avgPrice": 0.8
+  },
+  "LOR123": {
+    "series": "LOR",
+    "number": "123",
+    "cardName": "Farfurex de Hisui Radieux",
+    "avgPrice": 0.1
+  },
+  "LOR129": {
+    "series": "LOR",
+    "number": "129",
+    "cardName": "Berserkatt de Galar V",
+    "avgPrice": 0.5
+  },
+  "LOR131": {
+    "series": "LOR",
+    "number": "131",
+    "cardName": "Giratina VSTAR",
+    "avgPrice": 1.37
+  },
+  "LOR135": {
+    "series": "LOR",
+    "number": "135",
+    "cardName": "Muplodocus de Hisui V",
+    "avgPrice": 0.42
+  },
+  "LOR173": {
+    "series": "LOR",
+    "number": "173",
+    "cardName": "Goupelin V",
+    "avgPrice": 3.42
+  },
+  "LOR174": {
+    "series": "LOR",
+    "number": "174",
+    "cardName": "Kyurem V",
+    "avgPrice": 5.61
+  },
+  "LOR175": {
+    "series": "LOR",
+    "number": "175",
+    "cardName": "Magnézone V",
+    "avgPrice": 2.93
+  },
+  "LOR176": {
+    "series": "LOR",
+    "number": "176",
+    "cardName": "Motisma V",
+    "avgPrice": 2.43
+  },
+  "LOR177": {
+    "series": "LOR",
+    "number": "177",
+    "cardName": "Motisma V",
+    "avgPrice": 32.75
+  },
+  "LOR179": {
+    "series": "LOR",
+    "number": "179",
+    "cardName": "Ptéra V",
+    "avgPrice": 4.5
+  },
+  "LOR180": {
+    "series": "LOR",
+    "number": "180",
+    "cardName": "Ptéra V",
+    "avgPrice": 242.24
+  },
+  "LOR181": {
+    "series": "LOR",
+    "number": "181",
+    "cardName": "Gallame V",
+    "avgPrice": 3.66
+  },
+  "LOR182": {
+    "series": "LOR",
+    "number": "182",
+    "cardName": "Drascore V",
+    "avgPrice": 1.75
+  },
+  "LOR183": {
+    "series": "LOR",
+    "number": "183",
+    "cardName": "Berserkatt de Galar V",
+    "avgPrice": 2.95
+  },
+  "LOR184": {
+    "series": "LOR",
+    "number": "184",
+    "cardName": "Berserkatt de Galar V",
+    "avgPrice": 26.97
+  },
+  "LOR185": {
+    "series": "LOR",
+    "number": "185",
+    "cardName": "Giratina V",
+    "avgPrice": 14.88
+  },
+  "LOR186": {
+    "series": "LOR",
+    "number": "186",
+    "cardName": "Giratina V",
+    "avgPrice": 300.0
+  },
+  "LOR187": {
+    "series": "LOR",
+    "number": "187",
+    "cardName": "Muplodocus de Hisui V",
+    "avgPrice": 3.33
+  },
+  "LOR188": {
+    "series": "LOR",
+    "number": "188",
+    "cardName": "Roucarnage V",
+    "avgPrice": 3.8
+  },
+  "LOR189": {
+    "series": "LOR",
+    "number": "189",
+    "cardName": "Marcia",
+    "avgPrice": 3.32
+  },
+  "LOR190": {
+    "series": "LOR",
+    "number": "190",
+    "cardName": "Expérience de Nikolaï",
+    "avgPrice": 2.96
+  },
+  "LOR191": {
+    "series": "LOR",
+    "number": "191",
+    "cardName": "Kiméra",
+    "avgPrice": 3.78
+  },
+  "LOR192": {
+    "series": "LOR",
+    "number": "192",
+    "cardName": "Graham",
+    "avgPrice": 2.25
+  },
+  "LOR193": {
+    "series": "LOR",
+    "number": "193",
+    "cardName": "Mademoiselle",
+    "avgPrice": 4.43
+  },
+  "LOR195": {
+    "series": "LOR",
+    "number": "195",
+    "cardName": "Cardus",
+    "avgPrice": 3.12
+  },
+  "LOR197": {
+    "series": "LOR",
+    "number": "197",
+    "cardName": "Kyurem VMAX",
+    "avgPrice": 17.0
+  },
+  "LOR198": {
+    "series": "LOR",
+    "number": "198",
+    "cardName": "Magnézone VSTAR",
+    "avgPrice": 9.75
+  },
+  "LOR200": {
+    "series": "LOR",
+    "number": "200",
+    "cardName": "Drascore VSTAR",
+    "avgPrice": 7.37
+  },
+  "LOR201": {
+    "series": "LOR",
+    "number": "201",
+    "cardName": "Giratina VSTAR",
+    "avgPrice": 21.48
+  },
+  "LOR202": {
+    "series": "LOR",
+    "number": "202",
+    "cardName": "Muplodocus de Hisui VSTAR",
+    "avgPrice": 10.0
+  },
+  "LOR203": {
+    "series": "LOR",
+    "number": "203",
+    "cardName": "Zoroark de Hisui VSTAR",
+    "avgPrice": 12.42
+  },
+  "LOR204": {
+    "series": "LOR",
+    "number": "204",
+    "cardName": "Marcia",
+    "avgPrice": 5.12
+  },
+  "LOR205": {
+    "series": "LOR",
+    "number": "205",
+    "cardName": "Expérience de Nikolaï",
+    "avgPrice": 6.12
+  },
+  "LOR206": {
+    "series": "LOR",
+    "number": "206",
+    "cardName": "Kiméra",
+    "avgPrice": 5.46
+  },
+  "LOR207": {
+    "series": "LOR",
+    "number": "207",
+    "cardName": "Graham",
+    "avgPrice": 6.61
+  },
+  "LOR208": {
+    "series": "LOR",
+    "number": "208",
+    "cardName": "Mademoiselle",
+    "avgPrice": 7.38
+  },
+  "LOR209": {
+    "series": "LOR",
+    "number": "209",
+    "cardName": "Les Détroussœurs",
+    "avgPrice": 5.75
+  },
+  "LOR210": {
+    "series": "LOR",
+    "number": "210",
+    "cardName": "Cardus",
+    "avgPrice": 4.2
+  },
+  "LOR211": {
+    "series": "LOR",
+    "number": "211",
+    "cardName": "Percupio",
+    "avgPrice": 8.01
+  },
+  "LOR213": {
+    "series": "LOR",
+    "number": "213",
+    "cardName": "Zoroark de Hisui VSTAR",
+    "avgPrice": 8.1
+  },
+  "LOR214": {
+    "series": "LOR",
+    "number": "214",
+    "cardName": "Boîte à Désastre",
+    "avgPrice": 3.65
+  },
+  "LOR215": {
+    "series": "LOR",
+    "number": "215",
+    "cardName": "Stade en Ruines",
+    "avgPrice": 4.1
+  },
+  "LOR216": {
+    "series": "LOR",
+    "number": "216",
+    "cardName": "Fortifiant Obscur",
+    "avgPrice": 3.0
+  },
+  "LOR217": {
+    "series": "LOR",
+    "number": "217",
+    "cardName": "Aspirateur Perdu",
+    "avgPrice": 2.99
+  },
+  "LORTG01": {
+    "series": "LOR",
+    "number": "TG01",
+    "cardName": "Parasect",
+    "avgPrice": 1.9
+  },
+  "LORTG11": {
+    "series": "LOR",
+    "number": "TG11",
+    "cardName": "Morphéo",
+    "avgPrice": 1.62
+  },
+  "LORTG12": {
+    "series": "LOR",
+    "number": "TG12",
+    "cardName": "Astronelle V",
+    "avgPrice": 8.74
+  },
+  "LORTG15": {
+    "series": "LOR",
+    "number": "TG15",
+    "cardName": "Scolocendre VMAX",
+    "avgPrice": 8.59
+  },
+  "LORTG17": {
+    "series": "LOR",
+    "number": "TG17",
+    "cardName": "Pikachu VMAX",
+    "avgPrice": 64.19
+  },
+  "LORTG19": {
+    "series": "LOR",
+    "number": "TG19",
+    "cardName": "Gallame V",
+    "avgPrice": 10.23
+  },
+  "LORTG20": {
+    "series": "LOR",
+    "number": "TG20",
+    "cardName": "Nostenfer V",
+    "avgPrice": 9.37
+  },
+  "LORTG23": {
+    "series": "LOR",
+    "number": "TG23",
+    "cardName": "Découverte de l'Aventurière",
+    "avgPrice": 4.22
+  },
+  "LORTG25": {
+    "series": "LOR",
+    "number": "TG25",
+    "cardName": "Cuisinier",
+    "avgPrice": 2.92
+  },
+  "LORTG28": {
+    "series": "LOR",
+    "number": "TG28",
+    "cardName": "Sally",
+    "avgPrice": 1.95
+  },
+  "LORTG30": {
+    "series": "LOR",
+    "number": "TG30",
+    "cardName": "Mew VMAX",
+    "avgPrice": 14.33
+  },
+  "ASR001": {
+    "series": "ASR",
+    "number": "001",
+    "cardName": "Dardargnan V",
+    "avgPrice": 0.97
+  },
+  "ASR017": {
+    "series": "ASR",
+    "number": "017",
+    "cardName": "Fragilady de Hisui V",
+    "avgPrice": 0.92
+  },
+  "ASR018": {
+    "series": "ASR",
+    "number": "018",
+    "cardName": "Fragilady de Hisui VSTAR",
+    "avgPrice": 1.99
+  },
+  "ASR025": {
+    "series": "ASR",
+    "number": "025",
+    "cardName": "Heatran V",
+    "avgPrice": 0.98
+  },
+  "ASR026": {
+    "series": "ASR",
+    "number": "026",
+    "cardName": "Heatran VMAX",
+    "avgPrice": 2.83
+  },
+  "ASR027": {
+    "series": "ASR",
+    "number": "027",
+    "cardName": "Heatran Radieux",
+    "avgPrice": 0.2
+  },
+  "ASR039": {
+    "series": "ASR",
+    "number": "039",
+    "cardName": "Palkia Originel V",
+    "avgPrice": 0.84
+  },
+  "ASR040": {
+    "series": "ASR",
+    "number": "040",
+    "cardName": "Palkia Originel VSTAR",
+    "avgPrice": 1.98
+  },
+  "ASR046": {
+    "series": "ASR",
+    "number": "046",
+    "cardName": "Amphinobi Radieux",
+    "avgPrice": 0.5
+  },
+  "ASR049": {
+    "series": "ASR",
+    "number": "049",
+    "cardName": "M. Glaquette de Galar V",
+    "avgPrice": 0.91
+  },
+  "ASR050": {
+    "series": "ASR",
+    "number": "050",
+    "cardName": "Luxray V",
+    "avgPrice": 2.8
+  },
+  "ASR054": {
+    "series": "ASR",
+    "number": "054",
+    "cardName": "Typhlosion de Hisui VSTAR",
+    "avgPrice": 2.46
+  },
+  "ASR078": {
+    "series": "ASR",
+    "number": "078",
+    "cardName": "Lucario V",
+    "avgPrice": 1.5
+  },
+  "ASR081": {
+    "series": "ASR",
+    "number": "081",
+    "cardName": "Brutalibré Radieux",
+    "avgPrice": 0.18
+  },
+  "ASR087": {
+    "series": "ASR",
+    "number": "087",
+    "cardName": "Hachécateur V",
+    "avgPrice": 0.61
+  },
+  "ASR094": {
+    "series": "ASR",
+    "number": "094",
+    "cardName": "Farfurex de Hisui V",
+    "avgPrice": 0.94
+  },
+  "ASR102": {
+    "series": "ASR",
+    "number": "102",
+    "cardName": "Clamiral de Hisui VSTAR",
+    "avgPrice": 2.19
+  },
+  "ASR113": {
+    "series": "ASR",
+    "number": "113",
+    "cardName": "Dialga Originel V",
+    "avgPrice": 1.5
+  },
+  "ASR117": {
+    "series": "ASR",
+    "number": "117",
+    "cardName": "Carchacrok V",
+    "avgPrice": 1.0
+  },
+  "ASR133": {
+    "series": "ASR",
+    "number": "133",
+    "cardName": "Gouroutan V",
+    "avgPrice": 0.95
+  },
+  "ASR134": {
+    "series": "ASR",
+    "number": "134",
+    "cardName": "Cerbyllin V",
+    "avgPrice": 0.5
+  },
+  "ASR160": {
+    "series": "ASR",
+    "number": "160",
+    "cardName": "Dardargnan V",
+    "avgPrice": 4.93
+  },
+  "ASR161": {
+    "series": "ASR",
+    "number": "161",
+    "cardName": "Dardargnan V",
+    "avgPrice": 47.0
+  },
+  "ASR162": {
+    "series": "ASR",
+    "number": "162",
+    "cardName": "Fragilady de Hisui V",
+    "avgPrice": 4.89
+  },
+  "ASR163": {
+    "series": "ASR",
+    "number": "163",
+    "cardName": "Fragilady de Hisui V",
+    "avgPrice": 23.5
+  },
+  "ASR164": {
+    "series": "ASR",
+    "number": "164",
+    "cardName": "Viridium V",
+    "avgPrice": 4.2
+  },
+  "ASR166": {
+    "series": "ASR",
+    "number": "166",
+    "cardName": "Staross V",
+    "avgPrice": 5.97
+  },
+  "ASR167": {
+    "series": "ASR",
+    "number": "167",
+    "cardName": "Palkia Originel V",
+    "avgPrice": 84.24
+  },
+  "ASR168": {
+    "series": "ASR",
+    "number": "168",
+    "cardName": "Luxray V",
+    "avgPrice": 7.26
+  },
+  "ASR169": {
+    "series": "ASR",
+    "number": "169",
+    "cardName": "Typhlosion de Hisui V",
+    "avgPrice": 4.93
+  },
+  "ASR170": {
+    "series": "ASR",
+    "number": "170",
+    "cardName": "Jirachi V",
+    "avgPrice": 9.89
+  },
+  "ASR171": {
+    "series": "ASR",
+    "number": "171",
+    "cardName": "Mackogneur V",
+    "avgPrice": 17.91
+  },
+  "ASR172": {
+    "series": "ASR",
+    "number": "172",
+    "cardName": "Mackogneur V",
+    "avgPrice": 126.25
+  },
+  "ASR173": {
+    "series": "ASR",
+    "number": "173",
+    "cardName": "Archéduc de Hisui V",
+    "avgPrice": 3.17
+  },
+  "ASR174": {
+    "series": "ASR",
+    "number": "174",
+    "cardName": "Farfurex de Hisui V",
+    "avgPrice": 8.25
+  },
+  "ASR175": {
+    "series": "ASR",
+    "number": "175",
+    "cardName": "Farfurex de Hisui V",
+    "avgPrice": 40.88
+  },
+  "ASR176": {
+    "series": "ASR",
+    "number": "176",
+    "cardName": "Clamiral de Hisui V",
+    "avgPrice": 5.22
+  },
+  "ASR177": {
+    "series": "ASR",
+    "number": "177",
+    "cardName": "Dialga Originel V",
+    "avgPrice": 58.75
+  },
+  "ASR178": {
+    "series": "ASR",
+    "number": "178",
+    "cardName": "Carchacrok V",
+    "avgPrice": 7.74
+  },
+  "ASR179": {
+    "series": "ASR",
+    "number": "179",
+    "cardName": "Gouroutan V",
+    "avgPrice": 2.98
+  },
+  "ASR180": {
+    "series": "ASR",
+    "number": "180",
+    "cardName": "Cerbyllin V",
+    "avgPrice": 3.58
+  },
+  "ASR181": {
+    "series": "ASR",
+    "number": "181",
+    "cardName": "Adamantin",
+    "avgPrice": 5.47
+  },
+  "ASR182": {
+    "series": "ASR",
+    "number": "182",
+    "cardName": "Sica",
+    "avgPrice": 3.09
+  },
+  "ASR183": {
+    "series": "ASR",
+    "number": "183",
+    "cardName": "Selena",
+    "avgPrice": 3.31
+  },
+  "ASR184": {
+    "series": "ASR",
+    "number": "184",
+    "cardName": "Vitalité de Flo",
+    "avgPrice": 9.88
+  },
+  "ASR185": {
+    "series": "ASR",
+    "number": "185",
+    "cardName": "Lino",
+    "avgPrice": 4.07
+  },
+  "ASR186": {
+    "series": "ASR",
+    "number": "186",
+    "cardName": "Nacchara",
+    "avgPrice": 6.97
+  },
+  "ASR187": {
+    "series": "ASR",
+    "number": "187",
+    "cardName": "Cormier",
+    "avgPrice": 3.86
+  },
+  "ASR188": {
+    "series": "ASR",
+    "number": "188",
+    "cardName": "Roxanne",
+    "avgPrice": 4.92
+  },
+  "ASR189": {
+    "series": "ASR",
+    "number": "189",
+    "cardName": "Bélila",
+    "avgPrice": 3.5
+  },
+  "ASR190": {
+    "series": "ASR",
+    "number": "190",
+    "cardName": "Fragilady de Hisui VSTAR",
+    "avgPrice": 7.0
+  },
+  "ASR191": {
+    "series": "ASR",
+    "number": "191",
+    "cardName": "Heatran VMAX",
+    "avgPrice": 12.59
+  },
+  "ASR192": {
+    "series": "ASR",
+    "number": "192",
+    "cardName": "Palkia Originel VSTAR",
+    "avgPrice": 16.73
+  },
+  "ASR193": {
+    "series": "ASR",
+    "number": "193",
+    "cardName": "Typhlosion de Hisui VSTAR",
+    "avgPrice": 17.22
+  },
+  "ASR196": {
+    "series": "ASR",
+    "number": "196",
+    "cardName": "Hachécateur VSTAR",
+    "avgPrice": 11.99
+  },
+  "ASR197": {
+    "series": "ASR",
+    "number": "197",
+    "cardName": "Clamiral de Hisui VSTAR",
+    "avgPrice": 9.99
+  },
+  "ASR198": {
+    "series": "ASR",
+    "number": "198",
+    "cardName": "Dialga Originel VSTAR",
+    "avgPrice": 19.36
+  },
+  "ASR199": {
+    "series": "ASR",
+    "number": "199",
+    "cardName": "Adamantin",
+    "avgPrice": 7.75
+  },
+  "ASR200": {
+    "series": "ASR",
+    "number": "200",
+    "cardName": "Sica",
+    "avgPrice": 9.98
+  },
+  "ASR201": {
+    "series": "ASR",
+    "number": "201",
+    "cardName": "Selena",
+    "avgPrice": 6.81
+  },
+  "ASR203": {
+    "series": "ASR",
+    "number": "203",
+    "cardName": "Lino",
+    "avgPrice": 7.1
+  },
+  "ASR204": {
+    "series": "ASR",
+    "number": "204",
+    "cardName": "Nacchara",
+    "avgPrice": 12.73
+  },
+  "ASR205": {
+    "series": "ASR",
+    "number": "205",
+    "cardName": "Cormier",
+    "avgPrice": 5.62
+  },
+  "ASR206": {
+    "series": "ASR",
+    "number": "206",
+    "cardName": "Roxanne",
+    "avgPrice": 7.23
+  },
+  "ASR207": {
+    "series": "ASR",
+    "number": "207",
+    "cardName": "Bélila",
+    "avgPrice": 4.28
+  },
+  "ASR208": {
+    "series": "ASR",
+    "number": "208",
+    "cardName": "Palkia Originel VSTAR",
+    "avgPrice": 18.57
+  },
+  "ASR209": {
+    "series": "ASR",
+    "number": "209",
+    "cardName": "Clamiral de Hisui VSTAR",
+    "avgPrice": 13.75
+  },
+  "ASR210": {
+    "series": "ASR",
+    "number": "210",
+    "cardName": "Dialga Originel VSTAR",
+    "avgPrice": 20.48
+  },
+  "ASR211": {
+    "series": "ASR",
+    "number": "211",
+    "cardName": "Ceinture Choix",
+    "avgPrice": 5.0
+  },
+  "ASR212": {
+    "series": "ASR",
+    "number": "212",
+    "cardName": "Rusti-Cité",
+    "avgPrice": 7.0
+  },
+  "ASR213": {
+    "series": "ASR",
+    "number": "213",
+    "cardName": "Sentier Blanche-Cime",
+    "avgPrice": 7.72
+  },
+  "ASR214": {
+    "series": "ASR",
+    "number": "214",
+    "cardName": "Temple de Sinnoh",
+    "avgPrice": 8.5
+  },
+  "ASR215": {
+    "series": "ASR",
+    "number": "215",
+    "cardName": "Chaussures de Randonnée",
+    "avgPrice": 5.33
+  },
+  "ASR216": {
+    "series": "ASR",
+    "number": "216",
+    "cardName": "Énergie Double Turbo",
+    "avgPrice": 5.98
+  },
+  "ASRTG03": {
+    "series": "ASR",
+    "number": "TG03",
+    "cardName": "Hyporoi",
+    "avgPrice": 4.97
+  },
+  "ASRTG05": {
+    "series": "ASR",
+    "number": "TG05",
+    "cardName": "Gardevoir",
+    "avgPrice": 5.99
+  },
+  "ASRTG06": {
+    "series": "ASR",
+    "number": "TG06",
+    "cardName": "Cerbyllin",
+    "avgPrice": 1.65
+  },
+  "ASRTG07": {
+    "series": "ASR",
+    "number": "TG07",
+    "cardName": "Hexadron",
+    "avgPrice": 2.72
+  },
+  "ASRTG08": {
+    "series": "ASR",
+    "number": "TG08",
+    "cardName": "Hachécateur",
+    "avgPrice": 3.12
+  },
+  "ASRTG09": {
+    "series": "ASR",
+    "number": "TG09",
+    "cardName": "Grahyèna",
+    "avgPrice": 2.98
+  },
+  "ASRTG10": {
+    "series": "ASR",
+    "number": "TG10",
+    "cardName": "Ixon de Galar",
+    "avgPrice": 1.8
+  },
+  "ASRTG13": {
+    "series": "ASR",
+    "number": "TG13",
+    "cardName": "Staross V",
+    "avgPrice": 68.5
+  },
+  "ASRTG14": {
+    "series": "ASR",
+    "number": "TG14",
+    "cardName": "Sylveroy Cavalier du Froid V",
+    "avgPrice": 14.25
+  },
+  "ASRTG15": {
+    "series": "ASR",
+    "number": "TG15",
+    "cardName": "Sylveroy Cavalier du Froid VMAX",
+    "avgPrice": 12.88
+  },
+  "ASRTG17": {
+    "series": "ASR",
+    "number": "TG17",
+    "cardName": "Sylveroy Cavalier d'Effroi V",
+    "avgPrice": 14.75
+  },
+  "ASRTG18": {
+    "series": "ASR",
+    "number": "TG18",
+    "cardName": "Sylveroy Cavalier d'Effroi VMAX",
+    "avgPrice": 12.96
+  },
+  "ASRTG19": {
+    "series": "ASR",
+    "number": "TG19",
+    "cardName": "Électhor de Galar V",
+    "avgPrice": 10.97
+  },
+  "ASRTG20": {
+    "series": "ASR",
+    "number": "TG20",
+    "cardName": "Sulfura de Galar V",
+    "avgPrice": 17.46
+  },
+  "ASRTG21": {
+    "series": "ASR",
+    "number": "TG21",
+    "cardName": "Zacian V",
+    "avgPrice": 24.5
+  },
+  "ASRTG22": {
+    "series": "ASR",
+    "number": "TG22",
+    "cardName": "Zamazenta V",
+    "avgPrice": 14.55
+  },
+  "ASRTG23": {
+    "series": "ASR",
+    "number": "TG23",
+    "cardName": "Carchacrok V",
+    "avgPrice": 59.75
+  },
+  "ASRTG24": {
+    "series": "ASR",
+    "number": "TG24",
+    "cardName": "Alistair",
+    "avgPrice": 4.93
+  },
+  "ASRTG25": {
+    "series": "ASR",
+    "number": "TG25",
+    "cardName": "Faïza",
+    "avgPrice": 4.75
+  },
+  "ASRTG26": {
+    "series": "ASR",
+    "number": "TG26",
+    "cardName": "Lona",
+    "avgPrice": 4.12
+  },
+  "ASRTG27": {
+    "series": "ASR",
+    "number": "TG27",
+    "cardName": "Percy",
+    "avgPrice": 2.97
+  },
+  "ASRTG28": {
+    "series": "ASR",
+    "number": "TG28",
+    "cardName": "Peterson",
+    "avgPrice": 3.96
+  },
+  "ASRTG30": {
+    "series": "ASR",
+    "number": "TG30",
+    "cardName": "Sylveroy Cavalier d'Effroi VMAX",
+    "avgPrice": 4.0
+  },
+  "BRS013": {
+    "series": "BRS",
+    "number": "013",
+    "cardName": "Shaymin V",
+    "avgPrice": 0.97
+  },
+  "BRS014": {
+    "series": "BRS",
+    "number": "014",
+    "cardName": "Shaymin VSTAR",
+    "avgPrice": 2.0
+  },
+  "BRS016": {
+    "series": "BRS",
+    "number": "016",
+    "cardName": "Zarude V",
+    "avgPrice": 0.6
+  },
+  "BRS022": {
+    "series": "BRS",
+    "number": "022",
+    "cardName": "Entei V",
+    "avgPrice": 1.61
+  },
+  "BRS027": {
+    "series": "BRS",
+    "number": "027",
+    "cardName": "Flamoutan V",
+    "avgPrice": 0.96
+  },
+  "BRS028": {
+    "series": "BRS",
+    "number": "028",
+    "cardName": "Krabboss V",
+    "avgPrice": 0.9
+  },
+  "BRS057": {
+    "series": "BRS",
+    "number": "057",
+    "cardName": "Granbull V",
+    "avgPrice": 0.5
+  },
+  "BRS065": {
+    "series": "BRS",
+    "number": "065",
+    "cardName": "Farfaduvet VSTAR",
+    "avgPrice": 0.98
+  },
+  "BRS068": {
+    "series": "BRS",
+    "number": "068",
+    "cardName": "Mimiqui V",
+    "avgPrice": 0.97
+  },
+  "BRS095": {
+    "series": "BRS",
+    "number": "095",
+    "cardName": "Morpeko V",
+    "avgPrice": 0.86
+  },
+  "BRS096": {
+    "series": "BRS",
+    "number": "096",
+    "cardName": "Galeking V",
+    "avgPrice": 1.18
+  },
+  "BRS123": {
+    "series": "BRS",
+    "number": "123",
+    "cardName": "Arceus VSTAR",
+    "avgPrice": 3.44
+  },
+  "BRS128": {
+    "series": "BRS",
+    "number": "128",
+    "cardName": "Draïeul V",
+    "avgPrice": 0.6
+  },
+  "BRS152": {
+    "series": "BRS",
+    "number": "152",
+    "cardName": "Shaymin V",
+    "avgPrice": 2.96
+  },
+  "BRS153": {
+    "series": "BRS",
+    "number": "153",
+    "cardName": "Dracaufeu V",
+    "avgPrice": 36.74
+  },
+  "BRS154": {
+    "series": "BRS",
+    "number": "154",
+    "cardName": "Dracaufeu V",
+    "avgPrice": 239.67
+  },
+  "BRS155": {
+    "series": "BRS",
+    "number": "155",
+    "cardName": "Luminéon V",
+    "avgPrice": 3.98
+  },
+  "BRS157": {
+    "series": "BRS",
+    "number": "157",
+    "cardName": "Pikachu V",
+    "avgPrice": 19.99
+  },
+  "BRS158": {
+    "series": "BRS",
+    "number": "158",
+    "cardName": "Raichu V",
+    "avgPrice": 5.47
+  },
+  "BRS160": {
+    "series": "BRS",
+    "number": "160",
+    "cardName": "Farfaduvet V",
+    "avgPrice": 2.45
+  },
+  "BRS161": {
+    "series": "BRS",
+    "number": "161",
+    "cardName": "Corboss V",
+    "avgPrice": 2.62
+  },
+  "BRS163": {
+    "series": "BRS",
+    "number": "163",
+    "cardName": "Zamazenta V",
+    "avgPrice": 3.85
+  },
+  "BRS166": {
+    "series": "BRS",
+    "number": "166",
+    "cardName": "Arceus V",
+    "avgPrice": 60.92
+  },
+  "BRS167": {
+    "series": "BRS",
+    "number": "167",
+    "cardName": "René",
+    "avgPrice": 2.27
+  },
+  "BRS168": {
+    "series": "BRS",
+    "number": "168",
+    "cardName": "Attention de Tcheren",
+    "avgPrice": 2.2
+  },
+  "BRS169": {
+    "series": "BRS",
+    "number": "169",
+    "cardName": "Ambition de Cynthia",
+    "avgPrice": 6.49
+  },
+  "BRS170": {
+    "series": "BRS",
+    "number": "170",
+    "cardName": "Saltimbanque",
+    "avgPrice": 1.94
+  },
+  "BRS171": {
+    "series": "BRS",
+    "number": "171",
+    "cardName": "La Fierté de Rosemary",
+    "avgPrice": 6.33
+  },
+  "BRS172": {
+    "series": "BRS",
+    "number": "172",
+    "cardName": "Sauvegarde de Rose",
+    "avgPrice": 3.27
+  },
+  "BRS173": {
+    "series": "BRS",
+    "number": "173",
+    "cardName": "Shaymin VSTAR",
+    "avgPrice": 6.69
+  },
+  "BRS174": {
+    "series": "BRS",
+    "number": "174",
+    "cardName": "Dracaufeu VSTAR",
+    "avgPrice": 47.47
+  },
+  "BRS175": {
+    "series": "BRS",
+    "number": "175",
+    "cardName": "Farfaduvet VSTAR",
+    "avgPrice": 5.49
+  },
+  "BRS176": {
+    "series": "BRS",
+    "number": "176",
+    "cardName": "Arceus VSTAR",
+    "avgPrice": 13.37
+  },
+  "BRS177": {
+    "series": "BRS",
+    "number": "177",
+    "cardName": "Attention de Tcheren",
+    "avgPrice": 3.79
+  },
+  "BRS178": {
+    "series": "BRS",
+    "number": "178",
+    "cardName": "Ambition de Cynthia",
+    "avgPrice": 4.81
+  },
+  "BRS179": {
+    "series": "BRS",
+    "number": "179",
+    "cardName": "Saltimbanque",
+    "avgPrice": 4.0
+  },
+  "BRS180": {
+    "series": "BRS",
+    "number": "180",
+    "cardName": "Sauvegarde de Rose",
+    "avgPrice": 3.97
+  },
+  "BRS183": {
+    "series": "BRS",
+    "number": "183",
+    "cardName": "Sulfura de Galar V",
+    "avgPrice": 22.24
+  },
+  "BRS184": {
+    "series": "BRS",
+    "number": "184",
+    "cardName": "Arceus VSTAR",
+    "avgPrice": 20.86
+  },
+  "BRS185": {
+    "series": "BRS",
+    "number": "185",
+    "cardName": "Bassin de Magma",
+    "avgPrice": 6.74
+  },
+  "BRS186": {
+    "series": "BRS",
+    "number": "186",
+    "cardName": "Hyper Ball",
+    "avgPrice": 13.37
+  },
+  "BRSTG07": {
+    "series": "BRS",
+    "number": "TG07",
+    "cardName": "Dedenne",
+    "avgPrice": 2.76
+  },
+  "BRSTG13": {
+    "series": "BRS",
+    "number": "TG13",
+    "cardName": "Fulgudog V",
+    "avgPrice": 9.46
+  },
+  "BRSTG14": {
+    "series": "BRS",
+    "number": "TG14",
+    "cardName": "Nymphali V",
+    "avgPrice": 45.99
+  },
+  "BRSTG15": {
+    "series": "BRS",
+    "number": "TG15",
+    "cardName": "Nymphali VMAX",
+    "avgPrice": 41.0
+  },
+  "BRSTG18": {
+    "series": "BRS",
+    "number": "TG18",
+    "cardName": "Shifours Poing Final V",
+    "avgPrice": 4.85
+  },
+  "BRSTG20": {
+    "series": "BRS",
+    "number": "TG20",
+    "cardName": "Shifours Mille Poings V",
+    "avgPrice": 7.05
+  },
+  "BRSTG21": {
+    "series": "BRS",
+    "number": "TG21",
+    "cardName": "Shifours Mille Poings VMAX",
+    "avgPrice": 13.5
+  },
+  "BRSTG23": {
+    "series": "BRS",
+    "number": "TG23",
+    "cardName": "Noctali VMAX",
+    "avgPrice": 59.5
+  },
+  "BRSTG24": {
+    "series": "BRS",
+    "number": "TG24",
+    "cardName": "Prémonition de Margie",
+    "avgPrice": 5.37
+  },
+  "BRSTG26": {
+    "series": "BRS",
+    "number": "TG26",
+    "cardName": "Gloria",
+    "avgPrice": 5.04
+  },
+  "BRSTG28": {
+    "series": "BRS",
+    "number": "TG28",
+    "cardName": "Mustar Style Poing Final",
+    "avgPrice": 2.9
+  },
+  "BRSTG30": {
+    "series": "BRS",
+    "number": "TG30",
+    "cardName": "Shifours Mille Poings VMAX",
+    "avgPrice": 4.97
+  },
+  "FST006": {
+    "series": "FST",
+    "number": "006",
+    "cardName": "Chapignon V",
+    "avgPrice": 1.05
+  },
+  "FST021": {
+    "series": "FST",
+    "number": "021",
+    "cardName": "Sucreine V",
+    "avgPrice": 0.97
+  },
+  "FST022": {
+    "series": "FST",
+    "number": "022",
+    "cardName": "Gorythmic V",
+    "avgPrice": 1.0
+  },
+  "FST039": {
+    "series": "FST",
+    "number": "039",
+    "cardName": "Lugulabre V",
+    "avgPrice": 1.0
+  },
+  "FST040": {
+    "series": "FST",
+    "number": "040",
+    "cardName": "Lugulabre VMAX",
+    "avgPrice": 2.7
+  },
+  "FST043": {
+    "series": "FST",
+    "number": "043",
+    "cardName": "Pyrobut V",
+    "avgPrice": 0.88
+  },
+  "FST045": {
+    "series": "FST",
+    "number": "045",
+    "cardName": "Pyrobut VMAX",
+    "avgPrice": 3.91
+  },
+  "FST073": {
+    "series": "FST",
+    "number": "073",
+    "cardName": "Amphinobi V",
+    "avgPrice": 1.95
+  },
+  "FST076": {
+    "series": "FST",
+    "number": "076",
+    "cardName": "Crabominable V",
+    "avgPrice": 0.99
+  },
+  "FST078": {
+    "series": "FST",
+    "number": "078",
+    "cardName": "Lézargus V",
+    "avgPrice": 0.99
+  },
+  "FST079": {
+    "series": "FST",
+    "number": "079",
+    "cardName": "Lézargus VMAX",
+    "avgPrice": 2.22
+  },
+  "FST086": {
+    "series": "FST",
+    "number": "086",
+    "cardName": "Pikachu V",
+    "avgPrice": 3.15
+  },
+  "FST103": {
+    "series": "FST",
+    "number": "103",
+    "cardName": "Fulgudog V",
+    "avgPrice": 0.97
+  },
+  "FST104": {
+    "series": "FST",
+    "number": "104",
+    "cardName": "Fulgudog VMAX",
+    "avgPrice": 1.77
+  },
+  "FST146": {
+    "series": "FST",
+    "number": "146",
+    "cardName": "Lucario V",
+    "avgPrice": 2.0
+  },
+  "FST156": {
+    "series": "FST",
+    "number": "156",
+    "cardName": "Ectoplasma V",
+    "avgPrice": 5.0
+  },
+  "FST157": {
+    "series": "FST",
+    "number": "157",
+    "cardName": "Ectoplasma VMAX",
+    "avgPrice": 21.49
+  },
+  "FST201": {
+    "series": "FST",
+    "number": "201",
+    "cardName": "Dodrio V",
+    "avgPrice": 1.69
+  },
+  "FST217": {
+    "series": "FST",
+    "number": "217",
+    "cardName": "Rongrigou V",
+    "avgPrice": 0.85
+  },
+  "FST218": {
+    "series": "FST",
+    "number": "218",
+    "cardName": "Rongrigou VMAX",
+    "avgPrice": 1.5
+  },
+  "FST245": {
+    "series": "FST",
+    "number": "245",
+    "cardName": "Celebi V",
+    "avgPrice": 80.92
+  },
+  "FST246": {
+    "series": "FST",
+    "number": "246",
+    "cardName": "Sucreine V",
+    "avgPrice": 3.35
+  },
+  "FST248": {
+    "series": "FST",
+    "number": "248",
+    "cardName": "Crabominable V",
+    "avgPrice": 2.07
+  },
+  "FST249": {
+    "series": "FST",
+    "number": "249",
+    "cardName": "Fulgudog V",
+    "avgPrice": 3.92
+  },
+  "SSH211": {
+    "series": "SSH",
+    "number": "211",
+    "cardName": "Zacian V",
+    "avgPrice": 61.7
+  },
+  "MEP009": {
+    "series": "MEP",
+    "number": "009",
+    "cardName": "Alakazam",
+    "avgPrice": 7.11
+  },
+  "MEP010": {
+    "series": "MEP",
+    "number": "010",
+    "cardName": "Riolu",
+    "avgPrice": 5.25
+  },
+  "SVP199": {
+    "series": "SVP",
+    "number": "199",
+    "cardName": "Zarude",
+    "avgPrice": 0.0
+  },
+  "SVP210": {
+    "series": "SVP",
+    "number": "210",
+    "cardName": "Boréas",
+    "avgPrice": 1.0
+  },
+  "SWSH082": {
+    "series": "SWSH",
+    "number": "082",
+    "cardName": "Sapereau",
+    "avgPrice": 0.23
+  },
+  "CELBLW113": {
+    "series": "CEL",
+    "number": "BLW113",
+    "cardName": "Reshiram",
+    "avgPrice": 29.0
+  },
+  "BRS122": {
+    "series": "BRS",
+    "number": "122",
+    "cardName": "Arceus V",
+    "avgPrice": 1.33
+  },
+  "FST250": {
+    "series": "FST",
+    "number": "250",
+    "cardName": "Mew V",
+    "avgPrice": 24.97
+  },
+  "FST251": {
+    "series": "FST",
+    "number": "251",
+    "cardName": "Mew V",
+    "avgPrice": 91.87
+  },
+  "FST252": {
+    "series": "FST",
+    "number": "252",
+    "cardName": "Dunaconda V",
+    "avgPrice": 9.69
+  },
+  "FST253": {
+    "series": "FST",
+    "number": "253",
+    "cardName": "Hoopa V",
+    "avgPrice": 3.97
+  },
+  "FST256": {
+    "series": "FST",
+    "number": "256",
+    "cardName": "Rongrigou V",
+    "avgPrice": 3.12
+  },
+  "FST257": {
+    "series": "FST",
+    "number": "257",
+    "cardName": "Rongrigou V",
+    "avgPrice": 19.35
+  },
+  "FST260": {
+    "series": "FST",
+    "number": "260",
+    "cardName": "Éclat d'Inezia",
+    "avgPrice": 4.67
+  },
+  "FST261": {
+    "series": "FST",
+    "number": "261",
+    "cardName": "Écolier",
+    "avgPrice": 3.65
+  },
+  "FST262": {
+    "series": "FST",
+    "number": "262",
+    "cardName": "Écolière",
+    "avgPrice": 5.0
+  },
+  "FST265": {
+    "series": "FST",
+    "number": "265",
+    "cardName": "Lugulabre VMAX",
+    "avgPrice": 6.96
+  },
+  "FST266": {
+    "series": "FST",
+    "number": "266",
+    "cardName": "Lézargus VMAX",
+    "avgPrice": 42.22
+  },
+  "FST267": {
+    "series": "FST",
+    "number": "267",
+    "cardName": "Fulgudog VMAX",
+    "avgPrice": 11.92
+  },
+  "FST268": {
+    "series": "FST",
+    "number": "268",
+    "cardName": "Mew VMAX",
+    "avgPrice": 65.0
+  },
+  "FST269": {
+    "series": "FST",
+    "number": "269",
+    "cardName": "Mew VMAX",
+    "avgPrice": 188.75
+  },
+  "FST270": {
+    "series": "FST",
+    "number": "270",
+    "cardName": "Mentali VMAX",
+    "avgPrice": 272.5
+  },
+  "FST271": {
+    "series": "FST",
+    "number": "271",
+    "cardName": "Ectoplasma VMAX",
+    "avgPrice": 700.0
+  },
+  "FST272": {
+    "series": "FST",
+    "number": "272",
+    "cardName": "Rongrigou VMAX",
+    "avgPrice": 9.75
+  },
+  "FST273": {
+    "series": "FST",
+    "number": "273",
+    "cardName": "Armando, Rachid et Noa",
+    "avgPrice": 13.12
+  },
+  "FST274": {
+    "series": "FST",
+    "number": "274",
+    "cardName": "Danseuse",
+    "avgPrice": 7.0
+  },
+  "FST275": {
+    "series": "FST",
+    "number": "275",
+    "cardName": "Éclat d'Inezia",
+    "avgPrice": 9.3
+  },
+  "FST277": {
+    "series": "FST",
+    "number": "277",
+    "cardName": "Écolière",
+    "avgPrice": 7.17
+  },
+  "FST278": {
+    "series": "FST",
+    "number": "278",
+    "cardName": "Sannah",
+    "avgPrice": 7.37
+  },
+  "FST279": {
+    "series": "FST",
+    "number": "279",
+    "cardName": "Damien",
+    "avgPrice": 9.72
+  },
+  "FST280": {
+    "series": "FST",
+    "number": "280",
+    "cardName": "Lainergie",
+    "avgPrice": 8.07
+  },
+  "FST281": {
+    "series": "FST",
+    "number": "281",
+    "cardName": "Pastille Puissance",
+    "avgPrice": 2.75
+  },
+  "FST282": {
+    "series": "FST",
+    "number": "282",
+    "cardName": "Court d'Entraînement",
+    "avgPrice": 4.0
+  },
+  "FST283": {
+    "series": "FST",
+    "number": "283",
+    "cardName": "Énergie Plante",
+    "avgPrice": 4.89
+  },
+  "FST284": {
+    "series": "FST",
+    "number": "284",
+    "cardName": "Énergie Feu",
+    "avgPrice": 5.47
+  },
+  "CEL006": {
+    "series": "CEL",
+    "number": "006",
+    "cardName": "Pikachu Volant V",
+    "avgPrice": 2.51
+  },
+  "CEL008": {
+    "series": "CEL",
+    "number": "008",
+    "cardName": "Pikachu Surfeur V",
+    "avgPrice": 3.0
+  },
+  "CEL016": {
+    "series": "CEL",
+    "number": "016",
+    "cardName": "Zacian V",
+    "avgPrice": 0.91
+  },
+  "CEL018": {
+    "series": "CEL",
+    "number": "018",
+    "cardName": "Zamazenta V",
+    "avgPrice": 0.91
+  },
+  "CEL024": {
+    "series": "CEL",
+    "number": "024",
+    "cardName": "Recherches Professorales - Professor Chen",
+    "avgPrice": 1.5
+  },
+  "CEL025": {
+    "series": "CEL",
+    "number": "025",
+    "cardName": "Mew",
+    "avgPrice": 73.22
+  },
+  "CELBS2": {
+    "series": "CEL",
+    "number": "BS2",
+    "cardName": "Tortank",
+    "avgPrice": 27.62
+  },
+  "CELBS4": {
+    "series": "CEL",
+    "number": "BS4",
+    "cardName": "Dracaufeu",
+    "avgPrice": 278.25
+  },
+  "CELBS15": {
+    "series": "CEL",
+    "number": "BS15",
+    "cardName": "Florizarre",
+    "avgPrice": 25.75
+  },
+  "CELBS73": {
+    "series": "CEL",
+    "number": "BS73",
+    "cardName": "Faux Professeur Chen",
+    "avgPrice": 0.99
+  },
+  "CELTR8": {
+    "series": "CEL",
+    "number": "TR8",
+    "cardName": "Léviator obscur",
+    "avgPrice": 12.25
+  },
+  "CELTR15": {
+    "series": "CEL",
+    "number": "TR15",
+    "cardName": "Et voila les Team Rocket !",
+    "avgPrice": 1.41
+  },
+  "CELGC15": {
+    "series": "CEL",
+    "number": "GC15",
+    "cardName": "Électhor de Rocket",
+    "avgPrice": 6.92
+  },
+  "CELWP24": {
+    "series": "CEL",
+    "number": "WP24",
+    "cardName": "_____'s Pikachu",
+    "avgPrice": 39.5
+  },
+  "CELNG20": {
+    "series": "CEL",
+    "number": "NG20",
+    "cardName": "Mélo",
+    "avgPrice": 3.0
+  },
+  "CELNR66": {
+    "series": "CEL",
+    "number": "NR66",
+    "cardName": "Magicarpe Brillant",
+    "avgPrice": 134.0
+  },
+  "CELMA9": {
+    "series": "CEL",
+    "number": "MA9",
+    "cardName": "Groudon de Team Magma",
+    "avgPrice": 4.95
+  },
+  "CELTRR86": {
+    "series": "CEL",
+    "number": "TRR86",
+    "cardName": "Admin Rocket",
+    "avgPrice": 0.92
+  },
+  "CELLM88": {
+    "series": "CEL",
+    "number": "LM88",
+    "cardName": "Mew ex",
+    "avgPrice": 48.33
+  },
+  "CELDF93": {
+    "series": "CEL",
+    "number": "DF93",
+    "cardName": "Gardevoir ex δ Delta Species",
+    "avgPrice": 31.99
+  },
+  "CELPOP517": {
+    "series": "CEL",
+    "number": "POP517",
+    "cardName": "Noctali Gold Star",
+    "avgPrice": 291.0
+  },
+  "CELGE15": {
+    "series": "CEL",
+    "number": "GE15",
+    "cardName": "Kaorine Lv.45",
+    "avgPrice": 0.87
+  },
+  "CELPP109": {
+    "series": "CEL",
+    "number": "PP109",
+    "cardName": "Luxray [GL] LV.X",
+    "avgPrice": 10.0
+  },
+  "CELSV145": {
+    "series": "CEL",
+    "number": "SV145",
+    "cardName": "Carchacrok [C] LV.X",
+    "avgPrice": 19.75
+  },
+  "CELHS107": {
+    "series": "CEL",
+    "number": "HS107",
+    "cardName": "Donphan",
+    "avgPrice": 7.1
+  },
+  "CELBLW114": {
+    "series": "CEL",
+    "number": "BLW114",
+    "cardName": "Zekrom",
+    "avgPrice": 34.22
+  },
+  "CELNXD54": {
+    "series": "CEL",
+    "number": "NXD54",
+    "cardName": "Mewtwo EX",
+    "avgPrice": 33.82
+  },
+  "CELXY97": {
+    "series": "CEL",
+    "number": "XY97",
+    "cardName": "Xerneas EX",
+    "avgPrice": 17.99
+  },
+  "CELROS76": {
+    "series": "CEL",
+    "number": "ROS76",
+    "cardName": "MRayquaza EX",
+    "avgPrice": 98.75
+  },
+  "CELGX60": {
+    "series": "CEL",
+    "number": "GX60",
+    "cardName": "Tokopiyon GX",
+    "avgPrice": 16.37
+  },
+  "EVS007": {
+    "series": "EVS",
+    "number": "007",
+    "cardName": "Phyllali V",
+    "avgPrice": 2.42
+  },
+  "EVS008": {
+    "series": "EVS",
+    "number": "008",
+    "cardName": "Phyllali VMAX",
+    "avgPrice": 8.35
+  },
+  "EVS013": {
+    "series": "EVS",
+    "number": "013",
+    "cardName": "Desséliande V",
+    "avgPrice": 1.0
+  },
+  "EVS014": {
+    "series": "EVS",
+    "number": "014",
+    "cardName": "Desséliande VMAX",
+    "avgPrice": 1.72
+  },
+  "EVS018": {
+    "series": "EVS",
+    "number": "018",
+    "cardName": "Pyroli VMAX",
+    "avgPrice": 7.93
+  },
+  "EVS021": {
+    "series": "EVS",
+    "number": "021",
+    "cardName": "Pyrax V",
+    "avgPrice": 1.04
+  },
+  "EVS028": {
+    "series": "EVS",
+    "number": "028",
+    "cardName": "Léviator V",
+    "avgPrice": 2.77
+  },
+  "EVS029": {
+    "series": "EVS",
+    "number": "029",
+    "cardName": "Léviator VMAX",
+    "avgPrice": 7.12
+  },
+  "EVS030": {
+    "series": "EVS",
+    "number": "030",
+    "cardName": "Aquali VMAX",
+    "avgPrice": 8.25
+  },
+  "EVS031": {
+    "series": "EVS",
+    "number": "031",
+    "cardName": "Suicune V",
+    "avgPrice": 2.19
+  },
+  "EVS040": {
+    "series": "EVS",
+    "number": "040",
+    "cardName": "Givrali V",
+    "avgPrice": 1.17
+  },
+  "EVS048": {
+    "series": "EVS",
+    "number": "048",
+    "cardName": "Hydragla V",
+    "avgPrice": 0.85
+  },
+  "EVS051": {
+    "series": "EVS",
+    "number": "051",
+    "cardName": "Voltali VMAX",
+    "avgPrice": 8.75
+  },
+  "EVS058": {
+    "series": "EVS",
+    "number": "058",
+    "cardName": "Galvagon V",
+    "avgPrice": 0.9
+  },
+  "EVS064": {
+    "series": "EVS",
+    "number": "064",
+    "cardName": "Mentali V",
+    "avgPrice": 2.9
+  },
+  "EVS074": {
+    "series": "EVS",
+    "number": "074",
+    "cardName": "Nymphali V",
+    "avgPrice": 2.91
+  },
+  "EVS075": {
+    "series": "EVS",
+    "number": "075",
+    "cardName": "Nymphali VMAX",
+    "avgPrice": 8.57
+  },
+  "EVS083": {
+    "series": "EVS",
+    "number": "083",
+    "cardName": "Charmina V",
+    "avgPrice": 1.0
+  },
+  "EVS091": {
+    "series": "EVS",
+    "number": "091",
+    "cardName": "Lougaroc V",
+    "avgPrice": 1.04
+  },
+  "EVS092": {
+    "series": "EVS",
+    "number": "092",
+    "cardName": "Lougaroc VMAX",
+    "avgPrice": 2.87
+  },
+  "EVS094": {
+    "series": "EVS",
+    "number": "094",
+    "cardName": "Noctali V",
+    "avgPrice": 4.0
+  },
+  "EVS095": {
+    "series": "EVS",
+    "number": "095",
+    "cardName": "Noctali VMAX",
+    "avgPrice": 20.0
+  },
+  "EVS100": {
+    "series": "EVS",
+    "number": "100",
+    "cardName": "Miasmax V",
+    "avgPrice": 0.99
+  },
+  "EVS101": {
+    "series": "EVS",
+    "number": "101",
+    "cardName": "Miasmax VMAX",
+    "avgPrice": 1.86
+  },
+  "EVS110": {
+    "series": "EVS",
+    "number": "110",
+    "cardName": "Rayquaza V",
+    "avgPrice": 2.26
+  },
+  "EVS122": {
+    "series": "EVS",
+    "number": "122",
+    "cardName": "Duralugon V",
+    "avgPrice": 1.0
+  },
+  "EVS123": {
+    "series": "EVS",
+    "number": "123",
+    "cardName": "Duralugon VMAX",
+    "avgPrice": 1.91
+  },
+  "EVS166": {
+    "series": "EVS",
+    "number": "166",
+    "cardName": "Phyllali V",
+    "avgPrice": 25.5
+  },
+  "EVS167": {
+    "series": "EVS",
+    "number": "167",
+    "cardName": "Phyllali V",
+    "avgPrice": 114.0
+  },
+  "EVS168": {
+    "series": "EVS",
+    "number": "168",
+    "cardName": "Desséliande V",
+    "avgPrice": 6.97
+  },
+  "EVS169": {
+    "series": "EVS",
+    "number": "169",
+    "cardName": "Pyroli V",
+    "avgPrice": 24.31
+  },
+  "EVS170": {
+    "series": "EVS",
+    "number": "170",
+    "cardName": "Pyrax V",
+    "avgPrice": 8.0
+  },
+  "EVS171": {
+    "series": "EVS",
+    "number": "171",
+    "cardName": "Léviator V",
+    "avgPrice": 17.1
+  },
+  "EVS172": {
+    "series": "EVS",
+    "number": "172",
+    "cardName": "Aquali V",
+    "avgPrice": 29.5
+  },
+  "EVS174": {
+    "series": "EVS",
+    "number": "174",
+    "cardName": "Givrali V",
+    "avgPrice": 29.21
+  },
+  "EVS175": {
+    "series": "EVS",
+    "number": "175",
+    "cardName": "Givrali V",
+    "avgPrice": 179.97
+  },
+  "EVS176": {
+    "series": "EVS",
+    "number": "176",
+    "cardName": "Hydragla V",
+    "avgPrice": 6.0
+  },
+  "EVS177": {
+    "series": "EVS",
+    "number": "177",
+    "cardName": "Voltali V",
+    "avgPrice": 29.35
+  },
+  "EVS178": {
+    "series": "EVS",
+    "number": "178",
+    "cardName": "Galvagon V",
+    "avgPrice": 6.25
+  },
+  "EVS179": {
+    "series": "EVS",
+    "number": "179",
+    "cardName": "Mentali V",
+    "avgPrice": 25.99
+  },
+  "EVS180": {
+    "series": "EVS",
+    "number": "180",
+    "cardName": "Mentali V",
+    "avgPrice": 134.75
+  },
+  "EVS181": {
+    "series": "EVS",
+    "number": "181",
+    "cardName": "Golemastoc V",
+    "avgPrice": 5.97
+  },
+  "EVS182": {
+    "series": "EVS",
+    "number": "182",
+    "cardName": "Golemastoc V",
+    "avgPrice": 29.97
+  },
+  "EVS183": {
+    "series": "EVS",
+    "number": "183",
+    "cardName": "Nymphali V",
+    "avgPrice": 24.48
+  },
+  "EVS184": {
+    "series": "EVS",
+    "number": "184",
+    "cardName": "Nymphali V",
+    "avgPrice": 129.45
+  },
+  "EVS185": {
+    "series": "EVS",
+    "number": "185",
+    "cardName": "Charmina V",
+    "avgPrice": 5.72
+  },
+  "EVS186": {
+    "series": "EVS",
+    "number": "186",
+    "cardName": "Charmina V",
+    "avgPrice": 26.87
+  },
+  "EVS187": {
+    "series": "EVS",
+    "number": "187",
+    "cardName": "Lougaroc V",
+    "avgPrice": 6.82
+  },
+  "EVS188": {
+    "series": "EVS",
+    "number": "188",
+    "cardName": "Noctali V",
+    "avgPrice": 49.12
+  },
+  "EVS189": {
+    "series": "EVS",
+    "number": "189",
+    "cardName": "Noctali V",
+    "avgPrice": 289.75
+  },
+  "EVS191": {
+    "series": "EVS",
+    "number": "191",
+    "cardName": "Dracolosse V",
+    "avgPrice": 28.42
+  },
+  "EVS192": {
+    "series": "EVS",
+    "number": "192",
+    "cardName": "Dracolosse V",
+    "avgPrice": 312.5
+  },
+  "EVS193": {
+    "series": "EVS",
+    "number": "193",
+    "cardName": "Rayquaza V",
+    "avgPrice": 34.67
+  },
+  "EVS194": {
+    "series": "EVS",
+    "number": "194",
+    "cardName": "Rayquaza V",
+    "avgPrice": 562.5
+  },
+  "EVS195": {
+    "series": "EVS",
+    "number": "195",
+    "cardName": "Bruyverne V",
+    "avgPrice": 5.16
+  },
+  "EVS196": {
+    "series": "EVS",
+    "number": "196",
+    "cardName": "Bruyverne V",
+    "avgPrice": 57.25
+  },
+  "EVS197": {
+    "series": "EVS",
+    "number": "197",
+    "cardName": "Duralugon V",
+    "avgPrice": 6.59
+  },
+  "EVS198": {
+    "series": "EVS",
+    "number": "198",
+    "cardName": "Duralugon V",
+    "avgPrice": 23.82
+  },
+  "EVS199": {
+    "series": "EVS",
+    "number": "199",
+    "cardName": "Aromathérapeute",
+    "avgPrice": 13.03
+  },
+  "EVS201": {
+    "series": "EVS",
+    "number": "201",
+    "cardName": "Chaz",
+    "avgPrice": 4.71
+  },
+  "EVS202": {
+    "series": "EVS",
+    "number": "202",
+    "cardName": "Roy",
+    "avgPrice": 5.62
+  },
+  "EVS204": {
+    "series": "EVS",
+    "number": "204",
+    "cardName": "Phyllali VMAX",
+    "avgPrice": 53.22
+  },
+  "EVS205": {
+    "series": "EVS",
+    "number": "205",
+    "cardName": "Phyllali VMAX",
+    "avgPrice": 308.33
+  },
+  "EVS206": {
+    "series": "EVS",
+    "number": "206",
+    "cardName": "Desséliande VMAX",
+    "avgPrice": 9.22
+  },
+  "EVS207": {
+    "series": "EVS",
+    "number": "207",
+    "cardName": "Léviator VMAX",
+    "avgPrice": 29.32
+  },
+  "EVS208": {
+    "series": "EVS",
+    "number": "208",
+    "cardName": "Givrali VMAX",
+    "avgPrice": 43.75
+  },
+  "EVS209": {
+    "series": "EVS",
+    "number": "209",
+    "cardName": "Givrali VMAX",
+    "avgPrice": 245.5
+  },
+  "EVS211": {
+    "series": "EVS",
+    "number": "211",
+    "cardName": "Nymphali VMAX",
+    "avgPrice": 48.75
+  },
+  "EVS212": {
+    "series": "EVS",
+    "number": "212",
+    "cardName": "Nymphali VMAX",
+    "avgPrice": 303.75
+  },
+  "EVS213": {
+    "series": "EVS",
+    "number": "213",
+    "cardName": "Lougaroc VMAX",
+    "avgPrice": 11.47
+  },
+  "EVS214": {
+    "series": "EVS",
+    "number": "214",
+    "cardName": "Noctali VMAX",
+    "avgPrice": 68.25
+  },
+  "EVS215": {
+    "series": "EVS",
+    "number": "215",
+    "cardName": "Noctali VMAX",
+    "avgPrice": 612.5
+  },
+  "EVS217": {
+    "series": "EVS",
+    "number": "217",
+    "cardName": "Rayquaza VMAX",
+    "avgPrice": 77.25
+  },
+  "EVS219": {
+    "series": "EVS",
+    "number": "219",
+    "cardName": "Duralugon VMAX",
+    "avgPrice": 18.0
+  },
+  "EVS220": {
+    "series": "EVS",
+    "number": "220",
+    "cardName": "Duralugon VMAX",
+    "avgPrice": 37.22
+  },
+  "EVS221": {
+    "series": "EVS",
+    "number": "221",
+    "cardName": "Aromathérapeute",
+    "avgPrice": 8.0
+  },
+  "EVS222": {
+    "series": "EVS",
+    "number": "222",
+    "cardName": "Copieuse",
+    "avgPrice": 9.47
+  },
+  "EVS223": {
+    "series": "EVS",
+    "number": "223",
+    "cardName": "Chaz",
+    "avgPrice": 7.5
+  },
+  "EVS224": {
+    "series": "EVS",
+    "number": "224",
+    "cardName": "Roy",
+    "avgPrice": 9.88
+  },
+  "EVS225": {
+    "series": "EVS",
+    "number": "225",
+    "cardName": "Résolution d'Amaryllis",
+    "avgPrice": 12.57
+  },
+  "EVS226": {
+    "series": "EVS",
+    "number": "226",
+    "cardName": "Momartik",
+    "avgPrice": 11.98
+  },
+  "EVS227": {
+    "series": "EVS",
+    "number": "227",
+    "cardName": "Lézargus",
+    "avgPrice": 12.22
+  },
+  "EVS228": {
+    "series": "EVS",
+    "number": "228",
+    "cardName": "Cresselia",
+    "avgPrice": 16.74
+  },
+  "EVS229": {
+    "series": "EVS",
+    "number": "229",
+    "cardName": "Mélange Multivitaminé",
+    "avgPrice": 8.23
+  },
+  "EVS230": {
+    "series": "EVS",
+    "number": "230",
+    "cardName": "Caverne de Cristal",
+    "avgPrice": 8.5
+  },
+  "EVS231": {
+    "series": "EVS",
+    "number": "231",
+    "cardName": "Casque Intégral",
+    "avgPrice": 7.92
+  },
+  "EVS232": {
+    "series": "EVS",
+    "number": "232",
+    "cardName": "Montagnes Orageuses",
+    "avgPrice": 8.75
+  },
+  "EVS233": {
+    "series": "EVS",
+    "number": "233",
+    "cardName": "Jouet Attrapeur",
+    "avgPrice": 7.08
+  },
+  "EVS235": {
+    "series": "EVS",
+    "number": "235",
+    "cardName": "Énergie Électrique",
+    "avgPrice": 9.97
+  },
+  "EVS236": {
+    "series": "EVS",
+    "number": "236",
+    "cardName": "Énergie Obscurité",
+    "avgPrice": 15.99
+  },
+  "EVS237": {
+    "series": "EVS",
+    "number": "237",
+    "cardName": "Énergie Métal",
+    "avgPrice": 11.75
+  },
+  "CRE007": {
+    "series": "CRE",
+    "number": "007",
+    "cardName": "Celebi V",
+    "avgPrice": 2.49
+  },
+  "CRE008": {
+    "series": "CRE",
+    "number": "008",
+    "cardName": "Celebi VMAX",
+    "avgPrice": 4.25
+  },
+  "CRE020": {
+    "series": "CRE",
+    "number": "020",
+    "cardName": "Braségali V",
+    "avgPrice": 1.56
+  },
+  "CRE021": {
+    "series": "CRE",
+    "number": "021",
+    "cardName": "Braségali VMAX",
+    "avgPrice": 4.95
+  },
+  "CRE045": {
+    "series": "CRE",
+    "number": "045",
+    "cardName": "Sylveroy Cavalier du Froid V",
+    "avgPrice": 2.12
+  },
+  "CRE046": {
+    "series": "CRE",
+    "number": "046",
+    "cardName": "Sylveroy Cavalier du Froid VMAX",
+    "avgPrice": 2.56
+  },
+  "CRE053": {
+    "series": "CRE",
+    "number": "053",
+    "cardName": "Zeraora V",
+    "avgPrice": 1.46
+  },
+  "CRE058": {
+    "series": "CRE",
+    "number": "058",
+    "cardName": "Artikodin de Galar V",
+    "avgPrice": 2.0
+  },
+  "CRE074": {
+    "series": "CRE",
+    "number": "074",
+    "cardName": "Sylveroy Cavalier d'Effroi V",
+    "avgPrice": 1.0
+  },
+  "CRE075": {
+    "series": "CRE",
+    "number": "075",
+    "cardName": "Sylveroy Cavalier d'Effroi VMAX",
+    "avgPrice": 1.99
+  },
+  "CRE080": {
+    "series": "CRE",
+    "number": "080",
+    "cardName": "Électhor de Galar V",
+    "avgPrice": 1.49
+  },
+  "CRE089": {
+    "series": "CRE",
+    "number": "089",
+    "cardName": "Dunaconda V",
+    "avgPrice": 1.0
+  },
+  "CRE097": {
+    "series": "CRE",
+    "number": "097",
+    "cardName": "Sulfura de Galar V",
+    "avgPrice": 1.5
+  },
+  "CRE099": {
+    "series": "CRE",
+    "number": "099",
+    "cardName": "Roigada de Galar V",
+    "avgPrice": 0.94
+  },
+  "CRE100": {
+    "series": "CRE",
+    "number": "100",
+    "cardName": "Galarian Slowking VMAX",
+    "avgPrice": 1.79
+  },
+  "CRE112": {
+    "series": "CRE",
+    "number": "112",
+    "cardName": "Metagross V",
+    "avgPrice": 1.7
+  },
+  "CRE113": {
+    "series": "CRE",
+    "number": "113",
+    "cardName": "Metagross VMAX",
+    "avgPrice": 2.97
+  },
+  "CRE119": {
+    "series": "CRE",
+    "number": "119",
+    "cardName": "Leuphorie V",
+    "avgPrice": 1.5
+  },
+  "CRE124": {
+    "series": "CRE",
+    "number": "124",
+    "cardName": "Boréas V",
+    "avgPrice": 0.97
+  },
+  "CRE125": {
+    "series": "CRE",
+    "number": "125",
+    "cardName": "Boréas VMAX",
+    "avgPrice": 2.45
+  },
+  "CRE161": {
+    "series": "CRE",
+    "number": "161",
+    "cardName": "Braségali V",
+    "avgPrice": 13.61
+  },
+  "CRE162": {
+    "series": "CRE",
+    "number": "162",
+    "cardName": "Volcanion V",
+    "avgPrice": 4.0
+  },
+  "CRE163": {
+    "series": "CRE",
+    "number": "163",
+    "cardName": "Sylveroy Cavalier du Froid V",
+    "avgPrice": 15.7
+  },
+  "CRE164": {
+    "series": "CRE",
+    "number": "164",
+    "cardName": "Sylveroy Cavalier du Froid V",
+    "avgPrice": 57.45
+  },
+  "CRE165": {
+    "series": "CRE",
+    "number": "165",
+    "cardName": "Zeraora V",
+    "avgPrice": 25.0
+  },
+  "CRE166": {
+    "series": "CRE",
+    "number": "166",
+    "cardName": "Zeraora V",
+    "avgPrice": 340.0
+  },
+  "CRE167": {
+    "series": "CRE",
+    "number": "167",
+    "cardName": "Galarian Rapidash V",
+    "avgPrice": 19.87
+  },
+  "CRE168": {
+    "series": "CRE",
+    "number": "168",
+    "cardName": "Galarian Rapidash V",
+    "avgPrice": 92.5
+  },
+  "CRE169": {
+    "series": "CRE",
+    "number": "169",
+    "cardName": "Artikodin de Galar V",
+    "avgPrice": 21.92
+  },
+  "CRE170": {
+    "series": "CRE",
+    "number": "170",
+    "cardName": "Artikodin de Galar V",
+    "avgPrice": 109.75
+  },
+  "CRE171": {
+    "series": "CRE",
+    "number": "171",
+    "cardName": "Sylveroy Cavalier d'Effroi V",
+    "avgPrice": 16.84
+  },
+  "CRE172": {
+    "series": "CRE",
+    "number": "172",
+    "cardName": "Sylveroy Cavalier d'Effroi V",
+    "avgPrice": 64.12
+  },
+  "CRE174": {
+    "series": "CRE",
+    "number": "174",
+    "cardName": "Électhor de Galar V",
+    "avgPrice": 87.88
+  },
+  "CRE175": {
+    "series": "CRE",
+    "number": "175",
+    "cardName": "Dunaconda V",
+    "avgPrice": 4.0
+  },
+  "CRE176": {
+    "series": "CRE",
+    "number": "176",
+    "cardName": "Sulfura de Galar V",
+    "avgPrice": 22.57
+  },
+  "CRE177": {
+    "series": "CRE",
+    "number": "177",
+    "cardName": "Sulfura de Galar V",
+    "avgPrice": 397.5
+  },
+  "CRE178": {
+    "series": "CRE",
+    "number": "178",
+    "cardName": "Roigada de Galar V",
+    "avgPrice": 9.62
+  },
+  "CRE180": {
+    "series": "CRE",
+    "number": "180",
+    "cardName": "Léopardus V",
+    "avgPrice": 5.09
+  },
+  "CRE181": {
+    "series": "CRE",
+    "number": "181",
+    "cardName": "Metagross V",
+    "avgPrice": 5.99
+  },
+  "CRE182": {
+    "series": "CRE",
+    "number": "182",
+    "cardName": "Leuphorie V",
+    "avgPrice": 10.99
+  },
+  "CRE183": {
+    "series": "CRE",
+    "number": "183",
+    "cardName": "Leuphorie V",
+    "avgPrice": 46.85
+  },
+  "CRE184": {
+    "series": "CRE",
+    "number": "184",
+    "cardName": "Boréas V",
+    "avgPrice": 10.0
+  },
+  "CRE185": {
+    "series": "CRE",
+    "number": "185",
+    "cardName": "Boréas V",
+    "avgPrice": 55.22
+  },
+  "CRE187": {
+    "series": "CRE",
+    "number": "187",
+    "cardName": "Saturnin",
+    "avgPrice": 5.13
+  },
+  "CRE188": {
+    "series": "CRE",
+    "number": "188",
+    "cardName": "Bastien",
+    "avgPrice": 4.46
+  },
+  "CRE189": {
+    "series": "CRE",
+    "number": "189",
+    "cardName": "Percila",
+    "avgPrice": 36.0
+  },
+  "CRE190": {
+    "series": "CRE",
+    "number": "190",
+    "cardName": "Docteure",
+    "avgPrice": 14.57
+  },
+  "CRE191": {
+    "series": "CRE",
+    "number": "191",
+    "cardName": "Adriane",
+    "avgPrice": 20.0
+  },
+  "CRE192": {
+    "series": "CRE",
+    "number": "192",
+    "cardName": "Apia",
+    "avgPrice": 9.58
+  },
+  "CRE193": {
+    "series": "CRE",
+    "number": "193",
+    "cardName": "Conviction de Marion",
+    "avgPrice": 14.92
+  },
+  "CRE194": {
+    "series": "CRE",
+    "number": "194",
+    "cardName": "Sophora",
+    "avgPrice": 22.52
+  },
+  "CRE195": {
+    "series": "CRE",
+    "number": "195",
+    "cardName": "Lona",
+    "avgPrice": 4.91
+  },
+  "CRE196": {
+    "series": "CRE",
+    "number": "196",
+    "cardName": "Pivonia",
+    "avgPrice": 12.87
+  },
+  "CRE197": {
+    "series": "CRE",
+    "number": "197",
+    "cardName": "Dhilan",
+    "avgPrice": 12.95
+  },
+  "CRE198": {
+    "series": "CRE",
+    "number": "198",
+    "cardName": "Narcisse",
+    "avgPrice": 7.35
+  },
+  "CRE199": {
+    "series": "CRE",
+    "number": "199",
+    "cardName": "Celebi VMAX",
+    "avgPrice": 17.85
+  },
+  "CRE200": {
+    "series": "CRE",
+    "number": "200",
+    "cardName": "Braségali VMAX",
+    "avgPrice": 49.5
+  },
+  "CRE201": {
+    "series": "CRE",
+    "number": "201",
+    "cardName": "Braségali VMAX",
+    "avgPrice": 332.5
+  },
+  "CRE202": {
+    "series": "CRE",
+    "number": "202",
+    "cardName": "Sylveroy Cavalier du Froid VMAX",
+    "avgPrice": 27.0
+  },
+  "CRE203": {
+    "series": "CRE",
+    "number": "203",
+    "cardName": "Sylveroy Cavalier du Froid VMAX",
+    "avgPrice": 89.95
+  },
+  "CRE204": {
+    "series": "CRE",
+    "number": "204",
+    "cardName": "Sylveroy Cavalier d'Effroi VMAX",
+    "avgPrice": 24.07
+  },
+  "CRE205": {
+    "series": "CRE",
+    "number": "205",
+    "cardName": "Sylveroy Cavalier d'Effroi VMAX",
+    "avgPrice": 193.75
+  },
+  "CRE206": {
+    "series": "CRE",
+    "number": "206",
+    "cardName": "Dunaconda VMAX",
+    "avgPrice": 11.96
+  },
+  "CRE207": {
+    "series": "CRE",
+    "number": "207",
+    "cardName": "Galarian Slowking VMAX",
+    "avgPrice": 14.72
+  },
+  "CRE208": {
+    "series": "CRE",
+    "number": "208",
+    "cardName": "Metagross VMAX",
+    "avgPrice": 24.0
+  },
+  "CRE209": {
+    "series": "CRE",
+    "number": "209",
+    "cardName": "Boréas VMAX",
+    "avgPrice": 18.72
+  },
+  "CRE210": {
+    "series": "CRE",
+    "number": "210",
+    "cardName": "Agatha",
+    "avgPrice": 18.13
+  },
+  "CRE211": {
+    "series": "CRE",
+    "number": "211",
+    "cardName": "Saturnin",
+    "avgPrice": 8.4
+  },
+  "CRE212": {
+    "series": "CRE",
+    "number": "212",
+    "cardName": "Bastien",
+    "avgPrice": 11.72
+  },
+  "CRE213": {
+    "series": "CRE",
+    "number": "213",
+    "cardName": "Percila",
+    "avgPrice": 15.97
+  },
+  "CRE214": {
+    "series": "CRE",
+    "number": "214",
+    "cardName": "Docteure",
+    "avgPrice": 11.5
+  },
+  "CRE215": {
+    "series": "CRE",
+    "number": "215",
+    "cardName": "Adriane",
+    "avgPrice": 11.49
+  },
+  "CRE216": {
+    "series": "CRE",
+    "number": "216",
+    "cardName": "Conviction de Marion",
+    "avgPrice": 14.21
+  },
+  "CRE217": {
+    "series": "CRE",
+    "number": "217",
+    "cardName": "Sophora",
+    "avgPrice": 10.12
+  },
+  "CRE218": {
+    "series": "CRE",
+    "number": "218",
+    "cardName": "Lona",
+    "avgPrice": 11.37
+  },
+  "CRE219": {
+    "series": "CRE",
+    "number": "219",
+    "cardName": "Pivonia",
+    "avgPrice": 13.25
+  },
+  "CRE220": {
+    "series": "CRE",
+    "number": "220",
+    "cardName": "Dhilan",
+    "avgPrice": 11.93
+  },
+  "CRE221": {
+    "series": "CRE",
+    "number": "221",
+    "cardName": "Narcisse",
+    "avgPrice": 10.62
+  },
+  "CRE223": {
+    "series": "CRE",
+    "number": "223",
+    "cardName": "Archéodong",
+    "avgPrice": 13.35
+  },
+  "CRE224": {
+    "series": "CRE",
+    "number": "224",
+    "cardName": "Snorlax",
+    "avgPrice": 73.33
+  },
+  "CRE226": {
+    "series": "CRE",
+    "number": "226",
+    "cardName": "Éventail Houleux",
+    "avgPrice": 10.12
+  },
+  "CRE227": {
+    "series": "CRE",
+    "number": "227",
+    "cardName": "Boule de Cristal Brume",
+    "avgPrice": 8.87
+  },
+  "CRE228": {
+    "series": "CRE",
+    "number": "228",
+    "cardName": "Casque Costaud",
+    "avgPrice": 6.25
+  },
+  "CRE229": {
+    "series": "CRE",
+    "number": "229",
+    "cardName": "Urne de Vitalité",
+    "avgPrice": 7.74
+  },
+  "CRE230": {
+    "series": "CRE",
+    "number": "230",
+    "cardName": "Lanterne Accueillante",
+    "avgPrice": 7.64
+  },
+  "CRE231": {
+    "series": "CRE",
+    "number": "231",
+    "cardName": "Énergie Eau",
+    "avgPrice": 13.6
+  },
+  "CRE232": {
+    "series": "CRE",
+    "number": "232",
+    "cardName": "Énergie Psy",
+    "avgPrice": 9.99
+  },
+  "CRE233": {
+    "series": "CRE",
+    "number": "233",
+    "cardName": "Énergie Combat",
+    "avgPrice": 6.5
+  },
+  "BST006": {
+    "series": "BST",
+    "number": "006",
+    "cardName": "Mélokrik V",
+    "avgPrice": 0.94
+  },
+  "BST018": {
+    "series": "BST",
+    "number": "018",
+    "cardName": "Pomdrapi V",
+    "avgPrice": 0.9
+  },
+  "BST019": {
+    "series": "BST",
+    "number": "019",
+    "cardName": "Pomdrapi VMAX",
+    "avgPrice": 2.0
+  },
+  "BST021": {
+    "series": "BST",
+    "number": "021",
+    "cardName": "Victini V",
+    "avgPrice": 1.68
+  },
+  "BST022": {
+    "series": "BST",
+    "number": "022",
+    "cardName": "Victini VMAX",
+    "avgPrice": 3.0
+  },
+  "BST040": {
+    "series": "BST",
+    "number": "040",
+    "cardName": "Pingoléon V",
+    "avgPrice": 1.26
+  },
+  "BST050": {
+    "series": "BST",
+    "number": "050",
+    "cardName": "Tokorico V",
+    "avgPrice": 1.33
+  },
+  "BST051": {
+    "series": "BST",
+    "number": "051",
+    "cardName": "Tokorico VMAX",
+    "avgPrice": 2.3
+  },
+  "BST062": {
+    "series": "BST",
+    "number": "062",
+    "cardName": "Mimiqui V",
+    "avgPrice": 1.0
+  },
+  "BST063": {
+    "series": "BST",
+    "number": "063",
+    "cardName": "Necrozma V",
+    "avgPrice": 1.01
+  },
+  "BST085": {
+    "series": "BST",
+    "number": "085",
+    "cardName": "Shifours Poing Final V",
+    "avgPrice": 1.0
+  },
+  "BST086": {
+    "series": "BST",
+    "number": "086",
+    "cardName": "Shifours Poing Final VMAX",
+    "avgPrice": 1.89
+  },
+  "BST087": {
+    "series": "BST",
+    "number": "087",
+    "cardName": "Shifours Mille Poings V",
+    "avgPrice": 0.77
+  },
+  "BST088": {
+    "series": "BST",
+    "number": "088",
+    "cardName": "Shifours Mille Poings VMAX",
+    "avgPrice": 1.92
+  },
+  "BST109": {
+    "series": "BST",
+    "number": "109",
+    "cardName": "Corvaillus V",
+    "avgPrice": 1.05
+  },
+  "BST142": {
+    "series": "BST",
+    "number": "142",
+    "cardName": "Mélokrik V",
+    "avgPrice": 4.97
+  },
+  "BST143": {
+    "series": "BST",
+    "number": "143",
+    "cardName": "Pomdrapi V",
+    "avgPrice": 4.8
+  },
+  "BST144": {
+    "series": "BST",
+    "number": "144",
+    "cardName": "Victini V",
+    "avgPrice": 10.0
+  },
+  "BST145": {
+    "series": "BST",
+    "number": "145",
+    "cardName": "Pingoléon V",
+    "avgPrice": 6.85
+  },
+  "BST146": {
+    "series": "BST",
+    "number": "146",
+    "cardName": "Pingoléon V",
+    "avgPrice": 81.25
+  },
+  "BST147": {
+    "series": "BST",
+    "number": "147",
+    "cardName": "Tokorico V",
+    "avgPrice": 5.0
+  },
+  "BST148": {
+    "series": "BST",
+    "number": "148",
+    "cardName": "Mimiqui V",
+    "avgPrice": 14.97
+  },
+  "BST149": {
+    "series": "BST",
+    "number": "149",
+    "cardName": "Necrozma V",
+    "avgPrice": 7.87
+  },
+  "BST150": {
+    "series": "BST",
+    "number": "150",
+    "cardName": "Shifours Poing Final V",
+    "avgPrice": 5.87
+  },
+  "BST151": {
+    "series": "BST",
+    "number": "151",
+    "cardName": "Shifours Poing Final V",
+    "avgPrice": 21.3
+  },
+  "BST152": {
+    "series": "BST",
+    "number": "152",
+    "cardName": "Shifours Mille Poings V",
+    "avgPrice": 7.81
+  },
+  "BST154": {
+    "series": "BST",
+    "number": "154",
+    "cardName": "Tyranocif V",
+    "avgPrice": 15.95
+  },
+  "BST155": {
+    "series": "BST",
+    "number": "155",
+    "cardName": "Tyranocif V",
+    "avgPrice": 139.74
+  },
+  "BST156": {
+    "series": "BST",
+    "number": "156",
+    "cardName": "Corvaillus V",
+    "avgPrice": 5.22
+  },
+  "BST158": {
+    "series": "BST",
+    "number": "158",
+    "cardName": "Aldo",
+    "avgPrice": 4.33
+  },
+  "BST159": {
+    "series": "BST",
+    "number": "159",
+    "cardName": "Sara",
+    "avgPrice": 7.88
+  },
+  "BST160": {
+    "series": "BST",
+    "number": "160",
+    "cardName": "Concentration de Cornélia",
+    "avgPrice": 4.6
+  },
+  "BST161": {
+    "series": "BST",
+    "number": "161",
+    "cardName": "Spectra",
+    "avgPrice": 14.72
+  },
+  "BST162": {
+    "series": "BST",
+    "number": "162",
+    "cardName": "Mustar Style Mille Poings",
+    "avgPrice": 3.99
+  },
+  "BST163": {
+    "series": "BST",
+    "number": "163",
+    "cardName": "Mustar Style Poing Final",
+    "avgPrice": 3.52
+  },
+  "BST164": {
+    "series": "BST",
+    "number": "164",
+    "cardName": "Pomdrapi VMAX",
+    "avgPrice": 10.0
+  },
+  "BST166": {
+    "series": "BST",
+    "number": "166",
+    "cardName": "Tokorico VMAX",
+    "avgPrice": 12.4
+  },
+  "BST167": {
+    "series": "BST",
+    "number": "167",
+    "cardName": "Shifours Poing Final VMAX",
+    "avgPrice": 17.66
+  },
+  "BST168": {
+    "series": "BST",
+    "number": "168",
+    "cardName": "Shifours Poing Final VMAX",
+    "avgPrice": 47.25
+  },
+  "BST169": {
+    "series": "BST",
+    "number": "169",
+    "cardName": "Shifours Mille Poings VMAX",
+    "avgPrice": 15.0
+  },
+  "BST170": {
+    "series": "BST",
+    "number": "170",
+    "cardName": "Shifours Mille Poings VMAX",
+    "avgPrice": 82.0
+  },
+  "BST171": {
+    "series": "BST",
+    "number": "171",
+    "cardName": "Corvaillus VMAX",
+    "avgPrice": 16.91
+  },
+  "BST172": {
+    "series": "BST",
+    "number": "172",
+    "cardName": "Aldo",
+    "avgPrice": 8.99
+  },
+  "BST173": {
+    "series": "BST",
+    "number": "173",
+    "cardName": "Sara",
+    "avgPrice": 9.34
+  },
+  "BST174": {
+    "series": "BST",
+    "number": "174",
+    "cardName": "Concentration de Cornélia",
+    "avgPrice": 10.0
+  },
+  "BST175": {
+    "series": "BST",
+    "number": "175",
+    "cardName": "Spectra",
+    "avgPrice": 12.0
+  },
+  "BST176": {
+    "series": "BST",
+    "number": "176",
+    "cardName": "Mustar Style Mille Poings",
+    "avgPrice": 9.3
+  },
+  "BST177": {
+    "series": "BST",
+    "number": "177",
+    "cardName": "Mustar Style Poing Final",
+    "avgPrice": 6.41
+  },
+  "BST178": {
+    "series": "BST",
+    "number": "178",
+    "cardName": "Octillery",
+    "avgPrice": 9.5
+  },
+  "BST179": {
+    "series": "BST",
+    "number": "179",
+    "cardName": "Démolosse",
+    "avgPrice": 28.74
+  },
+  "BST180": {
+    "series": "BST",
+    "number": "180",
+    "cardName": "Multi Exp",
+    "avgPrice": 5.75
+  },
+  "BST181": {
+    "series": "BST",
+    "number": "181",
+    "cardName": "Niveau Ball",
+    "avgPrice": 8.25
+  },
+  "BST182": {
+    "series": "BST",
+    "number": "182",
+    "cardName": "Énergie Mille Poings",
+    "avgPrice": 3.97
+  },
+  "BST183": {
+    "series": "BST",
+    "number": "183",
+    "cardName": "Énergie Poing Final",
+    "avgPrice": 4.92
+  },
+  "SHF009": {
+    "series": "SHF",
+    "number": "009",
+    "cardName": "Sinistrail V",
+    "avgPrice": 1.07
+  },
+  "SHF010": {
+    "series": "SHF",
+    "number": "010",
+    "cardName": "Sinistrail VMAX",
+    "avgPrice": 1.91
+  },
+  "SHF017": {
+    "series": "SHF",
+    "number": "017",
+    "cardName": "Reshiram",
+    "avgPrice": 4.0
+  },
+  "SHF018": {
+    "series": "SHF",
+    "number": "018",
+    "cardName": "Pyrobut V",
+    "avgPrice": 1.14
+  },
+  "SHF019": {
+    "series": "SHF",
+    "number": "019",
+    "cardName": "Pyrobut VMAX",
+    "avgPrice": 3.77
+  },
+  "SHF021": {
+    "series": "SHF",
+    "number": "021",
+    "cardName": "Kyogre",
+    "avgPrice": 4.73
+  },
+  "SHF037": {
+    "series": "SHF",
+    "number": "037",
+    "cardName": "Morpeko V",
+    "avgPrice": 1.07
+  },
+  "SHF038": {
+    "series": "SHF",
+    "number": "038",
+    "cardName": "Morpeko VMAX",
+    "avgPrice": 2.99
+  },
+  "SHF039": {
+    "series": "SHF",
+    "number": "039",
+    "cardName": "Destinées Radieuses",
+    "avgPrice": 0.31
+  },
+  "SHF044": {
+    "series": "SHF",
+    "number": "044",
+    "cardName": "Nostenfer V",
+    "avgPrice": 1.48
+  },
+  "SHF045": {
+    "series": "SHF",
+    "number": "045",
+    "cardName": "Crobat VMAX",
+    "avgPrice": 2.17
+  },
+  "SHF046": {
+    "series": "SHF",
+    "number": "046",
+    "cardName": "Yveltal",
+    "avgPrice": 3.38
+  },
+  "SHF050": {
+    "series": "SHF",
+    "number": "050",
+    "cardName": "Ditto V",
+    "avgPrice": 1.39
+  },
+  "SHF051": {
+    "series": "SHF",
+    "number": "051",
+    "cardName": "Ditto VMAX",
+    "avgPrice": 3.0
+  },
+  "SHF053": {
+    "series": "SHF",
+    "number": "053",
+    "cardName": "Rongrigou V",
+    "avgPrice": 0.99
+  },
+  "SHF054": {
+    "series": "SHF",
+    "number": "054",
+    "cardName": "Nigosier V",
+    "avgPrice": 1.25
+  },
+  "SHF055": {
+    "series": "SHF",
+    "number": "055",
+    "cardName": "Nigosier VMAX",
+    "avgPrice": 2.0
+  },
+  "SHF064": {
+    "series": "SHF",
+    "number": "064",
+    "cardName": "Charmilly V",
+    "avgPrice": 5.13
+  },
+  "SHF065": {
+    "series": "SHF",
+    "number": "065",
+    "cardName": "Ball Masqué",
+    "avgPrice": 3.92
+  },
+  "SHF066": {
+    "series": "SHF",
+    "number": "066",
+    "cardName": "Ornithologue",
+    "avgPrice": 3.81
+  },
+  "SHF067": {
+    "series": "SHF",
+    "number": "067",
+    "cardName": "Alba Minçalor",
+    "avgPrice": 4.0
+  },
+  "SHF068": {
+    "series": "SHF",
+    "number": "068",
+    "cardName": "Dresseurs d'Arène",
+    "avgPrice": 2.96
+  },
+  "SHF069": {
+    "series": "SHF",
+    "number": "069",
+    "cardName": "Peterson",
+    "avgPrice": 4.62
+  },
+  "SHF070": {
+    "series": "SHF",
+    "number": "070",
+    "cardName": "Poké Enfant",
+    "avgPrice": 9.3
+  },
+  "SHF071": {
+    "series": "SHF",
+    "number": "071",
+    "cardName": "Shehroz",
+    "avgPrice": 2.66
+  },
+  "SHF072": {
+    "series": "SHF",
+    "number": "072",
+    "cardName": "Carolina",
+    "avgPrice": 12.97
+  },
+  "SHF073": {
+    "series": "SHF",
+    "number": "073",
+    "cardName": "Charmilly VMAX",
+    "avgPrice": 3.78
+  },
+  "SHFSV1": {
+    "series": "SHF",
+    "number": "SV1",
+    "cardName": "Brindibou",
+    "avgPrice": 3.77
+  },
+  "SHFSV2": {
+    "series": "SHF",
+    "number": "SV2",
+    "cardName": "Efflèche",
+    "avgPrice": 6.78
+  },
+  "SHFSV3": {
+    "series": "SHF",
+    "number": "SV3",
+    "cardName": "Archéduc",
+    "avgPrice": 8.17
+  },
+  "SHFSV4": {
+    "series": "SHF",
+    "number": "SV4",
+    "cardName": "Ouistempo",
+    "avgPrice": 2.67
+  },
+  "SHFSV5": {
+    "series": "SHF",
+    "number": "SV5",
+    "cardName": "Badabouin",
+    "avgPrice": 5.25
+  },
+  "SHFSV6": {
+    "series": "SHF",
+    "number": "SV6",
+    "cardName": "Gorythmic",
+    "avgPrice": 5.72
+  },
+  "SHFSV7": {
+    "series": "SHF",
+    "number": "SV7",
+    "cardName": "Larvadar",
+    "avgPrice": 4.37
+  },
+  "SHFSV8": {
+    "series": "SHF",
+    "number": "SV8",
+    "cardName": "Coléodôme",
+    "avgPrice": 3.34
+  },
+  "SHFSV9": {
+    "series": "SHF",
+    "number": "SV9",
+    "cardName": "Astronelle",
+    "avgPrice": 4.5
+  },
+  "SHFSV10": {
+    "series": "SHF",
+    "number": "SV10",
+    "cardName": "Tournicoton",
+    "avgPrice": 5.33
+  },
+  "SHFSV11": {
+    "series": "SHF",
+    "number": "SV11",
+    "cardName": "Blancoton",
+    "avgPrice": 5.0
+  },
+  "SHFSV12": {
+    "series": "SHF",
+    "number": "SV12",
+    "cardName": "Verpom",
+    "avgPrice": 6.61
+  },
+  "SHFSV13": {
+    "series": "SHF",
+    "number": "SV13",
+    "cardName": "Pomdrapi",
+    "avgPrice": 6.0
+  },
+  "SHFSV14": {
+    "series": "SHF",
+    "number": "SV14",
+    "cardName": "Dratatin",
+    "avgPrice": 5.03
+  },
+  "SHFSV15": {
+    "series": "SHF",
+    "number": "SV15",
+    "cardName": "Flambino",
+    "avgPrice": 4.0
+  },
+  "SHFSV16": {
+    "series": "SHF",
+    "number": "SV16",
+    "cardName": "Lapyro",
+    "avgPrice": 9.61
+  },
+  "SHFSV17": {
+    "series": "SHF",
+    "number": "SV17",
+    "cardName": "Pyrobut",
+    "avgPrice": 7.49
+  },
+  "SHFSV18": {
+    "series": "SHF",
+    "number": "SV18",
+    "cardName": "Grillepattes",
+    "avgPrice": 5.17
+  },
+  "SHFSV19": {
+    "series": "SHF",
+    "number": "SV19",
+    "cardName": "Scolocendre",
+    "avgPrice": 9.63
+  },
+  "SHFSV20": {
+    "series": "SHF",
+    "number": "SV20",
+    "cardName": "Galarian Mr. Mime",
+    "avgPrice": 4.55
+  },
+  "SHFSV21": {
+    "series": "SHF",
+    "number": "SV21",
+    "cardName": "M. Glaquette de Galar",
+    "avgPrice": 1.91
+  },
+  "SHFSV22": {
+    "series": "SHF",
+    "number": "SV22",
+    "cardName": "Suicune",
+    "avgPrice": 42.99
+  },
+  "SHFSV23": {
+    "series": "SHF",
+    "number": "SV23",
+    "cardName": "Darumarond de Galar",
+    "avgPrice": 7.66
+  },
+  "SHFSV24": {
+    "series": "SHF",
+    "number": "SV24",
+    "cardName": "Darumacho de Galar",
+    "avgPrice": 6.74
+  },
+  "SHFSV25": {
+    "series": "SHF",
+    "number": "SV25",
+    "cardName": "Larméléon",
+    "avgPrice": 2.62
+  },
+  "SHFSV26": {
+    "series": "SHF",
+    "number": "SV26",
+    "cardName": "Arrozard",
+    "avgPrice": 6.62
+  },
+  "SHFSV27": {
+    "series": "SHF",
+    "number": "SV27",
+    "cardName": "Lézargus",
+    "avgPrice": 7.62
+  },
+  "SHFSV28": {
+    "series": "SHF",
+    "number": "SV28",
+    "cardName": "Khélocrok",
+    "avgPrice": 6.15
+  },
+  "SHFSV29": {
+    "series": "SHF",
+    "number": "SV29",
+    "cardName": "Torgamord",
+    "avgPrice": 5.24
+  },
+  "SHFSV30": {
+    "series": "SHF",
+    "number": "SV30",
+    "cardName": "Nigosier",
+    "avgPrice": 1.89
+  },
+  "SHFSV31": {
+    "series": "SHF",
+    "number": "SV31",
+    "cardName": "Embrochet",
+    "avgPrice": 5.0
+  },
+  "SHFSV32": {
+    "series": "SHF",
+    "number": "SV32",
+    "cardName": "Hastacuda",
+    "avgPrice": 4.22
+  },
+  "SHFSV33": {
+    "series": "SHF",
+    "number": "SV33",
+    "cardName": "Frissonille",
+    "avgPrice": 1.98
+  },
+  "SHFSV34": {
+    "series": "SHF",
+    "number": "SV34",
+    "cardName": "Beldeneige",
+    "avgPrice": 4.24
+  },
+  "SHFSV35": {
+    "series": "SHF",
+    "number": "SV35",
+    "cardName": "Bekaglaçon",
+    "avgPrice": 6.21
+  },
+  "SHFSV36": {
+    "series": "SHF",
+    "number": "SV36",
+    "cardName": "Hydragon",
+    "avgPrice": 5.5
+  },
+  "SHFSV37": {
+    "series": "SHF",
+    "number": "SV37",
+    "cardName": "Hydragla",
+    "avgPrice": 6.13
+  },
+  "SHFSV38": {
+    "series": "SHF",
+    "number": "SV38",
+    "cardName": "Motisma",
+    "avgPrice": 5.96
+  },
+  "SHFSV39": {
+    "series": "SHF",
+    "number": "SV39",
+    "cardName": "Voltoutou",
+    "avgPrice": 9.83
+  },
+  "SHFSV40": {
+    "series": "SHF",
+    "number": "SV40",
+    "cardName": "Fulgudog",
+    "avgPrice": 7.97
+  },
+  "SHFSV41": {
+    "series": "SHF",
+    "number": "SV41",
+    "cardName": "Toxizap",
+    "avgPrice": 5.5
+  },
+  "SHFSV42": {
+    "series": "SHF",
+    "number": "SV42",
+    "cardName": "Salarsen",
+    "avgPrice": 2.96
+  },
+  "SHFSV43": {
+    "series": "SHF",
+    "number": "SV43",
+    "cardName": "Wattapik",
+    "avgPrice": 4.88
+  },
+  "SHFSV44": {
+    "series": "SHF",
+    "number": "SV44",
+    "cardName": "Morpeko",
+    "avgPrice": 13.25
+  },
+  "SHFSV45": {
+    "series": "SHF",
+    "number": "SV45",
+    "cardName": "Galvagon",
+    "avgPrice": 7.66
+  },
+  "SHFSV46": {
+    "series": "SHF",
+    "number": "SV46",
+    "cardName": "Galvagla",
+    "avgPrice": 9.67
+  },
+  "SHFSV47": {
+    "series": "SHF",
+    "number": "SV47",
+    "cardName": "Ponyta de Galar",
+    "avgPrice": 12.71
+  },
+  "SHFSV48": {
+    "series": "SHF",
+    "number": "SV48",
+    "cardName": "Galopa de Galar",
+    "avgPrice": 10.25
+  },
+  "SHFSV49": {
+    "series": "SHF",
+    "number": "SV49",
+    "cardName": "Galarian Corsola",
+    "avgPrice": 6.63
+  },
+  "SHFSV51": {
+    "series": "SHF",
+    "number": "SV51",
+    "cardName": "Dedenne",
+    "avgPrice": 3.0
+  },
+  "SHFSV52": {
+    "series": "SHF",
+    "number": "SV52",
+    "cardName": "Théffroi",
+    "avgPrice": 4.73
+  },
+  "SHFSV53": {
+    "series": "SHF",
+    "number": "SV53",
+    "cardName": "Polthégeist",
+    "avgPrice": 1.89
+  },
+  "SHFSV54": {
+    "series": "SHF",
+    "number": "SV54",
+    "cardName": "Bibichut",
+    "avgPrice": 6.0
+  },
+  "SHFSV55": {
+    "series": "SHF",
+    "number": "SV55",
+    "cardName": "Chapotus",
+    "avgPrice": 6.88
+  },
+  "SHFSV56": {
+    "series": "SHF",
+    "number": "SV56",
+    "cardName": "Sorcilence",
+    "avgPrice": 8.47
+  },
+  "SHFSV58": {
+    "series": "SHF",
+    "number": "SV58",
+    "cardName": "Charmilly",
+    "avgPrice": 8.66
+  },
+  "SHFSV59": {
+    "series": "SHF",
+    "number": "SV59",
+    "cardName": "Wimessir",
+    "avgPrice": 4.93
+  },
+  "SHFSV60": {
+    "series": "SHF",
+    "number": "SV60",
+    "cardName": "Destinées Radieuses",
+    "avgPrice": 0.31
+  },
+  "SHFSV61": {
+    "series": "SHF",
+    "number": "SV61",
+    "cardName": "Dispareptil",
+    "avgPrice": 7.47
+  },
+  "SHFSV62": {
+    "series": "SHF",
+    "number": "SV62",
+    "cardName": "Lanssorien",
+    "avgPrice": 4.18
+  },
+  "SHFSV63": {
+    "series": "SHF",
+    "number": "SV63",
+    "cardName": "Galarian Farfetch'd",
+    "avgPrice": 7.3
+  },
+  "SHFSV64": {
+    "series": "SHF",
+    "number": "SV64",
+    "cardName": "Palarticho de Galar",
+    "avgPrice": 2.73
+  },
+  "SHFSV65": {
+    "series": "SHF",
+    "number": "SV65",
+    "cardName": "Tutafeh de Galar",
+    "avgPrice": 6.22
+  },
+  "SHFSV66": {
+    "series": "SHF",
+    "number": "SV66",
+    "cardName": "Tutétékri de Galar",
+    "avgPrice": 6.66
+  },
+  "SHFSV67": {
+    "series": "SHF",
+    "number": "SV67",
+    "cardName": "Charbi",
+    "avgPrice": 4.75
+  },
+  "SHFSV68": {
+    "series": "SHF",
+    "number": "SV68",
+    "cardName": "Wagomine",
+    "avgPrice": 3.99
+  },
+  "SHFSV69": {
+    "series": "SHF",
+    "number": "SV69",
+    "cardName": "Monthracite",
+    "avgPrice": 7.79
+  },
+  "SHFSV70": {
+    "series": "SHF",
+    "number": "SV70",
+    "cardName": "Dunaja",
+    "avgPrice": 3.25
+  },
+  "SHFSV71": {
+    "series": "SHF",
+    "number": "SV71",
+    "cardName": "Dunaconda",
+    "avgPrice": 6.5
+  },
+  "SHFSV73": {
+    "series": "SHF",
+    "number": "SV73",
+    "cardName": "Krakos",
+    "avgPrice": 6.35
+  },
+  "SHFSV74": {
+    "series": "SHF",
+    "number": "SV74",
+    "cardName": "Hexadron",
+    "avgPrice": 2.23
+  },
+  "SHFSV75": {
+    "series": "SHF",
+    "number": "SV75",
+    "cardName": "Dolman",
+    "avgPrice": 5.94
+  },
+  "SHFSV77": {
+    "series": "SHF",
+    "number": "SV77",
+    "cardName": "Galarian Weezing",
+    "avgPrice": 12.0
+  },
+  "SHFSV78": {
+    "series": "SHF",
+    "number": "SV78",
+    "cardName": "Zigzaton de Galar",
+    "avgPrice": 2.56
+  },
+  "SHFSV79": {
+    "series": "SHF",
+    "number": "SV79",
+    "cardName": "Linéon de Galar",
+    "avgPrice": 5.54
+  },
+  "SHFSV80": {
+    "series": "SHF",
+    "number": "SV80",
+    "cardName": "Ixon de Galar",
+    "avgPrice": 7.6
+  },
+  "SHFSV81": {
+    "series": "SHF",
+    "number": "SV81",
+    "cardName": "Goupilou",
+    "avgPrice": 6.97
+  },
+  "SHFSV82": {
+    "series": "SHF",
+    "number": "SV82",
+    "cardName": "Roublenard",
+    "avgPrice": 7.28
+  },
+  "SHFSV83": {
+    "series": "SHF",
+    "number": "SV83",
+    "cardName": "Grimalin",
+    "avgPrice": 5.7
+  },
+  "SHFSV84": {
+    "series": "SHF",
+    "number": "SV84",
+    "cardName": "Fourbelin",
+    "avgPrice": 6.1
+  },
+  "SHFSV85": {
+    "series": "SHF",
+    "number": "SV85",
+    "cardName": "Angoliath",
+    "avgPrice": 7.45
+  },
+  "SHFSV86": {
+    "series": "SHF",
+    "number": "SV86",
+    "cardName": "Galarian Meowth",
+    "avgPrice": 5.0
+  },
+  "SHFSV87": {
+    "series": "SHF",
+    "number": "SV87",
+    "cardName": "Berserkatt de Galar",
+    "avgPrice": 5.32
+  },
+  "SHFSV88": {
+    "series": "SHF",
+    "number": "SV88",
+    "cardName": "Limonde de Galar",
+    "avgPrice": 3.25
+  },
+  "SHFSV89": {
+    "series": "SHF",
+    "number": "SV89",
+    "cardName": "Corvaillus",
+    "avgPrice": 2.49
+  },
+  "SHFSV90": {
+    "series": "SHF",
+    "number": "SV90",
+    "cardName": "Charibari",
+    "avgPrice": 7.11
+  },
+  "SHFSV91": {
+    "series": "SHF",
+    "number": "SV91",
+    "cardName": "Pachyradjah",
+    "avgPrice": 3.54
+  },
+  "SHFSV92": {
+    "series": "SHF",
+    "number": "SV92",
+    "cardName": "Duraludon",
+    "avgPrice": 7.0
+  },
+  "SHFSV93": {
+    "series": "SHF",
+    "number": "SV93",
+    "cardName": "Chinchidou",
+    "avgPrice": 7.31
+  },
+  "SHFSV94": {
+    "series": "SHF",
+    "number": "SV94",
+    "cardName": "Pashmilla",
+    "avgPrice": 7.75
+  },
+  "SHFSV95": {
+    "series": "SHF",
+    "number": "SV95",
+    "cardName": "Couaneton",
+    "avgPrice": 4.96
+  },
+  "SHFSV97": {
+    "series": "SHF",
+    "number": "SV97",
+    "cardName": "Sapereau",
+    "avgPrice": 2.42
+  },
+  "SHFSV98": {
+    "series": "SHF",
+    "number": "SV98",
+    "cardName": "Gouroutan",
+    "avgPrice": 5.25
+  },
+  "SHFSV99": {
+    "series": "SHF",
+    "number": "SV99",
+    "cardName": "Rongourmand",
+    "avgPrice": 7.56
+  },
+  "SHFSV100": {
+    "series": "SHF",
+    "number": "SV100",
+    "cardName": "Rongrigou",
+    "avgPrice": 4.63
+  },
+  "SHFSV101": {
+    "series": "SHF",
+    "number": "SV101",
+    "cardName": "Minisange",
+    "avgPrice": 6.32
+  },
+  "SHFSV102": {
+    "series": "SHF",
+    "number": "SV102",
+    "cardName": "Bleuseille",
+    "avgPrice": 5.0
+  },
+  "SHFSV103": {
+    "series": "SHF",
+    "number": "SV103",
+    "cardName": "Moumouton",
+    "avgPrice": 3.75
+  },
+  "SHFSV104": {
+    "series": "SHF",
+    "number": "SV104",
+    "cardName": "Moumouflon",
+    "avgPrice": 5.47
+  },
+  "SHFSV105": {
+    "series": "SHF",
+    "number": "SV105",
+    "cardName": "Gorythmic V",
+    "avgPrice": 2.8
+  },
+  "SHFSV106": {
+    "series": "SHF",
+    "number": "SV106",
+    "cardName": "Gorythmic VMAX",
+    "avgPrice": 5.5
+  },
+  "SHFSV107": {
+    "series": "SHF",
+    "number": "SV107",
+    "cardName": "Dracaufeu VMAX",
+    "avgPrice": 227.5
+  },
+  "SHFSV108": {
+    "series": "SHF",
+    "number": "SV108",
+    "cardName": "Scolocendre V",
+    "avgPrice": 2.17
+  },
+  "SHFSV109": {
+    "series": "SHF",
+    "number": "SV109",
+    "cardName": "Scolocendre VMAX",
+    "avgPrice": 4.0
+  },
+  "SHFSV110": {
+    "series": "SHF",
+    "number": "SV110",
+    "cardName": "Lokhlass V",
+    "avgPrice": 6.47
+  },
+  "SHFSV111": {
+    "series": "SHF",
+    "number": "SV111",
+    "cardName": "Lapras VMAX",
+    "avgPrice": 9.07
+  },
+  "SHFSV112": {
+    "series": "SHF",
+    "number": "SV112",
+    "cardName": "Salarsen V",
+    "avgPrice": 2.39
+  },
+  "SHFSV113": {
+    "series": "SHF",
+    "number": "SV113",
+    "cardName": "Salarsen VMAX",
+    "avgPrice": 5.62
+  },
+  "SHFSV114": {
+    "series": "SHF",
+    "number": "SV114",
+    "cardName": "Wimessir V",
+    "avgPrice": 1.93
+  },
+  "SHFSV115": {
+    "series": "SHF",
+    "number": "SV115",
+    "cardName": "Hexadron V",
+    "avgPrice": 2.99
+  },
+  "SHFSV116": {
+    "series": "SHF",
+    "number": "SV116",
+    "cardName": "Angoliath V",
+    "avgPrice": 3.62
+  },
+  "SHFSV117": {
+    "series": "SHF",
+    "number": "SV117",
+    "cardName": "Angoliath VMAX",
+    "avgPrice": 6.69
+  },
+  "SHFSV118": {
+    "series": "SHF",
+    "number": "SV118",
+    "cardName": "Ditto V",
+    "avgPrice": 4.0
+  },
+  "SHFSV119": {
+    "series": "SHF",
+    "number": "SV119",
+    "cardName": "Ditto VMAX",
+    "avgPrice": 7.2
+  },
+  "SHFSV120": {
+    "series": "SHF",
+    "number": "SV120",
+    "cardName": "Moumouflon V",
+    "avgPrice": 2.47
+  },
+  "SHFSV121": {
+    "series": "SHF",
+    "number": "SV121",
+    "cardName": "Éthernatos V",
+    "avgPrice": 9.93
+  },
+  "SHFSV122": {
+    "series": "SHF",
+    "number": "SV122",
+    "cardName": "Éthernatos VMAX",
+    "avgPrice": 9.95
+  },
+  "VIV009": {
+    "series": "VIV",
+    "number": "009",
+    "cardName": "Celebi",
+    "avgPrice": 17.74
+  },
+  "VIV020": {
+    "series": "VIV",
+    "number": "020",
+    "cardName": "Astronelle V",
+    "avgPrice": 1.18
+  },
+  "VIV021": {
+    "series": "VIV",
+    "number": "021",
+    "cardName": "Astronelle VMAX",
+    "avgPrice": 3.0
+  },
+  "VIV022": {
+    "series": "VIV",
+    "number": "022",
+    "cardName": "Voltage Éclatant",
+    "avgPrice": 0.86
+  },
+  "VIV029": {
+    "series": "VIV",
+    "number": "029",
+    "cardName": "Flambusard V",
+    "avgPrice": 1.66
+  },
+  "VIV036": {
+    "series": "VIV",
+    "number": "036",
+    "cardName": "Darumacho de Galar V",
+    "avgPrice": 1.45
+  },
+  "VIV037": {
+    "series": "VIV",
+    "number": "037",
+    "cardName": "Darumacho de Galar VMAX",
+    "avgPrice": 2.25
+  },
+  "VIV043": {
+    "series": "VIV",
+    "number": "043",
+    "cardName": "Pikachu V",
+    "avgPrice": 3.87
+  },
+  "VIV044": {
+    "series": "VIV",
+    "number": "044",
+    "cardName": "Pikachu VMAX",
+    "avgPrice": 17.06
+  },
+  "VIV049": {
+    "series": "VIV",
+    "number": "049",
+    "cardName": "Ampharos V",
+    "avgPrice": 2.48
+  },
+  "VIV050": {
+    "series": "VIV",
+    "number": "050",
+    "cardName": "Raikou",
+    "avgPrice": 17.5
+  },
+  "VIV082": {
+    "series": "VIV",
+    "number": "082",
+    "cardName": "Zacian",
+    "avgPrice": 11.0
+  },
+  "VIV098": {
+    "series": "VIV",
+    "number": "098",
+    "cardName": "Monthracite V",
+    "avgPrice": 1.47
+  },
+  "VIV099": {
+    "series": "VIV",
+    "number": "099",
+    "cardName": "Monthracite VMAX",
+    "avgPrice": 2.49
+  },
+  "VIV102": {
+    "series": "VIV",
+    "number": "102",
+    "cardName": "Zamazenta",
+    "avgPrice": 9.95
+  },
+  "VIV106": {
+    "series": "VIV",
+    "number": "106",
+    "cardName": "Drapion V",
+    "avgPrice": 0.97
+  },
+  "VIV115": {
+    "series": "VIV",
+    "number": "115",
+    "cardName": "Steelix V",
+    "avgPrice": 2.0
+  },
+  "VIV119": {
+    "series": "VIV",
+    "number": "119",
+    "cardName": "Jirachi",
+    "avgPrice": 10.75
+  },
+  "VIV126": {
+    "series": "VIV",
+    "number": "126",
+    "cardName": "Exagide V",
+    "avgPrice": 1.51
+  },
+  "VIV127": {
+    "series": "VIV",
+    "number": "127",
+    "cardName": "Exagide VMAX",
+    "avgPrice": 1.75
+  },
+  "VIV140": {
+    "series": "VIV",
+    "number": "140",
+    "cardName": "Togekiss V",
+    "avgPrice": 1.95
+  },
+  "VIV141": {
+    "series": "VIV",
+    "number": "141",
+    "cardName": "Togekiss VMAX",
+    "avgPrice": 3.16
+  },
+  "VIV167": {
+    "series": "VIV",
+    "number": "167",
+    "cardName": "Zarude V",
+    "avgPrice": 10.37
+  },
+  "VIV168": {
+    "series": "VIV",
+    "number": "168",
+    "cardName": "Flambusard V",
+    "avgPrice": 14.25
+  },
+  "VIV169": {
+    "series": "VIV",
+    "number": "169",
+    "cardName": "Darumacho de Galar V",
+    "avgPrice": 7.25
+  },
+  "VIV170": {
+    "series": "VIV",
+    "number": "170",
+    "cardName": "Pikachu V",
+    "avgPrice": 71.67
+  },
+  "VIV171": {
+    "series": "VIV",
+    "number": "171",
+    "cardName": "Ampharos V",
+    "avgPrice": 13.75
+  },
+  "VIV172": {
+    "series": "VIV",
+    "number": "172",
+    "cardName": "Alakazam V",
+    "avgPrice": 9.47
+  },
+  "VIV173": {
+    "series": "VIV",
+    "number": "173",
+    "cardName": "Monthracite V",
+    "avgPrice": 9.25
+  },
+  "VIV174": {
+    "series": "VIV",
+    "number": "174",
+    "cardName": "Palarticho de Galar V",
+    "avgPrice": 4.5
+  },
+  "VIV175": {
+    "series": "VIV",
+    "number": "175",
+    "cardName": "Drapion V",
+    "avgPrice": 9.0
+  },
+  "VIV176": {
+    "series": "VIV",
+    "number": "176",
+    "cardName": "Steelix V",
+    "avgPrice": 14.75
+  },
+  "VIV177": {
+    "series": "VIV",
+    "number": "177",
+    "cardName": "Exagide V",
+    "avgPrice": 8.25
+  },
+  "VIV178": {
+    "series": "VIV",
+    "number": "178",
+    "cardName": "Togekiss V",
+    "avgPrice": 9.62
+  },
+  "VIV179": {
+    "series": "VIV",
+    "number": "179",
+    "cardName": "Alistair",
+    "avgPrice": 10.0
+  },
+  "VIV180": {
+    "series": "VIV",
+    "number": "180",
+    "cardName": "Faïza",
+    "avgPrice": 14.16
+  },
+  "VIV181": {
+    "series": "VIV",
+    "number": "181",
+    "cardName": "Canon",
+    "avgPrice": 13.98
+  },
+  "VIV182": {
+    "series": "VIV",
+    "number": "182",
+    "cardName": "Tarak",
+    "avgPrice": 21.72
+  },
+  "VIV184": {
+    "series": "VIV",
+    "number": "184",
+    "cardName": "Sally",
+    "avgPrice": 8.82
+  },
+  "VIV185": {
+    "series": "VIV",
+    "number": "185",
+    "cardName": "Dame du Centre Pokémon",
+    "avgPrice": 27.22
+  },
+  "VIV186": {
+    "series": "VIV",
+    "number": "186",
+    "cardName": "Astronelle VMAX",
+    "avgPrice": 13.96
+  },
+  "VIV187": {
+    "series": "VIV",
+    "number": "187",
+    "cardName": "Darumacho de Galar VMAX",
+    "avgPrice": 17.45
+  },
+  "VIV188": {
+    "series": "VIV",
+    "number": "188",
+    "cardName": "Pikachu VMAX",
+    "avgPrice": 239.97
+  },
+  "VIV189": {
+    "series": "VIV",
+    "number": "189",
+    "cardName": "Monthracite VMAX",
+    "avgPrice": 19.67
+  },
+  "VIV190": {
+    "series": "VIV",
+    "number": "190",
+    "cardName": "Exagide VMAX",
+    "avgPrice": 14.83
+  },
+  "VIV191": {
+    "series": "VIV",
+    "number": "191",
+    "cardName": "Togekiss VMAX",
+    "avgPrice": 13.47
+  },
+  "VIV192": {
+    "series": "VIV",
+    "number": "192",
+    "cardName": "Alistair",
+    "avgPrice": 10.92
+  },
+  "VIV193": {
+    "series": "VIV",
+    "number": "193",
+    "cardName": "Faïza",
+    "avgPrice": 13.97
+  },
+  "VIV194": {
+    "series": "VIV",
+    "number": "194",
+    "cardName": "Canon",
+    "avgPrice": 12.85
+  },
+  "VIV195": {
+    "series": "VIV",
+    "number": "195",
+    "cardName": "Tarak",
+    "avgPrice": 15.97
+  },
+  "VIV196": {
+    "series": "VIV",
+    "number": "196",
+    "cardName": "Donna",
+    "avgPrice": 18.45
+  },
+  "VIV197": {
+    "series": "VIV",
+    "number": "197",
+    "cardName": "Sally",
+    "avgPrice": 9.97
+  },
+  "VIV198": {
+    "series": "VIV",
+    "number": "198",
+    "cardName": "Ixon de Galar",
+    "avgPrice": 14.96
+  },
+  "VIV199": {
+    "series": "VIV",
+    "number": "199",
+    "cardName": "Gouroutan",
+    "avgPrice": 11.92
+  },
+  "VIV200": {
+    "series": "VIV",
+    "number": "200",
+    "cardName": "Cape d'Endurance",
+    "avgPrice": 4.9
+  },
+  "VIV201": {
+    "series": "VIV",
+    "number": "201",
+    "cardName": "Médaille du Héros",
+    "avgPrice": 7.29
+  },
+  "VIV202": {
+    "series": "VIV",
+    "number": "202",
+    "cardName": "Capsule Mémoire",
+    "avgPrice": 9.5
+  },
+  "VIV203": {
+    "series": "VIV",
+    "number": "203",
+    "cardName": "Viseur Téléscopique",
+    "avgPrice": 6.63
+  },
+  "SWSH201": {
+    "series": "SWSH",
+    "number": "201",
+    "cardName": "Mentali V",
+    "avgPrice": 2.1
+  },
+  "SWSH245": {
+    "series": "SWSH",
+    "number": "245",
+    "cardName": "Cradopaud",
+    "avgPrice": 0.0
+  },
+  "MEW141": {
+    "series": "MEW",
+    "number": "141",
+    "cardName": "Kabutops",
+    "avgPrice": 0.03
+  },
+  "SWSH204": {
+    "series": "SWSH",
+    "number": "204",
+    "cardName": "Arceus V",
+    "avgPrice": 7.92
+  },
+  "FAV_PIKACHU081": {
+    "series": "FAV_Pikachu",
+    "number": "081",
+    "cardName": "Pikachu Lv.15",
+    "avgPrice": 150.0
+  },
+  "SWSH160": {
+    "series": "SWSH",
+    "number": "160",
+    "cardName": "Mewtwo V-UNION",
+    "avgPrice": 17.5
+  },
+  "MEP011": {
+    "series": "MEP",
+    "number": "011",
+    "cardName": "Mega Latias ex",
+    "avgPrice": 0.11
+  },
+  "CPA001": {
+    "series": "CPA",
+    "number": "001",
+    "cardName": "Venusaur V",
+    "avgPrice": 6.06
+  },
+  "CPA005": {
+    "series": "CPA",
+    "number": "005",
+    "cardName": "Blancoton V",
+    "avgPrice": 1.46
+  },
+  "CPA008": {
+    "series": "CPA",
+    "number": "008",
+    "cardName": "Félinferno V",
+    "avgPrice": 3.46
+  },
+  "CPA013": {
+    "series": "CPA",
+    "number": "013",
+    "cardName": "Wailord V",
+    "avgPrice": 2.03
+  },
+  "CPA014": {
+    "series": "CPA",
+    "number": "014",
+    "cardName": "Torgamord V",
+    "avgPrice": 1.99
+  },
+  "CPA015": {
+    "series": "CPA",
+    "number": "015",
+    "cardName": "Torgamord VMAX",
+    "avgPrice": 4.8
+  },
+  "CPA016": {
+    "series": "CPA",
+    "number": "016",
+    "cardName": "Gardevoir V",
+    "avgPrice": 1.72
+  },
+  "CPA017": {
+    "series": "CPA",
+    "number": "017",
+    "cardName": "Gardevoir VMAX",
+    "avgPrice": 3.64
+  },
+  "CPA021": {
+    "series": "CPA",
+    "number": "021",
+    "cardName": "Corayôme de Galar V",
+    "avgPrice": 1.5
+  },
+  "CPA022": {
+    "series": "CPA",
+    "number": "022",
+    "cardName": "Charmilly V",
+    "avgPrice": 2.11
+  },
+  "CPA023": {
+    "series": "CPA",
+    "number": "023",
+    "cardName": "Charmilly VMAX",
+    "avgPrice": 6.33
+  },
+  "CPA027": {
+    "series": "CPA",
+    "number": "027",
+    "cardName": "Lucario V",
+    "avgPrice": 2.12
+  },
+  "CPA032": {
+    "series": "CPA",
+    "number": "032",
+    "cardName": "Krakos V",
+    "avgPrice": 1.48
+  },
+  "CPA047": {
+    "series": "CPA",
+    "number": "047",
+    "cardName": "Duralugon V",
+    "avgPrice": 1.56
+  },
+  "CPA069": {
+    "series": "CPA",
+    "number": "069",
+    "cardName": "Torgamord V",
+    "avgPrice": 1.53
+  },
+  "CPA070": {
+    "series": "CPA",
+    "number": "070",
+    "cardName": "Gardevoir V",
+    "avgPrice": 6.49
+  },
+  "CPA071": {
+    "series": "CPA",
+    "number": "071",
+    "cardName": "Corayôme de Galar V",
+    "avgPrice": 3.86
+  },
+  "CPA072": {
+    "series": "CPA",
+    "number": "072",
+    "cardName": "Krakos V",
+    "avgPrice": 2.96
+  },
+  "CPA073": {
+    "series": "CPA",
+    "number": "073",
+    "cardName": "Nabil",
+    "avgPrice": 2.91
+  },
+  "CPA074": {
+    "series": "CPA",
+    "number": "074",
+    "cardName": "Dracaufeu VMAX",
+    "avgPrice": 241.66
+  },
+  "CPA075": {
+    "series": "CPA",
+    "number": "075",
+    "cardName": "Torgamord VMAX",
+    "avgPrice": 10.83
+  },
+  "CPA076": {
+    "series": "CPA",
+    "number": "076",
+    "cardName": "Gardevoir VMAX",
+    "avgPrice": 27.92
+  },
+  "CPA077": {
+    "series": "CPA",
+    "number": "077",
+    "cardName": "Kabu",
+    "avgPrice": 6.16
+  },
+  "CPA078": {
+    "series": "CPA",
+    "number": "078",
+    "cardName": "Peterson",
+    "avgPrice": 9.98
+  },
+  "CPA079": {
+    "series": "CPA",
+    "number": "079",
+    "cardName": "Dracaufeu V",
+    "avgPrice": 299.98
+  },
+  "CPA080": {
+    "series": "CPA",
+    "number": "080",
+    "cardName": "Conserve Douteuse",
+    "avgPrice": 3.0
+  },
+  "DAA001": {
+    "series": "DAA",
+    "number": "001",
+    "cardName": "Butterfree V",
+    "avgPrice": 2.62
+  },
+  "DAA002": {
+    "series": "DAA",
+    "number": "002",
+    "cardName": "Butterfree VMAX",
+    "avgPrice": 5.87
+  },
+  "DAA019": {
+    "series": "DAA",
+    "number": "019",
+    "cardName": "Dracaufeu V",
+    "avgPrice": 10.0
+  },
+  "DAA021": {
+    "series": "DAA",
+    "number": "021",
+    "cardName": "Houndoom V",
+    "avgPrice": 2.98
+  },
+  "DAA033": {
+    "series": "DAA",
+    "number": "033",
+    "cardName": "Scolocendre V",
+    "avgPrice": 1.45
+  },
+  "DAA034": {
+    "series": "DAA",
+    "number": "034",
+    "cardName": "Scolocendre VMAX",
+    "avgPrice": 2.75
+  },
+  "DAA060": {
+    "series": "DAA",
+    "number": "060",
+    "cardName": "Lucanon V",
+    "avgPrice": 1.27
+  },
+  "DAA069": {
+    "series": "DAA",
+    "number": "069",
+    "cardName": "Mew V",
+    "avgPrice": 2.95
+  },
+  "DAA095": {
+    "series": "DAA",
+    "number": "095",
+    "cardName": "Rhinastoc V",
+    "avgPrice": 1.9
+  },
+  "DAA099": {
+    "series": "DAA",
+    "number": "099",
+    "cardName": "Galarian Slowbro V",
+    "avgPrice": 0.97
+  },
+  "DAA104": {
+    "series": "DAA",
+    "number": "104",
+    "cardName": "Nostenfer V",
+    "avgPrice": 1.86
+  },
+  "DAA114": {
+    "series": "DAA",
+    "number": "114",
+    "cardName": "Angoliath V",
+    "avgPrice": 2.0
+  },
+  "DAA115": {
+    "series": "DAA",
+    "number": "115",
+    "cardName": "Angoliath VMAX",
+    "avgPrice": 4.61
+  },
+  "DAA117": {
+    "series": "DAA",
+    "number": "117",
+    "cardName": "Éthernatos VMAX",
+    "avgPrice": 5.33
+  },
+  "DAA118": {
+    "series": "DAA",
+    "number": "118",
+    "cardName": "Scizor V",
+    "avgPrice": 3.06
+  },
+  "DAA119": {
+    "series": "DAA",
+    "number": "119",
+    "cardName": "Scizor VMAX",
+    "avgPrice": 5.62
+  },
+  "DAA128": {
+    "series": "DAA",
+    "number": "128",
+    "cardName": "Limonde de Galar V",
+    "avgPrice": 1.47
+  },
+  "DAA143": {
+    "series": "DAA",
+    "number": "143",
+    "cardName": "Salamence V",
+    "avgPrice": 1.67
+  },
+  "DAA144": {
+    "series": "DAA",
+    "number": "144",
+    "cardName": "Salamence VMAX",
+    "avgPrice": 6.6
+  },
+  "DAA177": {
+    "series": "DAA",
+    "number": "177",
+    "cardName": "Butterfree V",
+    "avgPrice": 7.0
+  },
+  "DAA178": {
+    "series": "DAA",
+    "number": "178",
+    "cardName": "Houndoom V",
+    "avgPrice": 9.45
+  },
+  "DAA179": {
+    "series": "DAA",
+    "number": "179",
+    "cardName": "Scolocendre V",
+    "avgPrice": 4.62
+  },
+  "DAA180": {
+    "series": "DAA",
+    "number": "180",
+    "cardName": "Lucanon V",
+    "avgPrice": 3.66
+  },
+  "DAA181": {
+    "series": "DAA",
+    "number": "181",
+    "cardName": "Rhinastoc V",
+    "avgPrice": 5.97
+  },
+  "DAA182": {
+    "series": "DAA",
+    "number": "182",
+    "cardName": "Nostenfer V",
+    "avgPrice": 4.5
+  },
+  "DAA183": {
+    "series": "DAA",
+    "number": "183",
+    "cardName": "Scizor V",
+    "avgPrice": 7.83
+  },
+  "DAA184": {
+    "series": "DAA",
+    "number": "184",
+    "cardName": "Limonde de Galar V",
+    "avgPrice": 4.5
+  },
+  "DAA185": {
+    "series": "DAA",
+    "number": "185",
+    "cardName": "Salamence V",
+    "avgPrice": 10.0
+  },
+  "DAA186": {
+    "series": "DAA",
+    "number": "186",
+    "cardName": "Kabu",
+    "avgPrice": 4.33
+  },
+  "DAA187": {
+    "series": "DAA",
+    "number": "187",
+    "cardName": "Peterson",
+    "avgPrice": 5.0
+  },
+  "DAA188": {
+    "series": "DAA",
+    "number": "188",
+    "cardName": "Soins de l'Éleveur de Pokémon",
+    "avgPrice": 5.88
+  },
+  "DAA189": {
+    "series": "DAA",
+    "number": "189",
+    "cardName": "Shehroz",
+    "avgPrice": 3.69
+  },
+  "DAA190": {
+    "series": "DAA",
+    "number": "190",
+    "cardName": "Butterfree VMAX",
+    "avgPrice": 18.96
+  },
+  "DAA191": {
+    "series": "DAA",
+    "number": "191",
+    "cardName": "Scolocendre VMAX",
+    "avgPrice": 9.63
+  },
+  "DAA192": {
+    "series": "DAA",
+    "number": "192",
+    "cardName": "Éthernatos VMAX",
+    "avgPrice": 25.49
+  },
+  "DAA193": {
+    "series": "DAA",
+    "number": "193",
+    "cardName": "Scizor VMAX",
+    "avgPrice": 23.3
+  },
+  "DAA194": {
+    "series": "DAA",
+    "number": "194",
+    "cardName": "Salamence VMAX",
+    "avgPrice": 25.5
+  },
+  "DAA195": {
+    "series": "DAA",
+    "number": "195",
+    "cardName": "Soins de l'Éleveur de Pokémon",
+    "avgPrice": 8.0
+  },
+  "DAA196": {
+    "series": "DAA",
+    "number": "196",
+    "cardName": "Shehroz",
+    "avgPrice": 5.25
+  },
+  "DAA197": {
+    "series": "DAA",
+    "number": "197",
+    "cardName": "Gorythmic",
+    "avgPrice": 22.33
+  },
+  "DAA198": {
+    "series": "DAA",
+    "number": "198",
+    "cardName": "Monthracite",
+    "avgPrice": 15.97
+  },
+  "DAA199": {
+    "series": "DAA",
+    "number": "199",
+    "cardName": "Ombrelle Géante",
+    "avgPrice": 7.75
+  },
+  "DAA200": {
+    "series": "DAA",
+    "number": "200",
+    "cardName": "Fortifiant Turbo",
+    "avgPrice": 8.99
+  },
+  "DAA201": {
+    "series": "DAA",
+    "number": "201",
+    "cardName": "Énergie Capture",
+    "avgPrice": 8.83
+  },
+  "RCL017": {
+    "series": "RCL",
+    "number": "017",
+    "cardName": "Gorythmic V",
+    "avgPrice": 1.4
+  },
+  "RCL018": {
+    "series": "RCL",
+    "number": "018",
+    "cardName": "Gorythmic VMAX",
+    "avgPrice": 4.0
+  },
+  "RCL019": {
+    "series": "RCL",
+    "number": "019",
+    "cardName": "Blancoton V",
+    "avgPrice": 1.12
+  },
+  "RCL026": {
+    "series": "RCL",
+    "number": "026",
+    "cardName": "Ninetales V",
+    "avgPrice": 2.0
+  },
+  "RCL035": {
+    "series": "RCL",
+    "number": "035",
+    "cardName": "Pyrobut V",
+    "avgPrice": 2.12
+  },
+  "RCL036": {
+    "series": "RCL",
+    "number": "036",
+    "cardName": "Pyrobut VMAX",
+    "avgPrice": 5.25
+  },
+  "RCL043": {
+    "series": "RCL",
+    "number": "043",
+    "cardName": "Milotic V",
+    "avgPrice": 5.0
+  },
+  "RCL049": {
+    "series": "RCL",
+    "number": "049",
+    "cardName": "Lézargus V",
+    "avgPrice": 1.8
+  },
+  "RCL050": {
+    "series": "RCL",
+    "number": "050",
+    "cardName": "Lézargus VMAX",
+    "avgPrice": 3.23
+  },
+  "RCL055": {
+    "series": "RCL",
+    "number": "055",
+    "cardName": "Bekaglaçon V",
+    "avgPrice": 1.78
+  },
+  "RCL067": {
+    "series": "RCL",
+    "number": "067",
+    "cardName": "Fulgudog V",
+    "avgPrice": 1.83
+  },
+  "RCL070": {
+    "series": "RCL",
+    "number": "070",
+    "cardName": "Salarsen V",
+    "avgPrice": 1.98
+  },
+  "RCL071": {
+    "series": "RCL",
+    "number": "071",
+    "cardName": "Salarsen VMAX",
+    "avgPrice": 6.5
+  },
+  "RCL072": {
+    "series": "RCL",
+    "number": "072",
+    "cardName": "Wattapik V",
+    "avgPrice": 1.36
+  },
+  "RCL092": {
+    "series": "RCL",
+    "number": "092",
+    "cardName": "Lanssorien V",
+    "avgPrice": 2.72
+  },
+  "RCL093": {
+    "series": "RCL",
+    "number": "093",
+    "cardName": "Lanssorien VMAX",
+    "avgPrice": 4.85
+  },
+  "RCL108": {
+    "series": "RCL",
+    "number": "108",
+    "cardName": "Dunaconda V",
+    "avgPrice": 1.62
+  },
+  "RCL110": {
+    "series": "RCL",
+    "number": "110",
+    "cardName": "Hexadron V",
+    "avgPrice": 2.04
+  },
+  "RCL121": {
+    "series": "RCL",
+    "number": "121",
+    "cardName": "Sepiatroce V",
+    "avgPrice": 1.84
+  },
+  "RCL122": {
+    "series": "RCL",
+    "number": "122",
+    "cardName": "Sepiatroce VMAX",
+    "avgPrice": 2.99
+  },
+  "RCL136": {
+    "series": "RCL",
+    "number": "136",
+    "cardName": "Pachyradjah V",
+    "avgPrice": 1.5
+  },
+  "RCL137": {
+    "series": "RCL",
+    "number": "137",
+    "cardName": "Pachyradjah VMAX",
+    "avgPrice": 7.0
+  },
+  "RCL153": {
+    "series": "RCL",
+    "number": "153",
+    "cardName": "Moumouflon V",
+    "avgPrice": 1.6
+  },
+  "RCL175": {
+    "series": "RCL",
+    "number": "175",
+    "cardName": "Gorythmic V",
+    "avgPrice": 6.75
+  },
+  "RCL176": {
+    "series": "RCL",
+    "number": "176",
+    "cardName": "Blancoton V",
+    "avgPrice": 7.5
+  },
+  "RCL177": {
+    "series": "RCL",
+    "number": "177",
+    "cardName": "Ninetales V",
+    "avgPrice": 41.98
+  },
+  "RCL178": {
+    "series": "RCL",
+    "number": "178",
+    "cardName": "Pyrobut V",
+    "avgPrice": 19.1
+  },
+  "RCL179": {
+    "series": "RCL",
+    "number": "179",
+    "cardName": "Milotic V",
+    "avgPrice": 26.44
+  },
+  "RCL180": {
+    "series": "RCL",
+    "number": "180",
+    "cardName": "Lézargus V",
+    "avgPrice": 9.5
+  },
+  "RCL181": {
+    "series": "RCL",
+    "number": "181",
+    "cardName": "Fulgudog V",
+    "avgPrice": 4.38
+  },
+  "RCL182": {
+    "series": "RCL",
+    "number": "182",
+    "cardName": "Salarsen V",
+    "avgPrice": 9.21
+  },
+  "RCL183": {
+    "series": "RCL",
+    "number": "183",
+    "cardName": "Lanssorien V",
+    "avgPrice": 12.62
+  },
+  "RCL184": {
+    "series": "RCL",
+    "number": "184",
+    "cardName": "Dunaconda V",
+    "avgPrice": 5.47
+  },
+  "RCL185": {
+    "series": "RCL",
+    "number": "185",
+    "cardName": "Hexadron V",
+    "avgPrice": 5.16
+  },
+  "RCL186": {
+    "series": "RCL",
+    "number": "186",
+    "cardName": "Sepiatroce V",
+    "avgPrice": 10.5
+  },
+  "RCL187": {
+    "series": "RCL",
+    "number": "187",
+    "cardName": "Pachyradjah V",
+    "avgPrice": 6.0
+  },
+  "RCL188": {
+    "series": "RCL",
+    "number": "188",
+    "cardName": "Moumouflon V",
+    "avgPrice": 7.38
+  },
+  "RCL189": {
+    "series": "RCL",
+    "number": "189",
+    "cardName": "Ordres du Boss - Giovanni",
+    "avgPrice": 49.5
+  },
+  "RCL190": {
+    "series": "RCL",
+    "number": "190",
+    "cardName": "Percy",
+    "avgPrice": 6.6
+  },
+  "RCL191": {
+    "series": "RCL",
+    "number": "191",
+    "cardName": "Liv",
+    "avgPrice": 13.62
+  },
+  "RCL193": {
+    "series": "RCL",
+    "number": "193",
+    "cardName": "Gorythmic VMAX",
+    "avgPrice": 18.72
+  },
+  "RCL194": {
+    "series": "RCL",
+    "number": "194",
+    "cardName": "Pyrobut VMAX",
+    "avgPrice": 21.24
+  },
+  "RCL197": {
+    "series": "RCL",
+    "number": "197",
+    "cardName": "Lanssorien VMAX",
+    "avgPrice": 22.59
+  },
+  "RCL198": {
+    "series": "RCL",
+    "number": "198",
+    "cardName": "Sepiatroce VMAX",
+    "avgPrice": 23.47
+  },
+  "RCL199": {
+    "series": "RCL",
+    "number": "199",
+    "cardName": "Pachyradjah VMAX",
+    "avgPrice": 13.47
+  },
+  "RCL200": {
+    "series": "RCL",
+    "number": "200",
+    "cardName": "Ordres du Boss - Giovanni",
+    "avgPrice": 50.0
+  },
+  "RCL201": {
+    "series": "RCL",
+    "number": "201",
+    "cardName": "Percy",
+    "avgPrice": 13.93
+  },
+  "RCL202": {
+    "series": "RCL",
+    "number": "202",
+    "cardName": "Liv",
+    "avgPrice": 14.44
+  },
+  "RCL203": {
+    "series": "RCL",
+    "number": "203",
+    "cardName": "Sonya",
+    "avgPrice": 20.99
+  },
+  "RCL204": {
+    "series": "RCL",
+    "number": "204",
+    "cardName": "Beldeneige",
+    "avgPrice": 25.47
+  },
+  "RCL205": {
+    "series": "RCL",
+    "number": "205",
+    "cardName": "Berserkatt de Galar",
+    "avgPrice": 24.73
+  },
+  "RCL206": {
+    "series": "RCL",
+    "number": "206",
+    "cardName": "Grande Amulette",
+    "avgPrice": 7.57
+  },
+  "RCL207": {
+    "series": "RCL",
+    "number": "207",
+    "cardName": "Épuisette de Rappel",
+    "avgPrice": 11.12
+  },
+  "RCL208": {
+    "series": "RCL",
+    "number": "208",
+    "cardName": "Arrache-Outil",
+    "avgPrice": 14.99
+  },
+  "RCL209": {
+    "series": "RCL",
+    "number": "209",
+    "cardName": "Énergie Jumelée",
+    "avgPrice": 9.25
+  },
+  "SSH001": {
+    "series": "SSH",
+    "number": "001",
+    "cardName": "Celebi V",
+    "avgPrice": 4.31
+  },
+  "SSH009": {
+    "series": "SSH",
+    "number": "009",
+    "cardName": "Sinistrail V",
+    "avgPrice": 1.8
+  },
+  "SSH024": {
+    "series": "SSH",
+    "number": "024",
+    "cardName": "Chartor V",
+    "avgPrice": 1.99
+  },
+  "SSH025": {
+    "series": "SSH",
+    "number": "025",
+    "cardName": "Victini V",
+    "avgPrice": 3.1
+  },
+  "SSH049": {
+    "series": "SSH",
+    "number": "049",
+    "cardName": "Lokhlass V",
+    "avgPrice": 1.76
+  },
+  "SSH050": {
+    "series": "SSH",
+    "number": "050",
+    "cardName": "Lapras VMAX",
+    "avgPrice": 9.77
+  },
+  "SSH053": {
+    "series": "SSH",
+    "number": "053",
+    "cardName": "Keldeo V",
+    "avgPrice": 1.73
+  },
+  "SSH072": {
+    "series": "SSH",
+    "number": "072",
+    "cardName": "Tokorico V",
+    "avgPrice": 2.0
+  },
+  "SSH079": {
+    "series": "SSH",
+    "number": "079",
+    "cardName": "Morpeko V",
+    "avgPrice": 2.0
+  },
+  "SSH080": {
+    "series": "SSH",
+    "number": "080",
+    "cardName": "Morpeko VMAX",
+    "avgPrice": 4.5
+  },
+  "SSH086": {
+    "series": "SSH",
+    "number": "086",
+    "cardName": "Qulbutoké V",
+    "avgPrice": 2.0
+  },
+  "SSH091": {
+    "series": "SSH",
+    "number": "091",
+    "cardName": "Wimessir V",
+    "avgPrice": 2.1
+  },
+  "SSH104": {
+    "series": "SSH",
+    "number": "104",
+    "cardName": "Regirock V",
+    "avgPrice": 2.0
+  },
+  "SSH115": {
+    "series": "SSH",
+    "number": "115",
+    "cardName": "Dolman V",
+    "avgPrice": 1.67
+  },
+  "SSH116": {
+    "series": "SSH",
+    "number": "116",
+    "cardName": "Dolman VMAX",
+    "avgPrice": 3.62
+  },
+  "SSH120": {
+    "series": "SSH",
+    "number": "120",
+    "cardName": "Ténéfix V",
+    "avgPrice": 3.63
+  },
+  "SSH138": {
+    "series": "SSH",
+    "number": "138",
+    "cardName": "Zacian V",
+    "avgPrice": 7.67
+  },
+  "SSH139": {
+    "series": "SSH",
+    "number": "139",
+    "cardName": "Zamazenta V",
+    "avgPrice": 2.4
+  },
+  "SSH141": {
+    "series": "SSH",
+    "number": "141",
+    "cardName": "Ronflex V",
+    "avgPrice": 2.0
+  },
+  "SSH142": {
+    "series": "SSH",
+    "number": "142",
+    "cardName": "Ronflex VMAX",
+    "avgPrice": 38.75
+  },
+  "SSH155": {
+    "series": "SSH",
+    "number": "155",
+    "cardName": "Nigosier V",
+    "avgPrice": 1.31
+  },
+  "SSH187": {
+    "series": "SSH",
+    "number": "187",
+    "cardName": "Sinistrail V",
+    "avgPrice": 5.75
+  },
+  "SSH188": {
+    "series": "SSH",
+    "number": "188",
+    "cardName": "Chartor V",
+    "avgPrice": 11.75
+  },
+  "SSH189": {
+    "series": "SSH",
+    "number": "189",
+    "cardName": "Lokhlass V",
+    "avgPrice": 11.38
+  },
+  "SSH190": {
+    "series": "SSH",
+    "number": "190",
+    "cardName": "Morpeko V",
+    "avgPrice": 10.75
+  },
+  "SSH191": {
+    "series": "SSH",
+    "number": "191",
+    "cardName": "Qulbutoké V",
+    "avgPrice": 9.47
+  },
+  "SSH192": {
+    "series": "SSH",
+    "number": "192",
+    "cardName": "Wimessir V",
+    "avgPrice": 6.48
+  },
+  "SSH193": {
+    "series": "SSH",
+    "number": "193",
+    "cardName": "Dolman V",
+    "avgPrice": 8.5
+  },
+  "SSH194": {
+    "series": "SSH",
+    "number": "194",
+    "cardName": "Ténéfix V",
+    "avgPrice": 10.34
+  },
+  "SSH195": {
+    "series": "SSH",
+    "number": "195",
+    "cardName": "Zacian V",
+    "avgPrice": 11.16
+  },
+  "SSH196": {
+    "series": "SSH",
+    "number": "196",
+    "cardName": "Zamazenta V",
+    "avgPrice": 11.97
+  },
+  "SSH197": {
+    "series": "SSH",
+    "number": "197",
+    "cardName": "Ronflex V",
+    "avgPrice": 23.87
+  },
+  "SSH198": {
+    "series": "SSH",
+    "number": "198",
+    "cardName": "Nigosier V",
+    "avgPrice": 6.52
+  },
+  "SSH199": {
+    "series": "SSH",
+    "number": "199",
+    "cardName": "Travis",
+    "avgPrice": 8.62
+  },
+  "SSH200": {
+    "series": "SSH",
+    "number": "200",
+    "cardName": "Rosemary",
+    "avgPrice": 32.85
+  },
+  "SSH201": {
+    "series": "SSH",
+    "number": "201",
+    "cardName": "Recherches Professorales - Professeure Magnolia",
+    "avgPrice": 8.12
+  },
+  "SSH202": {
+    "series": "SSH",
+    "number": "202",
+    "cardName": "Sbire de la Team Yell",
+    "avgPrice": 9.72
+  },
+  "SSH203": {
+    "series": "SSH",
+    "number": "203",
+    "cardName": "Lapras VMAX",
+    "avgPrice": 15.5
+  },
+  "SSH204": {
+    "series": "SSH",
+    "number": "204",
+    "cardName": "Morpeko VMAX",
+    "avgPrice": 14.33
+  },
+  "SSH205": {
+    "series": "SSH",
+    "number": "205",
+    "cardName": "Dolman VMAX",
+    "avgPrice": 12.5
+  },
+  "SSH206": {
+    "series": "SSH",
+    "number": "206",
+    "cardName": "Ronflex VMAX",
+    "avgPrice": 55.5
+  },
+  "SSH207": {
+    "series": "SSH",
+    "number": "207",
+    "cardName": "Travis",
+    "avgPrice": 7.71
+  },
+  "SSH208": {
+    "series": "SSH",
+    "number": "208",
+    "cardName": "Rosemary",
+    "avgPrice": 27.47
+  },
+  "SSH209": {
+    "series": "SSH",
+    "number": "209",
+    "cardName": "Recherches Professorales - Professeure Magnolia",
+    "avgPrice": 6.33
+  },
+  "SSH210": {
+    "series": "SSH",
+    "number": "210",
+    "cardName": "Sbire de la Team Yell",
+    "avgPrice": 7.87
+  },
+  "SSH212": {
+    "series": "SSH",
+    "number": "212",
+    "cardName": "Zamazenta V",
+    "avgPrice": 47.63
+  },
+  "SSH213": {
+    "series": "SSH",
+    "number": "213",
+    "cardName": "Ballon",
+    "avgPrice": 18.25
+  },
+  "SSH214": {
+    "series": "SSH",
+    "number": "214",
+    "cardName": "Écusson Métal",
+    "avgPrice": 11.98
+  },
+  "SSH215": {
+    "series": "SSH",
+    "number": "215",
+    "cardName": "Canne Ordinaire",
+    "avgPrice": 12.25
+  },
+  "SSH216": {
+    "series": "SSH",
+    "number": "216",
+    "cardName": "Rapide Ball",
+    "avgPrice": 16.62
+  },
+  "SWSH001": {
+    "series": "SWSH",
+    "number": "001",
+    "cardName": "Ouistempo",
+    "avgPrice": 7.75
+  },
+  "SWSH002": {
+    "series": "SWSH",
+    "number": "002",
+    "cardName": "Flambino",
+    "avgPrice": 6.85
+  },
+  "SWSH003": {
+    "series": "SWSH",
+    "number": "003",
+    "cardName": "Larméléon",
+    "avgPrice": 6.33
+  },
+  "SWSH004": {
+    "series": "SWSH",
+    "number": "004",
+    "cardName": "Meowth V",
+    "avgPrice": 4.25
+  },
+  "SWSH005": {
+    "series": "SWSH",
+    "number": "005",
+    "cardName": "Meowth VMAX",
+    "avgPrice": 6.0
+  },
+  "SWSH006": {
+    "series": "SWSH",
+    "number": "006",
+    "cardName": "Gorythmic",
+    "avgPrice": 134.75
+  },
+  "SWSH007": {
+    "series": "SWSH",
+    "number": "007",
+    "cardName": "Beldeneige",
+    "avgPrice": 78.75
+  },
+  "SWSH008": {
+    "series": "SWSH",
+    "number": "008",
+    "cardName": "Berserkatt de Galar",
+    "avgPrice": 53.75
+  },
+  "SWSH009": {
+    "series": "SWSH",
+    "number": "009",
+    "cardName": "Pashmilla",
+    "avgPrice": 313.33
+  },
+  "SWSH010": {
+    "series": "SWSH",
+    "number": "010",
+    "cardName": "Tournicoton",
+    "avgPrice": 0.8
+  },
+  "SWSH011": {
+    "series": "SWSH",
+    "number": "011",
+    "cardName": "Moumouton",
+    "avgPrice": 0.93
+  },
+  "SWSH012": {
+    "series": "SWSH",
+    "number": "012",
+    "cardName": "Morpeko",
+    "avgPrice": 0.57
+  },
+  "SWSH013": {
+    "series": "SWSH",
+    "number": "013",
+    "cardName": "Galarian Ponyta",
+    "avgPrice": 1.48
+  },
+  "SWSH014": {
+    "series": "SWSH",
+    "number": "014",
+    "cardName": "Gorythmic V",
+    "avgPrice": 1.92
+  },
+  "SWSH015": {
+    "series": "SWSH",
+    "number": "015",
+    "cardName": "Pyrobut V",
+    "avgPrice": 2.02
+  },
+  "SWSH016": {
+    "series": "SWSH",
+    "number": "016",
+    "cardName": "Lézargus V",
+    "avgPrice": 1.57
+  },
+  "SWSH017": {
+    "series": "SWSH",
+    "number": "017",
+    "cardName": "SWSH Black Star Promos",
+    "avgPrice": 1.6
+  },
+  "SWSH018": {
+    "series": "SWSH",
+    "number": "018",
+    "cardName": "Zacian V",
+    "avgPrice": 1.43
+  },
+  "SWSH019": {
+    "series": "SWSH",
+    "number": "019",
+    "cardName": "Zamazenta V",
+    "avgPrice": 1.45
+  },
+  "SWSH020": {
+    "series": "SWSH",
+    "number": "020",
+    "cardName": "Pikachu",
+    "avgPrice": 96.63
+  },
+  "SWSH021": {
+    "series": "SWSH",
+    "number": "021",
+    "cardName": "Polthégeist V",
+    "avgPrice": 0.9
+  },
+  "SWSH022": {
+    "series": "SWSH",
+    "number": "022",
+    "cardName": "Pomdrapi",
+    "avgPrice": 71.25
+  },
+  "SWSH024": {
+    "series": "SWSH",
+    "number": "024",
+    "cardName": "Monthracite",
+    "avgPrice": 73.74
+  },
+  "SWSH025": {
+    "series": "SWSH",
+    "number": "025",
+    "cardName": "Miasmax",
+    "avgPrice": 74.75
+  },
+  "SWSH026": {
+    "series": "SWSH",
+    "number": "026",
+    "cardName": "Démanta",
+    "avgPrice": 0.0
+  },
+  "SWSH027": {
+    "series": "SWSH",
+    "number": "027",
+    "cardName": "Noarfang",
+    "avgPrice": 0.0
+  },
+  "SWSH028": {
+    "series": "SWSH",
+    "number": "028",
+    "cardName": "SWSH Black Star Promos",
+    "avgPrice": 1.6
+  },
+  "SWSH029": {
+    "series": "SWSH",
+    "number": "029",
+    "cardName": "Rayquaza",
+    "avgPrice": 4.87
+  },
+  "SWSH030": {
+    "series": "SWSH",
+    "number": "030",
+    "cardName": "Pachyradjah V",
+    "avgPrice": 0.84
+  },
+  "SWSH031": {
+    "series": "SWSH",
+    "number": "031",
+    "cardName": "Morpeko",
+    "avgPrice": 0.69
+  },
+  "SWSH032": {
+    "series": "SWSH",
+    "number": "032",
+    "cardName": "Ronflex",
+    "avgPrice": 20.0
+  },
+  "SWSH037": {
+    "series": "SWSH",
+    "number": "037",
+    "cardName": "Trioxhydre",
+    "avgPrice": 39.25
+  },
+  "SWSH038": {
+    "series": "SWSH",
+    "number": "038",
+    "cardName": "Kangaskhan",
+    "avgPrice": 39.5
+  },
+  "SWSH039": {
+    "series": "SWSH",
+    "number": "039",
+    "cardName": "Pikachu",
+    "avgPrice": 14.75
+  },
+  "SWSH040": {
+    "series": "SWSH",
+    "number": "040",
+    "cardName": "Bibichut",
+    "avgPrice": 0.68
+  },
+  "SWSH043": {
+    "series": "SWSH",
+    "number": "043",
+    "cardName": "Palarticho de Galar V",
+    "avgPrice": 1.32
+  },
+  "SWSH044": {
+    "series": "SWSH",
+    "number": "044",
+    "cardName": "Éthernatos V",
+    "avgPrice": 9.66
+  },
+  "SWSH045": {
+    "series": "SWSH",
+    "number": "045",
+    "cardName": "Éthernatos VMAX",
+    "avgPrice": 14.35
+  },
+  "SWSH046": {
+    "series": "SWSH",
+    "number": "046",
+    "cardName": "Blancoton",
+    "avgPrice": 0.38
+  },
+  "SWSH047": {
+    "series": "SWSH",
+    "number": "047",
+    "cardName": "Torgamord",
+    "avgPrice": 0.83
+  },
+  "SWSH048": {
+    "series": "SWSH",
+    "number": "048",
+    "cardName": "Scolocendre",
+    "avgPrice": 0.25
+  },
+  "SWSH049": {
+    "series": "SWSH",
+    "number": "049",
+    "cardName": "Moumouflon V",
+    "avgPrice": 0.23
+  },
+  "SWSH050": {
+    "series": "SWSH",
+    "number": "050",
+    "cardName": "Dracaufeu V",
+    "avgPrice": 33.3
+  },
+  "SWSH051": {
+    "series": "SWSH",
+    "number": "051",
+    "cardName": "Lokhlass",
+    "avgPrice": 9.72
+  },
+  "SWSH052": {
+    "series": "SWSH",
+    "number": "052",
+    "cardName": "Ectoplasma",
+    "avgPrice": 68.5
+  },
+  "SWSH053": {
+    "series": "SWSH",
+    "number": "053",
+    "cardName": "Machamp",
+    "avgPrice": 4.22
+  },
+  "SWSH054": {
+    "series": "SWSH",
+    "number": "054",
+    "cardName": "Monthracite",
+    "avgPrice": 3.0
+  },
+  "SWSH055": {
+    "series": "SWSH",
+    "number": "055",
+    "cardName": "Sorcilence V",
+    "avgPrice": 0.8
+  },
+  "SWSH056": {
+    "series": "SWSH",
+    "number": "056",
+    "cardName": "Morpeko V",
+    "avgPrice": 2.92
+  },
+  "SWSH057": {
+    "series": "SWSH",
+    "number": "057",
+    "cardName": "Angoliath V",
+    "avgPrice": 4.1
+  },
+  "SWSH058": {
+    "series": "SWSH",
+    "number": "058",
+    "cardName": "Charmilly",
+    "avgPrice": 17.24
+  },
+  "SWSH059": {
+    "series": "SWSH",
+    "number": "059",
+    "cardName": "Ixon de Galar",
+    "avgPrice": 34.75
+  },
+  "SWSH060": {
+    "series": "SWSH",
+    "number": "060",
+    "cardName": "Duraludon",
+    "avgPrice": 53.75
+  },
+  "SWSH061": {
+    "series": "SWSH",
+    "number": "061",
+    "cardName": "Pikachu V",
+    "avgPrice": 1.0
+  },
+  "SWSH062": {
+    "series": "SWSH",
+    "number": "062",
+    "cardName": "Pikachu VMAX",
+    "avgPrice": 24.5
+  },
+  "SWSH063": {
+    "series": "SWSH",
+    "number": "063",
+    "cardName": "Pikachu V",
+    "avgPrice": 9.69
+  },
+  "SWSH064": {
+    "series": "SWSH",
+    "number": "064",
+    "cardName": "Éthernatos V",
+    "avgPrice": 3.62
+  },
+  "SWSH065": {
+    "series": "SWSH",
+    "number": "065",
+    "cardName": "Évoli V",
+    "avgPrice": 6.97
+  },
+  "SWSH066": {
+    "series": "SWSH",
+    "number": "066",
+    "cardName": "Dracaufeu",
+    "avgPrice": 433.75
+  },
+  "SWSH067": {
+    "series": "SWSH",
+    "number": "067",
+    "cardName": "Donphan",
+    "avgPrice": 30.0
+  },
+  "SWSH068": {
+    "series": "SWSH",
+    "number": "068",
+    "cardName": "Snorlax",
+    "avgPrice": 119.97
+  },
+  "SWSH070": {
+    "series": "SWSH",
+    "number": "070",
+    "cardName": "Ouistempo",
+    "avgPrice": 0.77
+  },
+  "SWSH071": {
+    "series": "SWSH",
+    "number": "071",
+    "cardName": "Flambino",
+    "avgPrice": 0.89
+  },
+  "SWSH072": {
+    "series": "SWSH",
+    "number": "072",
+    "cardName": "Aquali",
+    "avgPrice": 3.51
+  },
+  "SWSH073": {
+    "series": "SWSH",
+    "number": "073",
+    "cardName": "Larméléon",
+    "avgPrice": 0.12
+  },
+  "SWSH074": {
+    "series": "SWSH",
+    "number": "074",
+    "cardName": "Special Delivery Pikachu",
+    "avgPrice": 0.0
+  },
+  "SWSH075": {
+    "series": "SWSH",
+    "number": "075",
+    "cardName": "Special Delivery Dracaufeu",
+    "avgPrice": 131.22
+  },
+  "SWSH076": {
+    "series": "SWSH",
+    "number": "076",
+    "cardName": "Zacian V",
+    "avgPrice": 0.0
+  },
+  "SWSH077": {
+    "series": "SWSH",
+    "number": "077",
+    "cardName": "Zamazenta V",
+    "avgPrice": 0.0
+  },
+  "SWSH078": {
+    "series": "SWSH",
+    "number": "078",
+    "cardName": "Astronelle V",
+    "avgPrice": 3.87
+  },
+  "SWSH079": {
+    "series": "SWSH",
+    "number": "079",
+    "cardName": "M. Glaquette de Galar",
+    "avgPrice": 0.11
+  },
+  "SWSH080": {
+    "series": "SWSH",
+    "number": "080",
+    "cardName": "Dedenne",
+    "avgPrice": 0.2
+  },
+  "SWSH081": {
+    "series": "SWSH",
+    "number": "081",
+    "cardName": "Polthégeist",
+    "avgPrice": 0.23
+  },
+  "SWSH083": {
+    "series": "SWSH",
+    "number": "083",
+    "cardName": "Alakazam V",
+    "avgPrice": 1.93
+  },
+  "SWSH084": {
+    "series": "SWSH",
+    "number": "084",
+    "cardName": "Blancoton V",
+    "avgPrice": 0.0
+  },
+  "SWSH085": {
+    "series": "SWSH",
+    "number": "085",
+    "cardName": "Fulgudog V",
+    "avgPrice": 0.0
+  },
+  "SWSH086": {
+    "series": "SWSH",
+    "number": "086",
+    "cardName": "Nigosier V",
+    "avgPrice": 2.02
+  },
+  "SWSH087": {
+    "series": "SWSH",
+    "number": "087",
+    "cardName": "Évoli VMAX",
+    "avgPrice": 7.83
+  },
+  "SWSH088": {
+    "series": "SWSH",
+    "number": "088",
+    "cardName": "Cherrim",
+    "avgPrice": 81.0
+  },
+  "SWSH089": {
+    "series": "SWSH",
+    "number": "089",
+    "cardName": "Octillery",
+    "avgPrice": 47.0
+  },
+  "SWSH090": {
+    "series": "SWSH",
+    "number": "090",
+    "cardName": "Démolosse",
+    "avgPrice": 76.66
+  },
+  "SWSH091": {
+    "series": "SWSH",
+    "number": "091",
+    "cardName": "Archéodong",
+    "avgPrice": 43.88
+  },
+  "SWSH092": {
+    "series": "SWSH",
+    "number": "092",
+    "cardName": "Charmander",
+    "avgPrice": 0.0
+  },
+  "SWSH093": {
+    "series": "SWSH",
+    "number": "093",
+    "cardName": "Embrochet",
+    "avgPrice": 0.0
+  },
+  "SWSH094": {
+    "series": "SWSH",
+    "number": "094",
+    "cardName": "Voltali",
+    "avgPrice": 1.5
+  },
+  "SWSH095": {
+    "series": "SWSH",
+    "number": "095",
+    "cardName": "Eevee",
+    "avgPrice": 1.4
+  },
+  "SWSH096": {
+    "series": "SWSH",
+    "number": "096",
+    "cardName": "Lanssorien V",
+    "avgPrice": 4.9
+  },
+  "SWSH097": {
+    "series": "SWSH",
+    "number": "097",
+    "cardName": "Lanssorien VMAX",
+    "avgPrice": 4.38
+  },
+  "SWSH098": {
+    "series": "SWSH",
+    "number": "098",
+    "cardName": "Nostenfer V",
+    "avgPrice": 3.58
+  },
+  "SWSH099": {
+    "series": "SWSH",
+    "number": "099",
+    "cardName": "Crobat VMAX",
+    "avgPrice": 4.12
+  },
+  "SWSH100": {
+    "series": "SWSH",
+    "number": "100",
+    "cardName": "Florizarre V",
+    "avgPrice": 3.27
+  },
+  "SWSH101": {
+    "series": "SWSH",
+    "number": "101",
+    "cardName": "Tortank V",
+    "avgPrice": 5.56
+  },
+  "SWSH102": {
+    "series": "SWSH",
+    "number": "102",
+    "cardName": "Florizarre VMAX",
+    "avgPrice": 14.37
+  },
+  "SWSH104": {
+    "series": "SWSH",
+    "number": "104",
+    "cardName": "Victini V",
+    "avgPrice": 1.66
+  },
+  "SWSH106": {
+    "series": "SWSH",
+    "number": "106",
+    "cardName": "Single Strike Urshifu V",
+    "avgPrice": 1.0
+  },
+  "SWSH107": {
+    "series": "SWSH",
+    "number": "107",
+    "cardName": "Rapid Strike Urshifu V",
+    "avgPrice": 1.0
+  },
+  "SWSH108": {
+    "series": "SWSH",
+    "number": "108",
+    "cardName": "Pingoléon V",
+    "avgPrice": 1.23
+  },
+  "SWSH109": {
+    "series": "SWSH",
+    "number": "109",
+    "cardName": "Tyranocif V",
+    "avgPrice": 1.96
+  },
+  "SWSH110": {
+    "series": "SWSH",
+    "number": "110",
+    "cardName": "Nostenfer V",
+    "avgPrice": 2.21
+  },
+  "SWSH111": {
+    "series": "SWSH",
+    "number": "111",
+    "cardName": "Galopa de Galar V",
+    "avgPrice": 0.94
+  },
+  "SWSH112": {
+    "series": "SWSH",
+    "number": "112",
+    "cardName": "Pyrobut",
+    "avgPrice": 128.25
+  },
+  "SWSH113": {
+    "series": "SWSH",
+    "number": "113",
+    "cardName": "Lézargus",
+    "avgPrice": 29.97
+  },
+  "SWSH114": {
+    "series": "SWSH",
+    "number": "114",
+    "cardName": "Cresselia",
+    "avgPrice": 72.66
+  },
+  "SWSH116": {
+    "series": "SWSH",
+    "number": "116",
+    "cardName": "Morpeko",
+    "avgPrice": 0.0
+  },
+  "SWSH117": {
+    "series": "SWSH",
+    "number": "117",
+    "cardName": "Phanpy",
+    "avgPrice": 0.0
+  },
+  "SWSH118": {
+    "series": "SWSH",
+    "number": "118",
+    "cardName": "Évoli",
+    "avgPrice": 0.56
+  },
+  "SWSH119": {
+    "series": "SWSH",
+    "number": "119",
+    "cardName": "Snorlax",
+    "avgPrice": 0.15
+  },
+  "SWSH120": {
+    "series": "SWSH",
+    "number": "120",
+    "cardName": "Rosemary",
+    "avgPrice": 0.99
+  },
+  "SWSH121": {
+    "series": "SWSH",
+    "number": "121",
+    "cardName": "Rosemary",
+    "avgPrice": 19.1
+  },
+  "SWSH122": {
+    "series": "SWSH",
+    "number": "122",
+    "cardName": "Lainergie",
+    "avgPrice": 62.25
+  },
+  "SWSH123": {
+    "series": "SWSH",
+    "number": "123",
+    "cardName": "Artikodin de Galar",
+    "avgPrice": 75.25
+  },
+  "SWSH124": {
+    "series": "SWSH",
+    "number": "124",
+    "cardName": "Électhor de Galar",
+    "avgPrice": 100.0
+  },
+  "SWSH125": {
+    "series": "SWSH",
+    "number": "125",
+    "cardName": "Sulfura de Galar",
+    "avgPrice": 98.75
+  },
+  "SWSH126": {
+    "series": "SWSH",
+    "number": "126",
+    "cardName": "Galarian Slowpoke",
+    "avgPrice": 1.39
+  },
+  "SWSH127": {
+    "series": "SWSH",
+    "number": "127",
+    "cardName": "Évoli",
+    "avgPrice": 1.92
+  },
+  "SWSH128": {
+    "series": "SWSH",
+    "number": "128",
+    "cardName": "Bekaglaçon",
+    "avgPrice": 0.06
+  },
+  "SWSH129": {
+    "series": "SWSH",
+    "number": "129",
+    "cardName": "Noctali",
+    "avgPrice": 2.87
+  },
+  "SWSH130": {
+    "series": "SWSH",
+    "number": "130",
+    "cardName": "Ice Rider Calyrex V",
+    "avgPrice": 1.0
+  },
+  "SWSH131": {
+    "series": "SWSH",
+    "number": "131",
+    "cardName": "Shadow Rider Calyrex V",
+    "avgPrice": 0.99
+  },
+  "SWSH132": {
+    "series": "SWSH",
+    "number": "132",
+    "cardName": "Lanssorien",
+    "avgPrice": 1.76
+  },
+  "SWSH134": {
+    "series": "SWSH",
+    "number": "134",
+    "cardName": "Nymphali obscur V",
+    "avgPrice": 7.56
+  },
+  "SWSH135": {
+    "series": "SWSH",
+    "number": "135",
+    "cardName": "Zacian LV.X",
+    "avgPrice": 1.0
+  },
+  "SWSH136": {
+    "series": "SWSH",
+    "number": "136",
+    "cardName": "Mimiqui δ Espèces Delta",
+    "avgPrice": 12.0
+  },
+  "SWSH137": {
+    "series": "SWSH",
+    "number": "137",
+    "cardName": "Salarsen lumineux",
+    "avgPrice": 3.0
+  },
+  "SWSH138": {
+    "series": "SWSH",
+    "number": "138",
+    "cardName": "Trioxhydre [C] Lv.61",
+    "avgPrice": 1.4
+  },
+  "SWSH139": {
+    "series": "SWSH",
+    "number": "139",
+    "cardName": "Pikachu V-UNION",
+    "avgPrice": 12.74
+  },
+  "SWSH140": {
+    "series": "SWSH",
+    "number": "140",
+    "cardName": "Pikachu V-UNION",
+    "avgPrice": 7.99
+  },
+  "SWSH141": {
+    "series": "SWSH",
+    "number": "141",
+    "cardName": "Pikachu V-UNION",
+    "avgPrice": 6.24
+  },
+  "SWSH142": {
+    "series": "SWSH",
+    "number": "142",
+    "cardName": "Pikachu V-UNION",
+    "avgPrice": 12.0
+  },
+  "SWSH143": {
+    "series": "SWSH",
+    "number": "143",
+    "cardName": "Pikachu V",
+    "avgPrice": 24.5
+  },
+  "SWSH144": {
+    "series": "SWSH",
+    "number": "144",
+    "cardName": "Amphinobi Gold Star",
+    "avgPrice": 46.22
+  },
+  "SWSH145": {
+    "series": "SWSH",
+    "number": "145",
+    "cardName": "Pikachu V",
+    "avgPrice": 257.5
+  },
+  "SWSH146": {
+    "series": "SWSH",
+    "number": "146",
+    "cardName": "Poké Ball",
+    "avgPrice": 74.72
+  },
+  "SWSH147": {
+    "series": "SWSH",
+    "number": "147",
+    "cardName": "Rayquaza V",
+    "avgPrice": 5.5
+  },
+  "SWSH148": {
+    "series": "SWSH",
+    "number": "148",
+    "cardName": "Bruyverne V",
+    "avgPrice": 1.12
+  },
+  "SWSH149": {
+    "series": "SWSH",
+    "number": "149",
+    "cardName": "Pyroli V",
+    "avgPrice": 2.95
+  },
+  "SWSH150": {
+    "series": "SWSH",
+    "number": "150",
+    "cardName": "Aquali V",
+    "avgPrice": 3.0
+  },
+  "SWSH151": {
+    "series": "SWSH",
+    "number": "151",
+    "cardName": "Voltali V",
+    "avgPrice": 2.84
+  },
+  "SWSH152": {
+    "series": "SWSH",
+    "number": "152",
+    "cardName": "Recherches Professorales - Professeure Keteleeria",
+    "avgPrice": 2.4
+  },
+  "SWSH154": {
+    "series": "SWSH",
+    "number": "154",
+    "cardName": "Dracolosse V",
+    "avgPrice": 1.94
+  },
+  "SWSH155": {
+    "series": "SWSH",
+    "number": "155",
+    "cardName": "Amphinobi V-UNION",
+    "avgPrice": 6.66
+  },
+  "SWSH156": {
+    "series": "SWSH",
+    "number": "156",
+    "cardName": "Amphinobi V-UNION",
+    "avgPrice": 6.66
+  },
+  "SWSH157": {
+    "series": "SWSH",
+    "number": "157",
+    "cardName": "Amphinobi V-UNION",
+    "avgPrice": 6.63
+  },
+  "SWSH158": {
+    "series": "SWSH",
+    "number": "158",
+    "cardName": "Amphinobi V-UNION",
+    "avgPrice": 6.21
+  },
+  "SWSH159": {
+    "series": "SWSH",
+    "number": "159",
+    "cardName": "Mewtwo V-UNION",
+    "avgPrice": 14.61
+  },
+  "SWSH161": {
+    "series": "SWSH",
+    "number": "161",
+    "cardName": "Mewtwo V-UNION",
+    "avgPrice": 14.87
+  },
+  "SWSH162": {
+    "series": "SWSH",
+    "number": "162",
+    "cardName": "Mewtwo V-UNION",
+    "avgPrice": 15.0
+  },
+  "SWSH163": {
+    "series": "SWSH",
+    "number": "163",
+    "cardName": "Zacian V-UNION",
+    "avgPrice": 4.86
+  },
+  "SWSH164": {
+    "series": "SWSH",
+    "number": "164",
+    "cardName": "Zacian V-UNION",
+    "avgPrice": 4.71
+  },
+  "SWSH165": {
+    "series": "SWSH",
+    "number": "165",
+    "cardName": "Zacian V-UNION",
+    "avgPrice": 4.71
+  },
+  "SWSH166": {
+    "series": "SWSH",
+    "number": "166",
+    "cardName": "Zacian V-UNION",
+    "avgPrice": 4.61
+  },
+  "SWSH167": {
+    "series": "SWSH",
+    "number": "167",
+    "cardName": "Professeur Pimprenelle",
+    "avgPrice": 0.02
+  },
+  "SWSH168": {
+    "series": "SWSH",
+    "number": "168",
+    "cardName": "Plumeline",
+    "avgPrice": 44.31
+  },
+  "SWSH169": {
+    "series": "SWSH",
+    "number": "169",
+    "cardName": "Concombaffe",
+    "avgPrice": 41.23
+  },
+  "SWSH170": {
+    "series": "SWSH",
+    "number": "170",
+    "cardName": "Deoxys",
+    "avgPrice": 55.75
+  },
+  "SWSH171": {
+    "series": "SWSH",
+    "number": "171",
+    "cardName": "Latias",
+    "avgPrice": 76.66
+  },
+  "SWSH172": {
+    "series": "SWSH",
+    "number": "172",
+    "cardName": "Gruikui",
+    "avgPrice": 0.0
+  },
+  "SWSH173": {
+    "series": "SWSH",
+    "number": "173",
+    "cardName": "Zébibron",
+    "avgPrice": 0.0
+  },
+  "SWSH174": {
+    "series": "SWSH",
+    "number": "174",
+    "cardName": "Mentali",
+    "avgPrice": 3.47
+  },
+  "SWSH175": {
+    "series": "SWSH",
+    "number": "175",
+    "cardName": "Évoli",
+    "avgPrice": 1.38
+  },
+  "SWSH033": {
+    "series": "SWSH",
+    "number": "033",
+    "cardName": "Zacian",
+    "avgPrice": 9.5
+  },
+  "SWSH034": {
+    "series": "SWSH",
+    "number": "034",
+    "cardName": "Zamazenta",
+    "avgPrice": 9.2
+  },
+  "SWSH035": {
+    "series": "SWSH",
+    "number": "035",
+    "cardName": "Archéduc",
+    "avgPrice": 28.5
+  },
+  "SWSH036": {
+    "series": "SWSH",
+    "number": "036",
+    "cardName": "Galvagla",
+    "avgPrice": 43.75
+  },
+  "SWSH176": {
+    "series": "SWSH",
+    "number": "176",
+    "cardName": "Hoopa V",
+    "avgPrice": 0.56
+  },
+  "SWSH177": {
+    "series": "SWSH",
+    "number": "177",
+    "cardName": "Special Delivery Bidoof",
+    "avgPrice": 0.0
+  },
+  "SWSH179": {
+    "series": "SWSH",
+    "number": "179",
+    "cardName": "Pyroli V",
+    "avgPrice": 88.72
+  },
+  "SWSH180": {
+    "series": "SWSH",
+    "number": "180",
+    "cardName": "Pyroli VMAX",
+    "avgPrice": 45.74
+  },
+  "SWSH181": {
+    "series": "SWSH",
+    "number": "181",
+    "cardName": "Aquali V",
+    "avgPrice": 83.0
+  },
+  "SWSH183": {
+    "series": "SWSH",
+    "number": "183",
+    "cardName": "Voltali V",
+    "avgPrice": 61.0
+  },
+  "SWSH184": {
+    "series": "SWSH",
+    "number": "184",
+    "cardName": "Voltali VMAX",
+    "avgPrice": 66.46
+  },
+  "SWSH185": {
+    "series": "SWSH",
+    "number": "185",
+    "cardName": "Sulfura",
+    "avgPrice": 54.75
+  },
+  "SWSH186": {
+    "series": "SWSH",
+    "number": "186",
+    "cardName": "Lucario",
+    "avgPrice": 17.74
+  },
+  "SWSH187": {
+    "series": "SWSH",
+    "number": "187",
+    "cardName": "Léopardus",
+    "avgPrice": 5.1
+  },
+  "SWSH188": {
+    "series": "SWSH",
+    "number": "188",
+    "cardName": "Castorno",
+    "avgPrice": 4.99
+  },
+  "SWSH189": {
+    "series": "SWSH",
+    "number": "189",
+    "cardName": "Pomdrapi",
+    "avgPrice": 0.0
+  },
+  "SWSH190": {
+    "series": "SWSH",
+    "number": "190",
+    "cardName": "Évoli",
+    "avgPrice": 0.0
+  },
+  "SWSH193": {
+    "series": "SWSH",
+    "number": "193",
+    "cardName": "Ixon de Galar",
+    "avgPrice": 1.86
+  },
+  "SWSH194": {
+    "series": "SWSH",
+    "number": "194",
+    "cardName": "Phyllali V",
+    "avgPrice": 2.33
+  },
+  "SWSH195": {
+    "series": "SWSH",
+    "number": "195",
+    "cardName": "Phyllali VSTAR",
+    "avgPrice": 2.95
+  },
+  "SWSH196": {
+    "series": "SWSH",
+    "number": "196",
+    "cardName": "Givrali V",
+    "avgPrice": 1.95
+  },
+  "SWSH197": {
+    "series": "SWSH",
+    "number": "197",
+    "cardName": "Givrali VSTAR",
+    "avgPrice": 2.97
+  },
+  "SWSH198": {
+    "series": "SWSH",
+    "number": "198",
+    "cardName": "Pikachu V",
+    "avgPrice": 1.62
+  },
+  "SWSH199": {
+    "series": "SWSH",
+    "number": "199",
+    "cardName": "SWSH Black Star Promos",
+    "avgPrice": 1.6
+  },
+  "SWSH200": {
+    "series": "SWSH",
+    "number": "200",
+    "cardName": "SWSH Black Star Promos",
+    "avgPrice": 1.6
+  },
+  "SWSH202": {
+    "series": "SWSH",
+    "number": "202",
+    "cardName": "Nymphali V",
+    "avgPrice": 2.76
+  },
+  "SWSH203": {
+    "series": "SWSH",
+    "number": "203",
+    "cardName": "Noctali V",
+    "avgPrice": 4.85
+  },
+  "SWSH205": {
+    "series": "SWSH",
+    "number": "205",
+    "cardName": "Paragruel de Hisui",
+    "avgPrice": 4.16
+  },
+  "SWSH206": {
+    "series": "SWSH",
+    "number": "206",
+    "cardName": "Cerbyllin",
+    "avgPrice": 4.45
+  },
+  "SWSHASR207": {
+    "series": "SWSH",
+    "number": "ASR207",
+    "cardName": "Clamiral de Hisui",
+    "avgPrice": 3.96
+  },
+  "SWSH208": {
+    "series": "SWSH",
+    "number": "208",
+    "cardName": "Magnézone",
+    "avgPrice": 4.0
+  },
+  "SWSH209": {
+    "series": "SWSH",
+    "number": "209",
+    "cardName": "Toxizap",
+    "avgPrice": 0.0
+  },
+  "SWSH210": {
+    "series": "SWSH",
+    "number": "210",
+    "cardName": "Plumeline",
+    "avgPrice": 0.0
+  },
+  "SWSH211": {
+    "series": "SWSH",
+    "number": "211",
+    "cardName": "Nymphali",
+    "avgPrice": 0.55
+  },
+  "SWSH213": {
+    "series": "SWSH",
+    "number": "213",
+    "cardName": "Lucario V",
+    "avgPrice": 3.0
+  },
+  "SWSH214": {
+    "series": "SWSH",
+    "number": "214",
+    "cardName": "Lucario VSTAR",
+    "avgPrice": 3.0
+  },
+  "SWSH215": {
+    "series": "SWSH",
+    "number": "215",
+    "cardName": "Morpeko V-UNION",
+    "avgPrice": 1.48
+  },
+  "SWSH216": {
+    "series": "SWSH",
+    "number": "216",
+    "cardName": "Morpeko V-UNION",
+    "avgPrice": 1.71
+  },
+  "SWSH218": {
+    "series": "SWSH",
+    "number": "218",
+    "cardName": "Morpeko V-UNION",
+    "avgPrice": 1.58
+  },
+  "SWSH220": {
+    "series": "SWSH",
+    "number": "220",
+    "cardName": "Brindibou",
+    "avgPrice": 0.07
+  },
+  "SWSH221": {
+    "series": "SWSH",
+    "number": "221",
+    "cardName": "Héricendre",
+    "avgPrice": 0.1
+  },
+  "SWSH222": {
+    "series": "SWSH",
+    "number": "222",
+    "cardName": "Moustillon",
+    "avgPrice": 0.09
+  },
+  "SWSH238": {
+    "series": "SWSH",
+    "number": "238",
+    "cardName": "Archéduc de Hisui V",
+    "avgPrice": 0.77
+  },
+  "SWSH240": {
+    "series": "SWSH",
+    "number": "240",
+    "cardName": "Écayon",
+    "avgPrice": 2.52
+  },
+  "SWSH241": {
+    "series": "SWSH",
+    "number": "241",
+    "cardName": "Ectoplasma",
+    "avgPrice": 26.47
+  },
+  "SWSH242": {
+    "series": "SWSH",
+    "number": "242",
+    "cardName": "Guérilande",
+    "avgPrice": 2.78
+  },
+  "SWSH243": {
+    "series": "SWSH",
+    "number": "243",
+    "cardName": "Mackogneur",
+    "avgPrice": 3.97
+  },
+  "SWSH244": {
+    "series": "SWSH",
+    "number": "244",
+    "cardName": "Flambino",
+    "avgPrice": 0.0
+  },
+  "SWSH246": {
+    "series": "SWSH",
+    "number": "246",
+    "cardName": "Dimoret",
+    "avgPrice": 0.02
+  },
+  "SWSH248": {
+    "series": "SWSH",
+    "number": "248",
+    "cardName": "Hachécateur V",
+    "avgPrice": 1.25
+  },
+  "SWSH249": {
+    "series": "SWSH",
+    "number": "249",
+    "cardName": "Hachécateur VSTAR",
+    "avgPrice": 1.02
+  },
+  "SWSH250": {
+    "series": "SWSH",
+    "number": "250",
+    "cardName": "Luminéon V",
+    "avgPrice": 1.0
+  },
+  "SWSH251": {
+    "series": "SWSH",
+    "number": "251",
+    "cardName": "Ordres du Boss - Hélio",
+    "avgPrice": 7.85
+  },
+  "SWSH252": {
+    "series": "SWSH",
+    "number": "252",
+    "cardName": "Simiabraz V",
+    "avgPrice": 0.73
+  },
+  "SWSH253": {
+    "series": "SWSH",
+    "number": "253",
+    "cardName": "Palkia Originel V",
+    "avgPrice": 3.1
+  },
+  "SWSH254": {
+    "series": "SWSH",
+    "number": "254",
+    "cardName": "Palkia Originel VSTAR",
+    "avgPrice": 2.2
+  },
+  "SWSH255": {
+    "series": "SWSH",
+    "number": "255",
+    "cardName": "Dialga Originel V",
+    "avgPrice": 3.82
+  },
+  "SWSH256": {
+    "series": "SWSH",
+    "number": "256",
+    "cardName": "Dialga Originel VSTAR",
+    "avgPrice": 2.65
+  },
+  "SWSH257": {
+    "series": "SWSH",
+    "number": "257",
+    "cardName": "Motisma V",
+    "avgPrice": 0.64
+  },
+  "SWSH258": {
+    "series": "SWSH",
+    "number": "258",
+    "cardName": "Gallame V",
+    "avgPrice": 0.89
+  },
+  "SWSH259": {
+    "series": "SWSH",
+    "number": "259",
+    "cardName": "Giratina V",
+    "avgPrice": 1.99
+  },
+  "SWSH263": {
+    "series": "SWSH",
+    "number": "263",
+    "cardName": "Zeraora V",
+    "avgPrice": 2.11
+  },
+  "SWSH264": {
+    "series": "SWSH",
+    "number": "264",
+    "cardName": "Zeraora VMAX",
+    "avgPrice": 4.57
+  },
+  "SWSH265": {
+    "series": "SWSH",
+    "number": "265",
+    "cardName": "Zeraora VSTAR",
+    "avgPrice": 3.88
+  },
+  "SWSH266": {
+    "series": "SWSH",
+    "number": "266",
+    "cardName": "Deoxys V",
+    "avgPrice": 2.92
+  },
+  "SWSH267": {
+    "series": "SWSH",
+    "number": "267",
+    "cardName": "Deoxys VMAX",
+    "avgPrice": 6.67
+  },
+  "SWSH268": {
+    "series": "SWSH",
+    "number": "268",
+    "cardName": "Deoxys VSTAR",
+    "avgPrice": 6.3
+  },
+  "SWSH269": {
+    "series": "SWSH",
+    "number": "269",
+    "cardName": "Héliatronc",
+    "avgPrice": 4.7
+  },
+  "SWSH270": {
+    "series": "SWSH",
+    "number": "270",
+    "cardName": "Galopa",
+    "avgPrice": 4.72
+  },
+  "SWSH271": {
+    "series": "SWSH",
+    "number": "271",
+    "cardName": "Kirlia",
+    "avgPrice": 5.62
+  },
+  "SWSH272": {
+    "series": "SWSH",
+    "number": "272",
+    "cardName": "Aéroptéryx",
+    "avgPrice": 4.07
+  },
+  "SWSH273": {
+    "series": "SWSH",
+    "number": "273",
+    "cardName": "Bargantua de Hisui",
+    "avgPrice": 0.0
+  },
+  "SWSH274": {
+    "series": "SWSH",
+    "number": "274",
+    "cardName": "Kranidos",
+    "avgPrice": 0.0
+  },
+  "SWSH275": {
+    "series": "SWSH",
+    "number": "275",
+    "cardName": "Manaphy",
+    "avgPrice": 0.06
+  },
+  "SWSH276": {
+    "series": "SWSH",
+    "number": "276",
+    "cardName": "Togetic",
+    "avgPrice": 0.05
+  },
+  "SWSH277": {
+    "series": "SWSH",
+    "number": "277",
+    "cardName": "Gorythmic",
+    "avgPrice": 0.08
+  },
+  "SWSH278": {
+    "series": "SWSH",
+    "number": "278",
+    "cardName": "Pyrobut",
+    "avgPrice": 0.12
+  },
+  "SWSH279": {
+    "series": "SWSH",
+    "number": "279",
+    "cardName": "Lézargus",
+    "avgPrice": 0.11
+  },
+  "SWSH280": {
+    "series": "SWSH",
+    "number": "280",
+    "cardName": "Regieleki V",
+    "avgPrice": 0.1
+  },
+  "SWSH281": {
+    "series": "SWSH",
+    "number": "281",
+    "cardName": "Regidrago V",
+    "avgPrice": 0.28
+  },
+  "SWSH284": {
+    "series": "SWSH",
+    "number": "284",
+    "cardName": "Sulfura de Galar",
+    "avgPrice": 9.97
+  },
+  "SWSH286": {
+    "series": "SWSH",
+    "number": "286",
+    "cardName": "Pikachu VMAX",
+    "avgPrice": 1.88
+  },
+  "SWSH287": {
+    "series": "SWSH",
+    "number": "287",
+    "cardName": "Morpeko V-UNION",
+    "avgPrice": 1.12
+  },
+  "SWSH288": {
+    "series": "SWSH",
+    "number": "288",
+    "cardName": "Morpeko V-UNION",
+    "avgPrice": 0.88
+  },
+  "SWSH289": {
+    "series": "SWSH",
+    "number": "289",
+    "cardName": "Morpeko V-UNION",
+    "avgPrice": 1.16
+  },
+  "SWSH290": {
+    "series": "SWSH",
+    "number": "290",
+    "cardName": "Morpeko V-UNION",
+    "avgPrice": 1.0
+  },
+  "SWSH292": {
+    "series": "SWSH",
+    "number": "292",
+    "cardName": "Zacian V",
+    "avgPrice": 6.96
+  },
+  "SWSH293": {
+    "series": "SWSH",
+    "number": "293",
+    "cardName": "Zamazenta V",
+    "avgPrice": 4.92
+  },
+  "SWSH294": {
+    "series": "SWSH",
+    "number": "294",
+    "cardName": "Électrode de Hisui V",
+    "avgPrice": 0.76
+  },
+  "SWSH295": {
+    "series": "SWSH",
+    "number": "295",
+    "cardName": "Viridium V",
+    "avgPrice": 0.84
+  },
+  "SWSH296": {
+    "series": "SWSH",
+    "number": "296",
+    "cardName": "Festival des Champions",
+    "avgPrice": 78.72
+  },
+  "SWSH297": {
+    "series": "SWSH",
+    "number": "297",
+    "cardName": "Zoroark de Hisui V",
+    "avgPrice": 0.0
+  },
+  "SWSH298": {
+    "series": "SWSH",
+    "number": "298",
+    "cardName": "Zoroark de Hisui VSTAR",
+    "avgPrice": 0.0
+  },
+  "SWSH299": {
+    "series": "SWSH",
+    "number": "299",
+    "cardName": "Jirachi V",
+    "avgPrice": 1.15
+  },
+  "SWSH300": {
+    "series": "SWSH",
+    "number": "300",
+    "cardName": "Zarbi V",
+    "avgPrice": 1.4
+  },
+  "SWSH301": {
+    "series": "SWSH",
+    "number": "301",
+    "cardName": "Lugia V",
+    "avgPrice": 8.42
+  },
+  "SWSH302": {
+    "series": "SWSH",
+    "number": "302",
+    "cardName": "Sophora",
+    "avgPrice": 2.99
+  },
+  "SWSH303": {
+    "series": "SWSH",
+    "number": "303",
+    "cardName": "Bulbizarre",
+    "avgPrice": 0.0
+  },
+  "SWSH304": {
+    "series": "SWSH",
+    "number": "304",
+    "cardName": "Arcanin",
+    "avgPrice": 0.0
+  },
+  "SWSH305": {
+    "series": "SWSH",
+    "number": "305",
+    "cardName": "Amphinobi",
+    "avgPrice": 0.0
+  },
+  "SWSH306": {
+    "series": "SWSH",
+    "number": "306",
+    "cardName": "Arceus V",
+    "avgPrice": 2.75
+  },
+  "SWSH307": {
+    "series": "SWSH",
+    "number": "307",
+    "cardName": "Arceus VSTAR",
+    "avgPrice": 5.91
+  },
+  "FAV_PIKACHU109": {
+    "series": "FAV_Pikachu",
+    "number": "109",
+    "cardName": "Pikachu",
+    "avgPrice": 0.0
   }
 }
