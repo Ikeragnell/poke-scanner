@@ -1,7 +1,19 @@
 {
   "gridSize": 64,
-  "totalCards": 3567,
+  "totalCards": 3677,
   "series": [
+    {
+      "code": "CRI",
+      "name": "Chaos Ascendant",
+      "cardCount": 46,
+      "file": "card-hashes/card-hashes-CRI.json"
+    },
+    {
+      "code": "POR",
+      "name": "Équilibre Parfait",
+      "cardCount": 45,
+      "file": "card-hashes/card-hashes-POR.json"
+    },
     {
       "code": "ASC",
       "name": "Héros Transcendants",
@@ -23,7 +35,7 @@
     {
       "code": "MEP",
       "name": "Méga-Évolution Promos",
-      "cardCount": 44,
+      "cardCount": 63,
       "file": "card-hashes/card-hashes-MEP.json"
     },
     {
