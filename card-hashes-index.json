@@ -1,7 +1,19 @@
 {
   "gridSize": 64,
-  "totalCards": 3677,
+  "totalCards": 3875,
   "series": [
+    {
+      "code": "30C",
+      "name": "30e Anniversaire",
+      "cardCount": 105,
+      "file": "card-hashes/card-hashes-30C.json"
+    },
+    {
+      "code": "PBL",
+      "name": "Nuit Noire",
+      "cardCount": 46,
+      "file": "card-hashes/card-hashes-PBL.json"
+    },
     {
       "code": "CRI",
       "name": "Chaos Ascendant",
@@ -35,7 +47,7 @@
     {
       "code": "MEP",
       "name": "Méga-Évolution Promos",
-      "cardCount": 63,
+      "cardCount": 110,
       "file": "card-hashes/card-hashes-MEP.json"
     },
     {
